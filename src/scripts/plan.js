@@ -1,7 +1,8 @@
 // @ts-nocheck
 // La página de un plan: pinta el progreso guardado y responde a las casillas, los detalles y los botones.
 // Todo lo que se calcula está en lib/progreso.js.
-import { CLAVE, conDatos, creditos, desaparecidas, faltan, huecos, lee, leeNota, media, optativasElegidas, paraDescargar, une, vacio } from '../lib/progreso.js';
+import { CLAVE, conDatos, creditos, desaparecidas, faltan, huecos, lee, leeNota, media, optativasElegidas, paraDescargar, vacio } from '../lib/progreso.js';
+import { pregunta } from './pregunta.js';
 
 const $ = (/** @type {string} */ s, raiz = document) => raiz.querySelector(s);
 const $$ = (/** @type {string} */ s, raiz = document) => [...raiz.querySelectorAll(s)];
@@ -283,18 +284,7 @@ document.addEventListener('change', (e) => {
 	}
 });
 
-// Descargar, cargar y vaciar.
-function pregunta(texto, lineas, boton) {
-	const d = $('#confirmar');
-	$('#pregunta').textContent = texto;
-	$('#contenido-archivo').replaceChildren(
-		...lineas.map((l) => Object.assign(document.createElement('li'), { textContent: l })),
-	);
-	$('#aceptar').textContent = boton;
-	d.returnValue = 'no';
-	d.showModal();
-	return new Promise((listo) => d.addEventListener('close', () => listo(d.returnValue === 'si'), { once: true }));
-}
+// Descargar y vaciar. Cargar está en la página de inicio (scripts/inicio.js).
 $('#descargar').addEventListener('click', () => {
 	const p = paraDescargar(progreso);
 	if (Object.keys(p.grados).length === 0) return mensaje(t.data.nothing);
@@ -302,27 +292,6 @@ $('#descargar').addEventListener('click', () => {
 	Object.assign(document.createElement('a'), { href: url, download: 'progreso-itinerarios.json' }).click();
 	setTimeout(() => URL.revokeObjectURL(url), 1000);
 	mensaje('');
-});
-$('#cargar').addEventListener('click', () => $('#archivo').click());
-$('#archivo').addEventListener('change', async (e) => {
-	const [archivo] = e.target.files;
-	if (!archivo) return;
-	const leido = archivo.size > 2_000_000 ? null : lee(await archivo.text());
-	e.target.value = '';
-	if (!leido) return mensaje(t.data.bad);
-	const grados = Object.entries(paraDescargar(leido).grados);
-	if (grados.length === 0) return mensaje(t.data.empty);
-	const lineas = grados.map(([s, g]) => {
-		const n = Object.values(g.asignaturas).filter((m) => m.estado === 'aprobada').length;
-		return `${Object.hasOwn(datos.nombres, s) ? datos.nombres[s] : s.toUpperCase()}: ${n} ${t.data.loadApproved}`;
-	});
-	if (!(await pregunta(t.data.loadAsk, lineas, t.data.loadYes))) return;
-	progreso = une(progreso, leido);
-	notas.clear();
-	guarda();
-	pinta();
-	pliega();
-	mensaje(t.data.loaded);
 });
 $('#vaciar').addEventListener('click', async () => {
 	if (!conDatos(grado())) return mensaje(t.data.nothing);

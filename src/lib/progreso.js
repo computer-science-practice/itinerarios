@@ -174,3 +174,16 @@ export function huecos(porSemestre, elegidas, total) {
  * @param {Asignatura[]} asignaturas @param {Grado} grado @param {string[]} delItinerario @returns {Asignatura[]} */
 export const optativasElegidas = (asignaturas, grado, delItinerario) =>
 	asignaturas.filter((a) => a.tipo === 'optativa' && (grado.elegidas.includes(a.id) || !!grado.asignaturas[a.id] || delItinerario.includes(a.id)));
+
+/**
+ * Qué hacer con un archivo cargado: el grado que se abre (el último que se usó, si trae datos; si no, el primero conocido)
+ * y si va a sustituir marcas que ya hay en el navegador.
+ * @param {Progreso} actual @param {Progreso} cargado @param {string[]} conocidos siglas de las universidades de la web
+ * @returns {{ destino: string | null, sustituye: boolean }}
+ */
+export function alCargar(actual, cargado, conocidos) {
+	const trae = Object.keys(paraDescargar(cargado).grados);
+	const abribles = trae.filter((s) => conocidos.includes(s));
+	const destino = cargado.ultimo !== null && abribles.includes(cargado.ultimo) ? cargado.ultimo : (abribles[0] ?? null);
+	return { destino, sustituye: trae.some((s) => conDatos(actual.grados[s])) };
+}

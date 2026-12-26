@@ -1,0 +1,13 @@
+---
+// Ventana para confirmar algo que no se puede deshacer. La abre scripts/pregunta.js.
+import { t } from '../lib/planes';
+---
+
+<dialog id="confirmar" class="confirmar" aria-labelledby="pregunta">
+	<p id="pregunta"></p>
+	<ul id="detalle-pregunta"></ul>
+	<form method="dialog" class="botones">
+		<button value="no">{t.data.cancel}</button>
+		<button value="si" id="aceptar" class="principal"></button>
+	</form>
+</dialog>

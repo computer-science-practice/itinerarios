@@ -1,8 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
+import Confirmar from '../components/Confirmar.astro';
 import Detalle from '../components/Detalle.astro';
 import Tarjeta from '../components/Tarjeta.astro';
-import { fecha, fichas, numero, t, type Ficha } from '../lib/planes';
+import { base, fecha, fichas, numero, t, type Ficha } from '../lib/planes';
 
 export const getStaticPaths = () => fichas.map((f) => ({ params: { plan: f.siglas.toLowerCase() }, props: { f } }));
 const { f } = Astro.props as { f: Ficha };
@@ -15,7 +16,6 @@ const datos = {
 	plan: f.consultado,
 	creditos: f.creditos,
 	porSemestre: f.optativasPorSemestre,
-	nombres: Object.fromEntries(fichas.map((x) => [x.siglas.toLowerCase(), x.universidad])),
 	asignaturas: f.asignaturas.map(({ id, nombre, creditos, tipo, semestre, requisitos, recomendadas, deducidas, aLaVez, bastaCursada, bastaUna, creditosMinimos }) => ({
 		id, nombre, creditos, tipo, semestre, requisitos, recomendadas, deducidas, aLaVez, bastaCursada, bastaUna, creditosMinimos,
 	})),
@@ -100,26 +100,17 @@ const titulo = `${f.universidad}: ${f.titulo}`;
 
 	<section class="progreso" aria-labelledby="t-progreso">
 		<h2 id="t-progreso">{t.data.title}</h2>
-		<p>{t.data.text} {t.data.downloadNote}</p>
+		<p>{t.data.text} {t.data.downloadNote} {t.data.loadWhere} <a href={`${base}?elegir`}>{t.data.loadLink}</a>.</p>
 		<p class="botones">
 			<button type="button" id="descargar">{t.data.download}</button>
-			<button type="button" id="cargar">{t.data.load}</button>
 			<button type="button" id="vaciar">{t.data.clear}</button>
-			<input type="file" id="archivo" accept=".json,application/json" hidden aria-label={t.data.load} />
 		</p>
 		<p id="mensaje" role="status"></p>
 	</section>
 
 	{f.asignaturas.map((a) => <Detalle a={a} f={f} />)}
 
-	<dialog id="confirmar" class="confirmar" aria-labelledby="pregunta">
-		<p id="pregunta"></p>
-		<ul id="contenido-archivo"></ul>
-		<form method="dialog" class="botones">
-			<button value="no">{t.data.cancel}</button>
-			<button value="si" id="aceptar" class="principal"></button>
-		</form>
-	</dialog>
+	<Confirmar />
 
 	<script type="application/json" id="datos" set:html={JSON.stringify(datos).replace(/</g, '\\u003c')} />
 	<script>
