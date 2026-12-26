@@ -18,7 +18,7 @@ to the course guide and the date we checked it. The university's own information
 - Counts completed and remaining credits, and works out an approximate average grade.
 - Keeps your progress only in the browser, and lets you download it and load it as a JSON file.
 
-Universities: Oberta de Catalunya and Salamanca.
+Universities: Nacional de Educación a Distancia, Oberta de Catalunya and Salamanca.
 
 ## Structure
 

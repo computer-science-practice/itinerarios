@@ -17,7 +17,7 @@ a la guía y fecha de consulta, y siempre manda lo que diga la universidad.
 - Cuenta los créditos hechos y los que quedan, y calcula una media orientativa.
 - Guarda el progreso solo en el navegador, y deja descargarlo y cargarlo en un archivo JSON.
 
-Universidades: Oberta de Catalunya y Salamanca.
+Universidades: Nacional de Educación a Distancia, Oberta de Catalunya y Salamanca.
 
 ## Estructura
 
