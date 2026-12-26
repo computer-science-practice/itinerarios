@@ -1,7 +1,11 @@
 ---
 // Lo que se ve al pulsar una asignatura. El HTML va completo; el programa solo pone el estado de cada una.
-import { bloques, grupo, materias, numero, t, type Asignatura, type Ficha } from '../lib/planes';
-const { a, f } = Astro.props as { a: Asignatura; f: Ficha };
+import { materias, para, type Asignatura, type Ficha, type Lang } from '../lib/planes';
+const { a, f, lang } = Astro.props as { a: Asignatura; f: Ficha; lang: Lang };
+const { t, bloques, grupo, numero, oficial, propios } = para(lang);
+const { explicacion, falta, nota } = propios(a);
+/** Para seguir una frase tras dos puntos, sin estropear nombres como DevOps. */
+const minuscula = (x: string) => (/^\S*[A-Z]/.test(x.slice(1)) ? x : x[0].toLowerCase() + x.slice(1));
 const d = t.detail;
 const de = (id: string) => f.asignaturas.find((x) => x.id === id)!;
 const antes = [
@@ -17,14 +21,14 @@ const despues = f.asignaturas.filter((x) => [...x.requisitos, ...x.recomendadas,
 
 <dialog class="detalle" id={`d-${a.id}`} aria-labelledby={`n-${a.id}`}>
 	<div class="cabeza">
-		<h2 id={`n-${a.id}`}>{a.nombre}</h2>
+		<h2 id={`n-${a.id}`} lang={oficial}>{a.nombre}</h2>
 		<button type="button" class="cerrar" data-cierra aria-label={d.close}>×</button>
 	</div>
 	<p class="cr">
-		{numero(a.creditos)} {t.plan.credits} · {t.types[a.tipo].one}{a.semestre && <> · {t.plan.semester} {a.semestre}{a.anual && ` y ${a.semestre + 1}`}</>}
+		{numero(a.creditos)} {t.plan.credits} · {t.types[a.tipo].one}{a.semestre && <> · {t.plan.semester} {a.semestre}{a.anual && ` ${t.plan.and} ${a.semestre + 1}`}</>}
 	</p>
-	<p>{a.explicacion}</p>
-	{a.itinerarios.length > 0 && <p class="muted">{grupo(f).of} {a.itinerarios.join(' / ')}.</p>}
+	<p>{explicacion}</p>
+	{a.itinerarios.length > 0 && <p class="muted">{grupo(f).of} <span lang={oficial}>{a.itinerarios.join(' / ')}</span>.</p>}
 
 	<fieldset>
 		<legend>{d.status}</legend>
@@ -45,25 +49,25 @@ const despues = f.asignaturas.filter((x) => [...x.requisitos, ...x.recomendadas,
 		<ul class="relaciones">
 			{a.bloques.length > 0 && <li>{bloques(a)} <small>{d.recommended}</small></li>}
 			{antes.map((x) => (
-				<li data-rel={x.id}><button type="button" class="nombre" data-abre={x.id}>{de(x.id).nombre}</button> <small>{[x.tipo, ...x.extra].join(', ')}</small> <span class="marca" data-marca></span></li>
+				<li data-rel={x.id}><button type="button" class="nombre" data-abre={x.id} lang={oficial}>{de(x.id).nombre}</button> <small>{[x.tipo, ...x.extra].join(', ')}</small> <span class="marca" data-marca></span></li>
 			))}
 		</ul>
 	) : <p>{f.publicaRelaciones ? (a.fuente ? d.beforeNone : d.beforeNoGuide) : d.beforeUnknown}</p>}
-	{a.deducidas.length > 0 && <p class="muted">{d.deduced[0].toUpperCase() + d.deduced.slice(1)}: {d.deducedHelp[0].toLowerCase() + d.deducedHelp.slice(1)}</p>}
+	{a.deducidas.length > 0 && <p class="muted">{d.deduced[0].toUpperCase() + d.deduced.slice(1)}: {minuscula(d.deducedHelp)}</p>}
 	{a.creditosMinimos && <p>{d.minimum} {a.creditosMinimos}.</p>}
 	{despues.length > 0 && <>
 		<h3>{d.after}</h3>
 		<ul class="relaciones">
-			{despues.map((x) => <li data-rel={x.id}><button type="button" class="nombre" data-abre={x.id}>{x.nombre}</button> <span class="marca" data-marca></span></li>)}
+			{despues.map((x) => <li data-rel={x.id}><button type="button" class="nombre" data-abre={x.id} lang={oficial}>{x.nombre}</button> <span class="marca" data-marca></span></li>)}
 		</ul>
 	</>}
 
 	{a.nuestras.length > 0 && <>
 		<h3>{d.practice}</h3>
-		<ul>{a.nuestras.map((m) => <li><a href={`/${m}/`}>{materias[m].es}</a></li>)}</ul>
-		<p>{a.falta ? <><strong>{d.partial}</strong> {a.falta[0].toLowerCase() + a.falta.slice(1)}</> : d.whole}</p>
+		<ul>{a.nuestras.map((m) => <li><a href={lang === 'es' ? `/${m}/` : `/${m}/${lang}/`}>{materias[m][lang]}</a></li>)}</ul>
+		<p>{falta ? <><strong>{d.partial}</strong> {minuscula(falta)}</> : d.whole}</p>
 		<p class="muted">{d.complement}</p>
 	</>}
-	{a.nota && <p class="muted">{a.nota}</p>}
+	{nota && <p class="muted">{nota}</p>}
 	{a.fuente && <p><a href={a.fuente}>{d.guide}</a></p>}
 </dialog>

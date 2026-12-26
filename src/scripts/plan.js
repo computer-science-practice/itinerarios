@@ -9,7 +9,7 @@ const $$ = (/** @type {string} */ s, raiz = document) => [...raiz.querySelectorA
 const datos = JSON.parse($('#datos').textContent);
 const { siglas, asignaturas, t } = datos;
 const porId = Object.fromEntries(asignaturas.map((a) => [a.id, a]));
-const num = (n, dec = 1) => String(Math.round(n * 10 ** dec) / 10 ** dec).replace('.', ',');
+const num = (n, dec = 1) => String(Math.round(n * 10 ** dec) / 10 ** dec).replace('.', datos.decimal);
 const mensaje = (texto) => ($('#mensaje').textContent = texto);
 
 let progreso = vacio();

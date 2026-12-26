@@ -1,0 +1,53 @@
+---
+// Elegir universidad y cargar un progreso guardado. La misma plantilla para los dos idiomas.
+import Base from '../layouts/Base.astro';
+import Confirmar from './Confirmar.astro';
+import { fichas, nombre, para, type Lang } from '../lib/planes';
+import { CLAVE } from '../lib/progreso.js';
+const { lang } = Astro.props as { lang: Lang };
+const { t, modalidad, oficial, ruta } = para(lang);
+const destinos = Object.fromEntries(fichas.map((f) => [f.siglas.toLowerCase(), ruta(f)]));
+const datos = { destinos, nombres: Object.fromEntries(fichas.map((f) => [f.siglas.toLowerCase(), nombre(f)])), t: { home: t.home, data: t.data } };
+---
+
+<Base lang={lang}>
+	<!-- Quien ya tiene un plan abierto entra directamente en él, salvo que pida elegir otro. -->
+	<script is:inline slot="head" define:vars={{ CLAVE, destinos }}>
+		if (location.search !== '?elegir') {
+			try {
+				const { ultimo } = JSON.parse(localStorage.getItem(CLAVE));
+				if (Object.hasOwn(destinos, ultimo)) location.replace(destinos[ultimo]);
+			} catch {}
+		}
+	</script>
+	<h1>{t.home.title}</h1>
+	<p class="lead">{t.home.lead}</p>
+	{t.home.language && <p class="aviso">{t.home.language}</p>}
+	<h2>{t.home.choose}</h2>
+	<ul class="universidades">
+		{fichas.map((f) => (
+			<li>
+				<a href={ruta(f)}>
+					<strong lang={oficial}>{nombre(f)}</strong>
+					<span lang={oficial}>{f.titulo}</span>
+					<span class="datos">{modalidad(f)} · {f.creditos.total} {t.plan.credits} · {f.asignaturas.length} {t.home.subjects}</span>
+				</a>
+			</li>
+		))}
+	</ul>
+	<p class="muted">{t.home.more}</p>
+	<h2>{t.home.loadTitle}</h2>
+	<p>{t.home.loadText}</p>
+	<p class="botones">
+		<button type="button" id="cargar">{t.home.loadButton}</button>
+		<input type="file" id="archivo" accept=".json,application/json" hidden aria-label={t.home.loadButton} />
+	</p>
+	<p id="mensaje" role="status"></p>
+	<h2>{t.home.how}</h2>
+	<p>{t.home.howText}</p>
+	<Confirmar lang={lang} />
+	<script type="application/json" id="datos" set:html={JSON.stringify(datos).replace(/</g, '\\u003c')} />
+	<script>
+		import '../scripts/inicio.js';
+	</script>
+</Base>

@@ -1,20 +1,29 @@
 ---
 // Documento común: cabecera, contenido y pie, con el mismo aspecto que la portada del proyecto.
 import { GITHUB_ORG, PROJECT_NAME, TEAM_ANCHOR } from '@computer-science-practice/toolkit/project';
-import { base, t } from '../lib/planes';
+import { base, para, rutaDe, type Ficha, type Lang } from '../lib/planes';
 import '../styles/global.css';
 
 interface Props {
+	lang: Lang;
 	title?: string;
 	description?: string;
 	/** La página de un plan: lleva el enlace para cambiar de universidad y no lleva pie. */
-	plan?: boolean;
+	plan?: Ficha;
 }
-const { title = t.meta.title, description = t.meta.description, plan = false } = Astro.props;
+const { lang, plan } = Astro.props;
+const { t } = para(lang);
+const { title = t.meta.title, description = t.meta.description } = Astro.props;
+const otro: Lang = lang === 'es' ? 'en' : 'es';
+/** Esta misma página en un idioma. */
+const pagina = (l: Lang) => rutaDe(l, plan && `${plan.siglas.toLowerCase()}/`);
+const web = (l: Lang) => new URL(pagina(l), Astro.site).href;
+/** La portada del proyecto en este idioma. */
+const portada = lang === 'es' ? '/' : '/en/';
 ---
 
 <!doctype html>
-<html lang="es">
+<html lang={lang}>
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -33,19 +42,22 @@ const { title = t.meta.title, description = t.meta.description, plan = false } =
 		<slot name="head" />
 		<link rel="icon" href={`${base}favicon.png`} type="image/png" />
 		<link rel="apple-touch-icon" href={`${base}apple-touch-icon.png`} />
-		<link rel="canonical" href={new URL(Astro.url.pathname, Astro.site).href} />
+		<link rel="canonical" href={web(lang)} />
+		<link rel="alternate" hreflang="es" href={web('es')} />
+		<link rel="alternate" hreflang="en" href={web('en')} />
+		<link rel="alternate" hreflang="x-default" href={web('es')} />
 	</head>
 	<body>
 		<a class="skip-link" href="#contenido">{t.nav.skip}</a>
 		<header class="site-header">
 			<div class="container bar">
 				<div class="brands">
-					<a class="brand" href="/" translate="no"><img src={`${base}logo.png`} alt="" width="32" height="32" />{PROJECT_NAME}</a>
-					<a class="section" href={`${base}?elegir`}>{t.site}</a>
+					<a class="brand" href={portada} translate="no"><img src={`${base}logo.png`} alt="" width="32" height="32" />{PROJECT_NAME}</a>
+					<a class="section" href={`${rutaDe(lang)}?elegir`}>{t.site}</a>
 				</div>
 				<nav aria-label={t.nav.label}>
-					{plan && <a href={`${base}?elegir`}>{t.nav.change}</a>}
-					<a href="/#asignaturas">{t.nav.subjects}</a>
+					{plan && <a href={`${rutaDe(lang)}?elegir`}>{t.nav.change}</a>}
+					<a href={`${portada}#asignaturas`}>{t.nav.subjects}</a>
 					<label class="theme-select">
 						<select aria-label={t.nav.themeLabel}>
 							<option value="auto">{t.nav.themeAuto}</option>
@@ -53,6 +65,8 @@ const { title = t.meta.title, description = t.meta.description, plan = false } =
 							<option value="dark">{t.nav.themeDark}</option>
 						</select>
 					</label>
+					<!-- En el inicio, `?elegir` evita que se abra solo el último plan. -->
+					<a href={plan ? pagina(otro) : `${pagina(otro)}?elegir`} hreflang={otro} lang={otro} title={t.nav.languageLabel}>{t.nav.language}</a>
 				</nav>
 			</div>
 		</header>
@@ -62,8 +76,8 @@ const { title = t.meta.title, description = t.meta.description, plan = false } =
 				<div class="container bar">
 					<span translate="no">{PROJECT_NAME}</span>
 					<nav>
-						<a href={`/#${TEAM_ANCHOR}`}>{t.footer.team}</a>
-						<a href="/aviso-legal/">{t.footer.legal}</a>
+						<a href={`${portada}#${TEAM_ANCHOR}`}>{t.footer.team}</a>
+						<a href={lang === 'es' ? '/aviso-legal/' : '/en/legal-notice/'}>{t.footer.legal}</a>
 						<a href={`https://github.com/${GITHUB_ORG}`}>{t.footer.github}</a>
 					</nav>
 				</div>

@@ -1,0 +1,9 @@
+---
+import Plan from '../../components/Plan.astro';
+import { fichas, type Ficha } from '../../lib/planes';
+
+export const getStaticPaths = () => fichas.map((f) => ({ params: { plan: f.siglas.toLowerCase() }, props: { f } }));
+const { f } = Astro.props as { f: Ficha };
+---
+
+<Plan f={f} lang="en" />

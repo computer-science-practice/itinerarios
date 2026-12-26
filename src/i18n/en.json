@@ -1,0 +1,189 @@
+{
+  "site": "Pathways",
+  "meta": {
+    "title": "Pathways — Computer Science Practice",
+    "description": "See your university's Computer Engineering study plan year by year and record your progress."
+  },
+  "nav": {
+    "label": "Main navigation",
+    "skip": "Skip to content",
+    "subjects": "Subjects",
+    "change": "Change university",
+    "themeLabel": "Choose between light, dark or system theme",
+    "themeAuto": "Auto",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "language": "Español",
+    "languageLabel": "View this page in Spanish"
+  },
+  "footer": {
+    "team": "Project team",
+    "legal": "Legal notice",
+    "github": "Source code on GitHub"
+  },
+  "home": {
+    "title": "Computer Engineering study plans",
+    "lead": "Select your university to see the plan year by year, what each subject covers, which ones are best taken first and the credits you still need to finish.",
+    "choose": "Select your university",
+    "subjects": "subjects",
+    "more": "More universities will be added.",
+    "loadTitle": "Restore saved progress",
+    "loadText": "If you have a file with your progress, load it here. Your university's plan will open with the subjects you had marked.",
+    "loadButton": "Load my progress",
+    "loadUnknown": "The file belongs to a university that is not available on this website.",
+    "how": "Your progress is saved only in this browser",
+    "howText": "You do not need to create an account and no data is sent to any server. If you clear your browser data, your progress is lost: download the file regularly so that you can restore it here or on another device.",
+    "language": "These are degrees from Spanish universities. The names of subjects, degrees and universities are shown in their official language."
+  },
+  "unofficial": {
+    "title": "Computer Science Practice is not an official page and has no contact with the university.",
+    "text": "We have put this page together from what the university publishes. Plans change and there may be mistakes: before enrolling, always check",
+    "link": "the official page",
+    "tail": ", which takes precedence.",
+    "checked": "Last checked on",
+    "language": "This is a Spanish degree: the names of its subjects are shown in their official language."
+  },
+  "credits": {
+    "title": "Your credits",
+    "done": "passed",
+    "of": "of",
+    "left": "Remaining:",
+    "credits": "credits",
+    "leftNone": "You have passed all the credits",
+    "studying": "In progress",
+    "average": "Average",
+    "others": "Other electives",
+    "extra": "You have {n} additional credits in other electives, which are not added to the total.",
+    "averageNote": "Approximate average of the marks entered, weighted by the credits of each subject. Your university may calculate it differently."
+  },
+  "types": {
+    "basica": {
+      "one": "Foundation",
+      "many": "Foundation"
+    },
+    "obligatoria": {
+      "one": "Compulsory",
+      "many": "Compulsory"
+    },
+    "optativa": {
+      "one": "Elective",
+      "many": "Electives"
+    },
+    "tfg": {
+      "one": "Final project",
+      "many": "Final project"
+    }
+  },
+  "plan": {
+    "title": "Plan by year",
+    "help": "Tick the box of each subject you have passed. Select a subject's name to see what it covers, which ones are best taken first and the review material available.",
+    "years": [
+      "First year",
+      "Second year",
+      "Third year",
+      "Fourth year"
+    ],
+    "semester": "Semester",
+    "credits": "credits",
+    "short": "cr.",
+    "approvedLabel": "Passed:",
+    "ours": "With review material",
+    "slot": "Elective to be chosen",
+    "electives": "Electives",
+    "electivesHelp": "When you choose an elective, it moves to its semester in the plan. Credits to choose: {n}.",
+    "electivesFree": "The university does not publish the semester of each elective, so the ones you choose appear in this section. Credits to choose: {n}.",
+    "electivesChosen": "Chosen",
+    "electivesOthers": "Available ({n})",
+    "before": "Take first:",
+    "beforeRequired": "required",
+    "beforeMore": "and {n} more",
+    "beforeOneMore": "and one more",
+    "electivesDone": "You have chosen all the elective credits.",
+    "choose": "Choose",
+    "noscript": "Without JavaScript you can view the plan, but not mark subjects or open their details.",
+    "description": "Year-by-year study plan of {titulo} at {universidad}: what each subject covers, which ones are best taken first and remaining credits.",
+    "and": "and"
+  },
+  "track": {
+    "unknown": "Not chosen",
+    "required": "You must complete one of these groups to finish the degree. You can change your choice at any time without losing the subjects you have marked.",
+    "optional": "This is optional. You can change your choice at any time without losing the subjects you have marked.",
+    "sum": "It consists of {n} credits.",
+    "sumFinal": "It consists of {n} credits, including the {f} of the final project.",
+    "free": "Its subjects add up to {a} credits. The remaining {b} elective credits are your free choice.",
+    "names": {
+      "Itinerario": {
+        "name": "Track",
+        "credits": "From the track",
+        "tag": "In your track",
+        "of": "Part of the track:",
+        "outside": "Other electives, outside your track ({n})"
+      },
+      "Mención": {
+        "name": "Specialisation",
+        "credits": "From the specialisation",
+        "tag": "In your specialisation",
+        "of": "Part of the specialisation:",
+        "outside": "Other electives, outside your specialisation ({n})"
+      }
+    }
+  },
+  "detail": {
+    "close": "Close",
+    "status": "Status",
+    "pending": "Pending",
+    "studying": "In progress",
+    "approved": "Passed",
+    "grade": "Mark (optional)",
+    "gradeHelp": "From 5 to 10. If the subject was recognised through credit transfer, leave it empty.",
+    "gradeBad": "The mark must be a number from 5 to 10.",
+    "chosen": "Chosen elective",
+    "before": "Take first",
+    "beforeNone": "It does not require or recommend any previous subject.",
+    "beforeNoGuide": "It does not have a published guide yet, so its previous subjects are not known.",
+    "blocks": "All the {x} subjects",
+    "beforeUnknown": "This university does not publish which subjects are best taken first.",
+    "after": "Leads to",
+    "required": "required by the guide",
+    "recommended": "recommended by the guide",
+    "deduced": "added by us",
+    "deducedHelp": "The guide asks for this knowledge, but does not name the subject.",
+    "together": "or at the same time",
+    "attended": "having taken it is enough",
+    "oneOf": "one of them is enough",
+    "practice": "Review it with us",
+    "complement": "This is a complement, with summaries and exercises: it does not replace your university's material.",
+    "partial": "Content we do not include:",
+    "whole": "It includes all the topics in the guide.",
+    "minimum": "Passed credits required:",
+    "guide": "Official guide (in Spanish)",
+    "missingRequired": "The guide considers these subjects necessary, and they are not marked as passed:",
+    "missingOne": "You need to have passed one of these subjects:",
+    "missingRecommended": "It is recommended to have taken first:",
+    "blocksJoin": " and "
+  },
+  "data": {
+    "title": "Your progress",
+    "download": "Download",
+    "downloadNote": "The file contains the subjects you have ticked and the marks you have entered.",
+    "loadWhere": "To load a file, go to the",
+    "loadLink": "start page",
+    "clear": "Clear this plan",
+    "clearAsk": "Do you want to delete everything you have marked in this plan? This action cannot be undone.",
+    "clearYes": "Clear",
+    "cancel": "Cancel",
+    "loadAsk": "This browser already has progress saved in one of these plans. The file will replace it with the following:",
+    "loadYes": "Load",
+    "loadApproved": "passed",
+    "bad": "The file does not contain valid progress from this website or is damaged.",
+    "empty": "The file does not contain any marked subjects.",
+    "nothing": "There are no marked subjects.",
+    "cleared": "Plan cleared.",
+    "gone": "These subjects you had marked are no longer in the plan:",
+    "noStorage": "This browser does not allow data to be saved: your progress will be lost when you close the page."
+  },
+  "modes": {
+    "Presencial": "On campus",
+    "A distancia": "Distance learning"
+  }
+}

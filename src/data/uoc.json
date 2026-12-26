@@ -125,7 +125,10 @@
    "cobertura": "completa",
    "falta": null,
    "explicacion": "Aprender a programar desde cero: primero se piensa la solución en pasos y después se escribe en el lenguaje C. Condiciones, bucles, tablas y funciones son las piezas con las que se construye todo lo demás.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.554&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.554&Context=3&Locale=es",
+   "explicacionEn": "Learning to program from scratch: first you think through the solution in steps and then you write it in the C language. Conditions, loops, arrays and functions are the pieces from which everything else is built.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "555",
@@ -155,7 +158,10 @@
    "cobertura": "parte",
    "falta": "La lectura y escritura de archivos y el uso del depurador.",
    "explicacion": "La continuación de la programación en C, con problemas más grandes que hay que partir en trozos. Se usan listas, pilas y colas, y se aprende a calcular si un programa irá deprisa o se quedará corto.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.555&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.555&Context=3&Locale=es",
+   "explicacionEn": "The continuation of programming in C, with larger problems that have to be split into parts. Lists, stacks and queues are used, and you learn to work out whether a program will be fast or will fall short.",
+   "faltaEn": "Reading and writing files, and using the debugger.",
+   "notaEn": null
   },
   {
    "id": "556",
@@ -183,7 +189,10 @@
    "cobertura": "completa",
    "falta": null,
    "explicacion": "Qué es una organización, cómo se reparte el trabajo, de dónde sale el dinero y a qué riesgos se enfrenta. Ayuda a entender el lugar en el que acabarás trabajando, sea una empresa, una administración o una asociación.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.556&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.556&Context=3&Locale=es",
+   "explicacionEn": "What an organisation is, how work is shared out, where the money comes from and what risks it faces. It helps you understand the place where you will end up working, whether it is a company, a public body or an association.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "557",
@@ -211,7 +220,10 @@
    "cobertura": "completa",
    "falta": null,
    "explicacion": "Números complejos, matrices, sistemas de ecuaciones y espacios vectoriales. Termina con una aplicación muy visible: girar, mover y agrandar figuras, que es lo que hace un programa de gráficos en cada imagen.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.557&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.557&Context=3&Locale=es",
+   "explicacionEn": "Complex numbers, matrices, systems of equations and vector spaces. It ends with a very visible application: rotating, moving and enlarging shapes, which is what a graphics program does in every image.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "558",
@@ -242,7 +254,10 @@
    "cobertura": "completa",
    "falta": null,
    "explicacion": "Cómo cambian las cosas y cuánto se acumula: límites, derivadas, integrales y series. Con ello se puede encontrar el mejor valor posible, calcular un área o aproximar una función complicada por otra sencilla.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.558&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.558&Context=3&Locale=es",
+   "explicacionEn": "How things change and how much accumulates: limits, derivatives, integrals and series. With these you can find the best possible value, calculate an area or approximate a complicated function with a simpler one.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "570",
@@ -270,7 +285,10 @@
    "cobertura": "parte",
    "falta": "Dos módulos de ampliación, que no se evalúan: las aplicaciones del álgebra de Boole y la teoría de conjuntos.",
    "explicacion": "Pasar una frase a un lenguaje exacto y demostrar, paso a paso, si una conclusión se sigue de lo que ya se sabe. Es la forma de razonar que hay debajo de la programación, las bases de datos y parte de la inteligencia artificial.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.570&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.570&Context=3&Locale=es",
+   "explicacionEn": "Translating a sentence into an exact language and proving, step by step, whether a conclusion follows from what is already known. It is the kind of reasoning that underlies programming, databases and part of artificial intelligence.",
+   "faltaEn": "Two extension modules, which are not assessed: the applications of Boolean algebra and set theory.",
+   "notaEn": null
   },
   {
    "id": "568",
@@ -301,7 +319,10 @@
    "cobertura": "completa",
    "falta": null,
    "explicacion": "Describir datos, medir la incertidumbre y decidir con una muestra lo que no se puede preguntar a todo el mundo. Incluye los contrastes de hipótesis y la recta que mejor resume la relación entre dos variables.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.568&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.568&Context=3&Locale=es",
+   "explicacionEn": "Describing data, measuring uncertainty and using a sample to decide what cannot be asked of everyone. It includes hypothesis tests and the line that best summarises the relationship between two variables.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "561",
@@ -331,7 +352,10 @@
    "cobertura": "parte",
    "falta": "El trabajo en equipo, las profesiones del sector y la programación en Python. La nuestra sirve para los métodos ágiles y el ciclo de vida del software.",
    "explicacion": "Hacer en grupo un pequeño proyecto de software con Python, organizándose con métodos ágiles. Se aprende tanto a repartir el trabajo y a documentarlo como a conocer a qué se dedica la gente de esta profesión.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.561&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.561&Context=3&Locale=es",
+   "explicacionEn": "Carrying out a small software project in Python as a group, organised with agile methods. You learn to share out and document the work, and also what people in this profession do.",
+   "faltaEn": "Teamwork, the professions in the sector and programming in Python. Ours is useful for agile methods and the software life cycle.",
+   "notaEn": "The guide asks you to have taken Fundamentos de programación, although the recommended order places both in the first semester."
   },
   {
    "id": "562",
@@ -359,7 +383,10 @@
    "cobertura": "completa",
    "falta": null,
    "explicacion": "De los ceros y unos a un procesador sencillo: cómo se guardan los números, cómo se hacen circuitos que calculan y cómo se consigue que recuerden. No hace falta saber nada antes.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.562&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.562&Context=3&Locale=es",
+   "explicacionEn": "From zeros and ones to a simple processor: how numbers are stored, how to build circuits that calculate and how to make them remember. No previous knowledge is needed.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "611",
@@ -388,7 +415,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "La física que hace posible la informática: circuitos eléctricos, campos eléctricos y magnéticos, y materiales semiconductores. También mira a la luz, con el láser y la holografía, por su papel en los ordenadores del futuro.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.611&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.611&Context=3&Locale=es",
+   "explicacionEn": "The physics that makes computing possible: electrical circuits, electric and magnetic fields, and semiconductor materials. It also looks at light, with lasers and holography, because of its role in the computers of the future.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "564",
@@ -421,7 +451,10 @@
    "cobertura": "completa",
    "falta": null,
    "explicacion": "Organizar un programa en objetos que se piden cosas unos a otros, primero en un diagrama y después en Java. Se ve qué debe esconder cada clase, cómo se relacionan y cuándo una puede heredar de otra.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.564&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.564&Context=3&Locale=es",
+   "explicacionEn": "Organising a program into objects that ask each other for things, first in a diagram and then in Java. It covers what each class should hide, how classes are related and when one can inherit from another.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "565",
@@ -449,7 +482,10 @@
    "cobertura": "completa",
    "falta": null,
    "explicacion": "Lo que hay alrededor de programar cuando el proyecto es grande: averiguar qué necesita el cliente, escribirlo sin ambigüedades y dibujarlo en diagramas UML. También presenta las distintas maneras de organizar el trabajo.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.565&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.565&Context=3&Locale=es",
+   "explicacionEn": "What surrounds programming when the project is large: finding out what the client needs, writing it down without ambiguity and drawing it in UML diagrams. It also introduces the different ways of organising the work.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "590",
@@ -479,7 +515,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Cómo diseñar una web o una aplicación que la gente entienda a la primera. Se investiga quién la va a usar, se hace un prototipo sencillo y se prueba con personas, cuidando también la accesibilidad.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.590&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.590&Context=3&Locale=es",
+   "explicacionEn": "How to design a website or an application that people understand straight away. You research who will use it, make a simple prototype and test it with people, also paying attention to accessibility.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "567",
@@ -511,7 +550,10 @@
    "cobertura": "completa",
    "falta": null,
    "explicacion": "Consultar y modificar bases de datos con SQL, y programar reglas dentro de ellas. Se ve además qué pasa cuando muchas personas cambian los mismos datos a la vez y cómo se usa una base de datos desde un programa en Java.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.567&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.567&Context=3&Locale=es",
+   "explicacionEn": "Querying and modifying databases with SQL, and programming rules inside them. It also covers what happens when many people change the same data at once and how to use a database from a Java program.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "585",
@@ -541,7 +583,10 @@
    "cobertura": "completa",
    "falta": null,
    "explicacion": "El camino completo para crear una base de datos: del problema a un diagrama, del diagrama a las tablas y de las tablas al disco. Enseña a evitar datos repetidos y a que las consultas vayan rápidas.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.585&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.585&Context=3&Locale=es",
+   "explicacionEn": "The complete path to creating a database: from the problem to a diagram, from the diagram to the tables and from the tables to the disk. It teaches how to avoid repeated data and make queries run fast.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "575",
@@ -572,7 +617,10 @@
    "cobertura": "parte",
    "falta": "Los servidores, los usuarios, las copias de seguridad, los servicios web y la dirección del departamento. Las nuestras sirven para la parte de red y de seguridad.",
    "explicacion": "Llevar la informática de una organización: servidores, usuarios, red, datos, servicios web y seguridad. Se mira desde el puesto de quien es responsable de que todo funcione, incluidas las leyes y las decisiones de gestión.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.575&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.575&Context=3&Locale=es",
+   "explicacionEn": "Running an organisation's IT: servers, users, network, data, web services and security. It is seen from the position of the person responsible for making everything work, including laws and management decisions.",
+   "faltaEn": "Servers, users, backups, web services and running the department. Ours are useful for the network and security parts.",
+   "notaEn": null
   },
   {
    "id": "563",
@@ -600,7 +648,10 @@
    "cobertura": "parte",
    "falta": "La comunicación oral con detalle y la ética profesional.",
    "explicacion": "Escribir textos técnicos claros y correctos: planificarlos, ordenar las ideas, unir bien las frases y puntuar. Se practica con los documentos que de verdad se escriben en el trabajo, y también se trata la comunicación oral.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.563&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.563&Context=3&Locale=es",
+   "explicacionEn": "Writing clear and correct technical texts: planning them, putting ideas in order, linking sentences well and punctuating. You practise with the documents that are really written at work, and oral communication is also covered.",
+   "faltaEn": "Oral communication in detail and professional ethics.",
+   "notaEn": null
   },
   {
    "id": "569",
@@ -632,7 +683,10 @@
    "cobertura": "completa",
    "falta": null,
    "explicacion": "Los grafos sirven para representar redes, mapas o relaciones, y aquí se aprende a recorrerlos y a encontrar el camino más corto. La segunda parte estudia por qué algunos problemas son tan difíciles que ningún ordenador los resuelve en un tiempo razonable.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.569&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.569&Context=3&Locale=es",
+   "explicacionEn": "Graphs are used to represent networks, maps or relationships, and here you learn to traverse them and find the shortest path. The second part studies why some problems are so hard that no computer solves them in a reasonable time.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "571",
@@ -662,7 +716,10 @@
    "cobertura": "parte",
    "falta": "Casi todo: cómo se planifica, se sigue y se cierra un proyecto, y cómo se dirige a las personas. La nuestra sirve para comparar los métodos clásicos con los ágiles.",
    "explicacion": "Cómo se planifica un proyecto, se sigue su marcha y se cierra bien, con el método más extendido en las empresas. Incluye la parte humana, como dirigir y negociar, y lo compara con los enfoques ágiles.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.571&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.571&Context=3&Locale=es",
+   "explicacionEn": "How a project is planned, monitored and properly closed, using the method most widespread in companies. It includes the human side, such as leading and negotiating, and compares it with agile approaches.",
+   "faltaEn": "Almost everything: how a project is planned, monitored and closed, and how people are led. Ours is useful for comparing traditional methods with agile ones.",
+   "notaEn": null
   },
   {
    "id": "573",
@@ -695,7 +752,10 @@
    "cobertura": "parte",
    "falta": "El detalle de las instrucciones, de la memoria caché y de la entrada y salida, la unidad de control y el ensamblador de un procesador real. La nuestra sirve de punto de partida.",
    "explicacion": "Cómo ejecuta un procesador cada instrucción, cómo se organiza la memoria para que no lo frene y cómo se comunica con los demás aparatos. Se practica mezclando C y ensamblador.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.573&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.573&Context=3&Locale=es",
+   "explicacionEn": "How a processor executes each instruction, how memory is organised so that it does not slow it down and how it communicates with other devices. You practise by mixing C and assembly.",
+   "faltaEn": "The details of instructions, cache memory and input and output, the control unit and the assembly language of a real processor. Ours serves as a starting point.",
+   "notaEn": "One section requires having taken programming and another only recommends it; it does not say which of the subjects."
   },
   {
    "id": "572",
@@ -727,7 +787,10 @@
    "cobertura": "parte",
    "falta": "Las redes multimedia en tiempo real, como las que hacen posibles las llamadas y las videollamadas.",
    "explicacion": "Cómo funciona Internet, desde los cables hasta la web, el correo o el vídeo. Se programan aplicaciones que se comunican por la red y se ven las bases de su seguridad.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.572&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.572&Context=3&Locale=es",
+   "explicacionEn": "How the Internet works, from the cables to the web, email or video. You program applications that communicate over the network and see the basics of its security.",
+   "faltaEn": "Real-time multimedia networks, such as those that make calls and video calls possible.",
+   "notaEn": "Knowing Java is enough if you have not taken the programming subject. Part of the material is in English."
   },
   {
    "id": "589",
@@ -760,7 +823,10 @@
    "cobertura": "parte",
    "falta": "El tiempo, el acuerdo entre equipos, la replicación y las transacciones repartidas. Las nuestras sirven para las transacciones en una sola base de datos, la comunicación indirecta, las redes entre iguales y la seguridad.",
    "explicacion": "Qué pasa cuando un programa se reparte entre muchos ordenadores que pueden fallar y que no comparten reloj. Se estudia cómo se ponen de acuerdo y cómo guardan copias de los datos, con ejemplos de servicios muy conocidos.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.589&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.589&Context=3&Locale=es",
+   "explicacionEn": "What happens when a program is spread across many computers that may fail and do not share a clock. It studies how they reach agreement and how they keep copies of the data, with examples from very well-known services.",
+   "faltaEn": "Time, agreement between computers, replication and distributed transactions. Ours are useful for transactions in a single database, indirect communication, peer-to-peer networks and security.",
+   "notaEn": "It is taught in English."
   },
   {
    "id": "566",
@@ -788,7 +854,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Qué hace el sistema operativo por los programas: repartir el procesador y la memoria, ordenar los archivos y coordinar lo que ocurre a la vez. Se combina la teoría con prácticas en un sistema de la familia UNIX.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.566&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.566&Context=3&Locale=es",
+   "explicacionEn": "What the operating system does for programs: sharing out the processor and memory, organising files and coordinating what happens at the same time. Theory is combined with practical work on a UNIX-family system.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "582",
@@ -819,7 +888,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Una visión general de la inteligencia artificial: buscar soluciones, jugar contra un rival, representar lo que se sabe y razonar con datos dudosos. Acaba con una introducción a los programas que aprenden de los ejemplos.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.582&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.582&Context=3&Locale=es",
+   "explicacionEn": "An overview of artificial intelligence: searching for solutions, playing against an opponent, representing what is known and reasoning with uncertain data. It ends with an introduction to programs that learn from examples.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "559",
@@ -845,7 +917,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Inglés para desenvolverse en los estudios y en el trabajo: leer, escribir, escuchar y hablar. Es la primera mitad del nivel B2, con más práctica que gramática.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.559&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.559&Context=3&Locale=es",
+   "explicacionEn": "English for getting by in your studies and at work: reading, writing, listening and speaking. It is the first half of level B2, with more practice than grammar.",
+   "notaEn": "It requires level B1 in English.",
+   "faltaEn": null
   },
   {
    "id": "560",
@@ -873,7 +948,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "La segunda mitad del nivel B2 de inglés, también centrada en comunicarse. Parte de las tareas se hacen en grupo y en directo, así que hay que contar con tiempo para coordinarse.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.560&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.560&Context=3&Locale=es",
+   "explicacionEn": "The second half of level B2 in English, also focused on communicating. Some of the tasks are done in groups and live, so you need to allow time to coordinate.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "586",
@@ -908,7 +986,10 @@
    "cobertura": "completa",
    "falta": null,
    "explicacion": "Soluciones ya probadas para problemas que se repiten al diseñar programas: los patrones. Se aprende a reconocer cuándo encaja cada uno y a aplicarlo en un caso práctico, con diagramas y código orientado a objetos.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.586&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.586&Context=3&Locale=es",
+   "explicacionEn": "Proven solutions for problems that come up again and again when designing programs: patterns. You learn to recognise when each one fits and to apply it in a practical case, with diagrams and object-oriented code.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "583",
@@ -941,7 +1022,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Hacer que un programa aprenda de los datos: agrupar lo que se parece, clasificar casos nuevos y construir redes neuronales. También trata los agentes, programas que actúan por su cuenta y cooperan entre ellos.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.583&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.583&Context=3&Locale=es",
+   "explicacionEn": "Getting a program to learn from data: grouping similar things, classifying new cases and building neural networks. It also deals with agents, programs that act on their own and cooperate with each other.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "607",
@@ -974,7 +1058,10 @@
    "cobertura": "parte",
    "falta": "Casi todo: las bases de datos repartidas y las que se usan para analizar datos. La nuestra da una primera idea de las alternativas a las tablas.",
    "explicacion": "Qué hacer cuando los datos no caben en un solo ordenador o cuando las tablas no son la mejor forma de guardarlos. Compara maneras de repartirlos y de prepararlos para tomar decisiones, desde el papel de quien diseña el sistema.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.607&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.607&Context=3&Locale=es",
+   "explicacionEn": "What to do when the data does not fit on a single computer or when tables are not the best way to store it. It compares ways of distributing data and preparing it for decision-making, from the role of the person who designs the system.",
+   "faltaEn": "Almost everything: distributed databases and those used to analyse data. Ours gives a first idea of the alternatives to tables.",
+   "notaEn": null
   },
   {
    "id": "578",
@@ -1009,7 +1096,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Por qué unos procesadores rinden más que otros y cómo medirlo sin engañarse. Estudia cómo se trabaja en varias instrucciones a la vez y qué cambia cuando hay varios procesadores que comparten la memoria.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.578&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.578&Context=3&Locale=es",
+   "explicacionEn": "Why some processors perform better than others and how to measure it without fooling yourself. It studies how several instructions are worked on at once and what changes when several processors share the memory.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "592",
@@ -1043,7 +1133,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Los ordenadores que hacen muchas cosas al mismo tiempo: procesadores de varios núcleos y tarjetas gráficas usadas para calcular. Se aprende a escribir programas que aprovechan esa potencia y a medir si de verdad van más rápido.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.592&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.592&Context=3&Locale=es",
+   "explicacionEn": "Computers that do many things at the same time: multi-core processors and graphics cards used for calculation. You learn to write programs that make use of that power and to measure whether they really run faster.",
+   "notaEn": "One section treats Arquitectura de computadores as necessary and another only recommends it.",
+   "faltaEn": null
   },
   {
    "id": "579",
@@ -1075,7 +1168,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Cómo describir con reglas exactas un lenguaje, sea un patrón de búsqueda o un lenguaje de programación, y cómo comprobar que un texto las cumple. Los autómatas y las gramáticas son las herramientas para hacerlo.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.579&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.579&Context=3&Locale=es",
+   "explicacionEn": "How to use exact rules to describe a language, whether it is a search pattern or a programming language, and how to check that a text follows them. Automata and grammars are the tools for doing so.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "604",
@@ -1107,7 +1203,10 @@
    "cobertura": "parte",
    "falta": "Casi todo: los pagos, la base de datos de una tienda, las leyes y la protección de los contenidos. La nuestra sirve para la parte de criptografía.",
    "explicacion": "Lo que hay detrás de una tienda en Internet: su base de datos, los pagos, la seguridad y las leyes que le afectan. Incluye cómo proteger los contenidos digitales y la creación de una tienda sencilla.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.604&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.604&Context=3&Locale=es",
+   "explicacionEn": "What lies behind an online shop: its database, payments, security and the laws that affect it. It includes how to protect digital content and the creation of a simple shop.",
+   "faltaEn": "Almost everything: payments, a shop's database, the laws and content protection. Ours is useful for the cryptography part.",
+   "notaEn": null
   },
   {
    "id": "580",
@@ -1140,7 +1239,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Cómo se convierte el código que escribe una persona en algo que el ordenador puede ejecutar. Se construye un traductor por fases: reconocer las palabras, comprobar la estructura, entender el significado y generar el resultado.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.580&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.580&Context=3&Locale=es",
+   "explicacionEn": "How the code a person writes is turned into something the computer can run. You build a translator in stages: recognising the words, checking the structure, understanding the meaning and generating the result.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "601",
@@ -1173,7 +1275,10 @@
    "cobertura": "parte",
    "falta": "La base matemática con detalle, las funciones resumen por dentro y los protocolos avanzados, como repartir un secreto o demostrar algo sin revelarlo. Las nuestras sirven para saber qué hace cada técnica y cuándo se usa.",
    "explicacion": "Las técnicas para guardar secretos y para demostrar quién eres por la red: cifrado, firmas digitales y certificados. Se ve la matemática que las sostiene y se programan algunas en Python.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.601&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.601&Context=3&Locale=es",
+   "explicacionEn": "The techniques for keeping secrets and for proving who you are over the network: encryption, digital signatures and certificates. You see the mathematics that supports them and program some of them in Python.",
+   "faltaEn": "The mathematical basis in detail, the inner workings of hash functions and advanced protocols, such as sharing a secret or proving something without revealing it. Ours are useful for knowing what each technique does and when it is used.",
+   "notaEn": null
   },
   {
    "id": "576",
@@ -1209,7 +1314,10 @@
    "cobertura": "parte",
    "falta": "La redundancia y el diseño de redes locales, el protocolo OSPF, las redes de área extensa, la calidad de servicio y la gestión de la red. Las nuestras sirven para las direcciones, los filtros y las redes privadas virtuales.",
    "explicacion": "Diseñar la red de una organización con varias sedes para que siga funcionando aunque algo falle. Trata el camino que siguen los datos, las conexiones a larga distancia y la seguridad, y sigue parte del temario de una certificación de Cisco.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.576&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.576&Context=3&Locale=es",
+   "explicacionEn": "Designing the network of an organisation with several sites so that it keeps working even if something fails. It covers the path data follows, long-distance connections and security, and follows part of the syllabus of a Cisco certification.",
+   "faltaEn": "Redundancy and local network design, the OSPF protocol, wide area networks, quality of service and network management. Ours are useful for addresses, filters and virtual private networks.",
+   "notaEn": "It calls the first two recommended subjects \"practically essential\"."
   },
   {
    "id": "600",
@@ -1242,7 +1350,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Decidir para qué quiere la tecnología una organización y en qué debe gastar, en lugar de comprar por comprar. Se pone en la piel de quien dirige la informática y tiene que unirla con la estrategia del negocio.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.600&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.600&Context=3&Locale=es",
+   "explicacionEn": "Deciding what an organisation wants technology for and what it should spend on, instead of buying for the sake of it. It puts you in the shoes of the person who runs IT and has to connect it with the business strategy.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "613",
@@ -1279,7 +1390,10 @@
    "cobertura": "parte",
    "falta": "Los árboles de búsqueda, las colas con prioridad, las tablas de dispersión y las colecciones de Java. Las nuestras sirven para el coste, las pilas, las colas, las listas y los árboles básicos.",
    "explicacion": "Elegir la mejor forma de guardar muchos datos según lo que se vaya a hacer con ellos: listas, árboles, tablas de dispersión o colas con prioridad. La diferencia entre acertar o no puede ser de segundos a horas.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.613&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.613&Context=3&Locale=es",
+   "explicacionEn": "Choosing the best way to store a lot of data depending on what will be done with it: lists, trees, hash tables or priority queues. The difference between getting it right or wrong can be seconds versus hours.",
+   "faltaEn": "Search trees, priority queues, hash tables and Java collections. Ours are useful for cost, stacks, queues, lists and basic trees.",
+   "notaEn": null
   },
   {
    "id": "577",
@@ -1312,7 +1426,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "El sistema operativo por dentro: cómo está organizado su núcleo y con qué criterios reparte el procesador, la memoria y los discos. En las prácticas se modifica el propio código de Linux.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.577&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.577&Context=3&Locale=es",
+   "explicacionEn": "The operating system from the inside: how its kernel is organised and what criteria it uses to share out the processor, memory and disks. In the practical work you modify the Linux code itself.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "591",
@@ -1344,7 +1461,10 @@
    "cobertura": "parte",
    "falta": "El nivel físico y el de enlace con detalle, las redes locales virtuales y la configuración de equipos de red. La nuestra sirve para las direcciones IP y el transporte.",
    "explicacion": "Los niveles más bajos de una red: cables, redes locales, conexiones sin hilos y direcciones IP. Se practica configurando equipos de red y se sigue parte del temario de una certificación de Cisco.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.591&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.591&Context=3&Locale=es",
+   "explicacionEn": "The lowest levels of a network: cables, local networks, wireless connections and IP addresses. You practise by configuring network equipment and follow part of the syllabus of a Cisco certification.",
+   "faltaEn": "The physical and link layers in detail, virtual local area networks and the configuration of network equipment. Ours is useful for IP addresses and transport.",
+   "notaEn": null
   },
   {
    "id": "596",
@@ -1376,7 +1496,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Los programas con los que una empresa lleva sus compras, ventas, clientes y proveedores, y para qué sirve cada uno. También explica por qué ponerlos en marcha es un proyecto difícil y qué fases tiene.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.596&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.596&Context=3&Locale=es",
+   "explicacionEn": "The programs a company uses to manage its purchases, sales, customers and suppliers, and what each one is for. It also explains why putting them into operation is a difficult project and what stages it has.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "599",
@@ -1406,7 +1529,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Cómo organiza su trabajo un departamento de informática: qué servicios ofrece, cómo atiende las averías y cómo introduce cambios sin parar a los demás. Usa guías de buenas prácticas muy extendidas, como ITIL.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.599&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.599&Context=3&Locale=es",
+   "explicacionEn": "How an IT department organises its work: what services it offers, how it deals with faults and how it introduces changes without stopping everyone else. It uses widespread good practice guides, such as ITIL.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "593",
@@ -1438,7 +1564,10 @@
    "cobertura": "parte",
    "falta": "La gestión de los cambios, la comprobación de los requisitos y las pruebas de aceptación automáticas.",
    "explicacion": "Averiguar qué necesita de verdad quien pide un programa, que casi nunca es lo primero que dice. Se profundiza en cómo obtener los requisitos, elegir los importantes, escribirlos y comprobar que el resultado los cumple.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.593&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.593&Context=3&Locale=es",
+   "explicacionEn": "Finding out what the person requesting a program really needs, which is almost never the first thing they say. It goes deeper into how to obtain requirements, choose the important ones, write them down and check that the result meets them.",
+   "faltaEn": "Change management, requirements validation and automated acceptance tests.",
+   "notaEn": "One section requires the subject and another only recommends it."
   },
   {
    "id": "587",
@@ -1474,7 +1603,10 @@
    "cobertura": "parte",
    "falta": "Los microservicios, las pruebas entre servicios, los contenedores y la entrega continua. Las nuestras sirven para la arquitectura en capas y los servicios REST.",
    "explicacion": "Construir una aplicación grande con muchos servicios pequeños que se comunican por la red. Se trabaja en Java y se aprende también a probarlos, empaquetarlos y publicar cambios a menudo sin romper nada.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.587&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.587&Context=3&Locale=es",
+   "explicacionEn": "Building a large application with many small services that communicate over the network. You work in Java and also learn to test them, package them and release changes often without breaking anything.",
+   "faltaEn": "Microservices, testing between services, containers and continuous delivery. Ours are useful for layered architecture and REST services.",
+   "notaEn": "One section requires both subjects (or equivalent knowledge) and another only recommends them."
   },
   {
    "id": "614",
@@ -1506,7 +1638,10 @@
    "cobertura": "completa",
    "falta": null,
    "explicacion": "Un repaso de las matemáticas de bachillerato: ecuaciones, matrices, funciones, derivadas e integrales. Está pensada para llegar con buena base a las asignaturas de matemáticas del grado.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.614&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.614&Context=3&Locale=es",
+   "explicacionEn": "A review of upper secondary school mathematics: equations, matrices, functions, derivatives and integrals. It is designed so that you reach the mathematics subjects of the degree with a good foundation.",
+   "notaEn": "It cannot be taken at the same time as Álgebra, Análisis matemático or Estadística, nor after passing any of them.",
+   "faltaEn": null
   },
   {
    "id": "595",
@@ -1539,7 +1674,10 @@
    "cobertura": "parte",
    "falta": "El emprendimiento en otras culturas y cómo presentar el proyecto en público.",
    "explicacion": "De un problema que tiene la gente a un negocio que lo resuelve: entrevistar, hacer prototipos y calcular si salen las cuentas. Sirve igual para montar algo propio que para proponer proyectos dentro de una empresa.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.595&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.595&Context=3&Locale=es",
+   "explicacionEn": "From a problem people have to a business that solves it: interviewing, making prototypes and calculating whether the numbers add up. It is just as useful for starting something of your own as for proposing projects within a company.",
+   "faltaEn": "Entrepreneurship in other cultures and how to present the project in public.",
+   "notaEn": null
   },
   {
    "id": "597",
@@ -1570,7 +1708,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Qué pasa cuando cada departamento de una empresa usa un programa distinto y ninguno se entiende con los demás. Con un caso práctico se ve cómo unirlos y cómo cambia la forma de trabajar.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.597&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.597&Context=3&Locale=es",
+   "explicacionEn": "What happens when each department of a company uses a different program and none of them can talk to the others. A practical case shows how to connect them and how the way of working changes.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "584",
@@ -1602,7 +1743,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Sacar conocimiento útil de muchos datos: limpiarlos, encontrar grupos, predecir y comprobar si la predicción vale. Continúa la estadística con métodos propios de la inteligencia artificial y termina con un caso completo.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.584&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.584&Context=3&Locale=es",
+   "explicacionEn": "Extracting useful knowledge from large amounts of data: cleaning it, finding groups, predicting and checking whether the prediction is any good. It continues statistics with methods from artificial intelligence and ends with a complete case.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "588",
@@ -1640,7 +1784,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Desarrollar un proyecto de software de principio a fin, por etapas cortas y con entregas, como en una empresa. Reúne lo aprendido en su itinerario: requisitos, diseño, programación en Java, pruebas y puesta en marcha.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.588&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.588&Context=3&Locale=es",
+   "explicacionEn": "Developing a software project from start to finish, in short stages and with deliveries, as in a company. It brings together what was learned in its track: requirements, design, Java programming, testing and release.",
+   "notaEn": "For the recommended subjects, it asks you to have the knowledge, not to have passed them.",
+   "faltaEn": null
   },
   {
    "id": "581",
@@ -1671,7 +1818,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Cómo guardar lo que se sabe de un tema para que un programa pueda relacionarlo y sacar conclusiones. Se centra en las ontologías y en la web semántica, donde los datos llevan escrito su significado.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.581&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.581&Context=3&Locale=es",
+   "explicacionEn": "How to store what is known about a topic so that a program can connect it and draw conclusions. It focuses on ontologies and on the semantic web, where data carries its meaning with it.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "574",
@@ -1709,7 +1859,10 @@
    "cobertura": "parte",
    "falta": "Las prácticas con Nmap, Wireshark, OpenSSL y Nessus. Para detectar intrusos usamos Suricata, y no Snort.",
    "explicacion": "Cómo se ataca una red y cómo se defiende: cortafuegos, detección de intrusos y comunicaciones cifradas. Es muy práctica y se trabaja en Linux con herramientas que usan los profesionales.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.574&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.574&Context=3&Locale=es",
+   "explicacionEn": "How a network is attacked and how it is defended: firewalls, intrusion detection and encrypted communications. It is very practical, and you work on Linux with tools used by professionals.",
+   "faltaEn": "The practical work with Nmap, Wireshark, OpenSSL and Nessus. To detect intruders we use Suricata, not Snort.",
+   "notaEn": "The recommended subjects are only for those who plan to take them at some point."
   },
   {
    "id": "594",
@@ -1742,7 +1895,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Programar los ordenadores diminutos que hay dentro de un electrodoméstico, un coche o una pulsera de actividad. Se conectan sensores, se cuida el consumo y se aprende a responder siempre a tiempo.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.594&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.594&Context=3&Locale=es",
+   "explicacionEn": "Programming the tiny computers inside a household appliance, a car or an activity tracker. You connect sensors, take care of power consumption and learn to always respond on time.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "598",
@@ -1773,7 +1929,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Un caso práctico en grupo, junto a estudiantes de administración de empresas, en el que hacéis de consultores. Hay que analizar una empresa y proponerle qué tecnologías nuevas adoptar y por qué.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.598&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.598&Context=3&Locale=es",
+   "explicacionEn": "A practical case in groups, together with business administration students, in which you act as consultants. You have to analyse a company and propose which new technologies it should adopt and why.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "615",
@@ -1799,7 +1958,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Unas trescientas horas de trabajo en una empresa, casi siempre a distancia, con una persona de allí que te orienta. Permite probar la profesión antes de terminar y aplicar lo aprendido.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.615&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.615&Context=3&Locale=es",
+   "explicacionEn": "Some three hundred hours of work in a company, almost always remotely, with someone there who guides you. It lets you try out the profession before finishing and apply what you have learned.",
+   "notaEn": "You must have passed half of the degree.",
+   "faltaEn": null
   },
   {
    "id": "616",
@@ -1827,7 +1989,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "El proyecto que cierra la carrera, sobre un tema del itinerario elegido. Se desarrolla con la ayuda de un profesor o profesora, se cuenta en una memoria y se defiende con una presentación en vídeo.",
-   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.616&Context=3&Locale=es"
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.616&Context=3&Locale=es",
+   "explicacionEn": "The project that closes the degree, on a topic from the chosen track. It is developed with the help of a lecturer, described in a report and defended with a video presentation.",
+   "notaEn": "It must be in an area of the chosen track. It is preferable to have finished the subjects in the track; at most, two at the same time.",
+   "faltaEn": null
   }
  ]
 }

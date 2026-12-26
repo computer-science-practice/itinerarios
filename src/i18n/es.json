@@ -12,9 +12,15 @@
     "themeLabel": "Elige entre tema claro, oscuro o el del sistema",
     "themeAuto": "Auto",
     "themeLight": "Claro",
-    "themeDark": "Oscuro"
+    "themeDark": "Oscuro",
+    "language": "English",
+    "languageLabel": "Ver esta página en inglés"
   },
-  "footer": { "team": "Equipo del proyecto", "legal": "Aviso legal", "github": "Código fuente en GitHub" },
+  "footer": {
+    "team": "Equipo del proyecto",
+    "legal": "Aviso legal",
+    "github": "Código fuente en GitHub"
+  },
   "home": {
     "title": "Planes de estudio de Ingeniería Informática",
     "lead": "Selecciona tu universidad para consultar el plan por cursos, el contenido de cada asignatura, cuáles conviene cursar antes y los créditos que te faltan para terminar.",
@@ -26,14 +32,16 @@
     "loadButton": "Cargar mi progreso",
     "loadUnknown": "El archivo corresponde a una universidad que no está disponible en esta web.",
     "how": "El progreso se guarda solo en este navegador",
-    "howText": "No es necesario crear una cuenta y los datos no se envían a ningún servidor. Si borras los datos del navegador, el progreso se pierde: descarga el archivo periódicamente para poder recuperarlo aquí o en otro equipo."
+    "howText": "No es necesario crear una cuenta y los datos no se envían a ningún servidor. Si borras los datos del navegador, el progreso se pierde: descarga el archivo periódicamente para poder recuperarlo aquí o en otro equipo.",
+    "language": ""
   },
   "unofficial": {
     "title": "Computer Science Practice no es una página oficial ni tiene contacto con la universidad.",
     "text": "La hemos hecho nosotros a partir de lo que publica la universidad. Los planes cambian y puede haber errores: antes de matricularte, consulta siempre",
     "link": "la página oficial",
     "tail": ", que tiene preferencia.",
-    "checked": "Consultado el"
+    "checked": "Consultado el",
+    "language": ""
   },
   "credits": {
     "title": "Tus créditos",
@@ -49,15 +57,32 @@
     "averageNote": "Media orientativa de las notas introducidas, ponderada por los créditos de cada asignatura. Tu universidad puede calcularla de otra forma."
   },
   "types": {
-    "basica": { "one": "Básica", "many": "Básicas" },
-    "obligatoria": { "one": "Obligatoria", "many": "Obligatorias" },
-    "optativa": { "one": "Optativa", "many": "Optativas" },
-    "tfg": { "one": "Trabajo final", "many": "Trabajo final" }
+    "basica": {
+      "one": "Básica",
+      "many": "Básicas"
+    },
+    "obligatoria": {
+      "one": "Obligatoria",
+      "many": "Obligatorias"
+    },
+    "optativa": {
+      "one": "Optativa",
+      "many": "Optativas"
+    },
+    "tfg": {
+      "one": "Trabajo final",
+      "many": "Trabajo final"
+    }
   },
   "plan": {
     "title": "Plan por cursos",
     "help": "Marca la casilla de las asignaturas que tengas aprobadas. Pulsa el nombre de una asignatura para consultar su contenido, cuáles conviene cursar antes y el material de repaso disponible.",
-    "years": ["Primero", "Segundo", "Tercero", "Cuarto"],
+    "years": [
+      "Primero",
+      "Segundo",
+      "Tercero",
+      "Cuarto"
+    ],
     "semester": "Semestre",
     "credits": "créditos",
     "short": "cr.",
@@ -75,7 +100,9 @@
     "beforeOneMore": "y otra más",
     "electivesDone": "Has elegido todos los créditos optativos.",
     "choose": "Elegir",
-    "noscript": "Sin JavaScript se puede consultar el plan, pero no marcar asignaturas ni abrir sus detalles."
+    "noscript": "Sin JavaScript se puede consultar el plan, pero no marcar asignaturas ni abrir sus detalles.",
+    "description": "Plan de estudios por cursos de {titulo} de la {universidad}: contenido de cada asignatura, cuáles conviene cursar antes y créditos pendientes.",
+    "and": "y"
   },
   "track": {
     "unknown": "Sin elegir",
@@ -85,8 +112,20 @@
     "sumFinal": "Consta de {n} créditos, incluidos los {f} del trabajo final.",
     "free": "Sus asignaturas suman {a} créditos. Los {b} créditos optativos restantes son de libre elección.",
     "names": {
-      "Itinerario": { "name": "Itinerario", "credits": "Del itinerario", "tag": "De tu itinerario", "of": "Es del itinerario de", "outside": "Otras optativas, fuera de tu itinerario ({n})" },
-      "Mención": { "name": "Mención", "credits": "De la mención", "tag": "De tu mención", "of": "Es de la mención de", "outside": "Otras optativas, fuera de tu mención ({n})" }
+      "Itinerario": {
+        "name": "Itinerario",
+        "credits": "Del itinerario",
+        "tag": "De tu itinerario",
+        "of": "Es del itinerario de",
+        "outside": "Otras optativas, fuera de tu itinerario ({n})"
+      },
+      "Mención": {
+        "name": "Mención",
+        "credits": "De la mención",
+        "tag": "De tu mención",
+        "of": "Es de la mención de",
+        "outside": "Otras optativas, fuera de tu mención ({n})"
+      }
     }
   },
   "detail": {
@@ -120,7 +159,8 @@
     "guide": "Guía oficial",
     "missingRequired": "La guía considera necesarias estas asignaturas, que no constan como aprobadas:",
     "missingOne": "Es necesario tener aprobada una de estas asignaturas:",
-    "missingRecommended": "Se recomienda haber cursado antes:"
+    "missingRecommended": "Se recomienda haber cursado antes:",
+    "blocksJoin": " y las "
   },
   "data": {
     "title": "Tu progreso",
@@ -141,5 +181,9 @@
     "cleared": "Plan vaciado.",
     "gone": "Estas asignaturas que habías marcado ya no figuran en el plan:",
     "noStorage": "Este navegador no permite guardar datos: el progreso se perderá al cerrar la página."
+  },
+  "modes": {
+    "Presencial": "Presencial",
+    "A distancia": "A distancia"
   }
 }

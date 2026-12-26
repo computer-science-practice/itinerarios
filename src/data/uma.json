@@ -107,7 +107,10 @@
    "cobertura": "parte",
    "falta": "Los circuitos eléctricos, los diodos, los transistores y las familias lógicas, que son su primera parte.",
    "explicacion": "Del transistor a los circuitos que recuerdan. Primero se mide y se simula cómo se comporta la electricidad en las piezas básicas, y después se diseñan circuitos con ceros y unos.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55364.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55364.pdf",
+   "explicacionEn": "From the transistor to circuits that remember. First you measure and simulate how electricity behaves in the basic components, and then you design circuits with zeros and ones.",
+   "faltaEn": "Electrical circuits, diodes, transistors and logic families, which are its first part.",
+   "notaEn": null
   },
   {
    "id": "102",
@@ -133,7 +136,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "La física que explica por qué funciona un chip: electricidad, magnetismo, ondas y materiales semiconductores. Incluye una introducción a la física cuántica.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55365.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55365.pdf",
+   "explicacionEn": "The physics that explains why a chip works: electricity, magnetism, waves and semiconductor materials. It includes an introduction to quantum physics.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "103",
@@ -162,7 +168,10 @@
    "cobertura": "parte",
    "falta": "El lenguaje C++: las nuestras usan C.",
    "explicacion": "Primeros pasos en la programación con C++, desde cero. Se aprende a plantear la solución, a repartirla en funciones y a guardar los datos en textos, registros y tablas.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55150.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55150.pdf",
+   "explicacionEn": "First steps in programming with C++, from scratch. You learn to work out the solution, divide it into functions and store data in strings, records and arrays.",
+   "faltaEn": "The C++ language: ours use C.",
+   "notaEn": null
   },
   {
    "id": "104",
@@ -191,7 +200,10 @@
    "cobertura": "parte",
    "falta": "La aritmética modular, los conjuntos, las relaciones, las funciones generatrices y la planaridad.",
    "explicacion": "Las matemáticas de lo que va a saltos: números enteros, conjuntos, maneras de contar y grafos. Se cierra con la lógica, y todo ello reaparece en los algoritmos y en la criptografía.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55366.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55366.pdf",
+   "explicacionEn": "The mathematics of things that move in jumps: whole numbers, sets, ways of counting and graphs. It closes with logic, and all of it reappears in algorithms and cryptography.",
+   "faltaEn": "Modular arithmetic, sets, relations, generating functions and planarity.",
+   "notaEn": null
   },
   {
    "id": "105",
@@ -220,7 +232,10 @@
    "cobertura": "parte",
    "falta": "La producción, que nosotros solo presentamos, y el sector informático.",
    "explicacion": "Qué es una empresa, cómo decide su estrategia y qué hace cada una de sus áreas. También trata el liderazgo, la responsabilidad social y cómo se crea una empresa nueva.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55152.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55152.pdf",
+   "explicacionEn": "What a company is, how it decides its strategy and what each of its areas does. It also covers leadership, social responsibility and how a new company is created.",
+   "faltaEn": "Production, which we only introduce, and the IT sector.",
+   "notaEn": null
   },
   {
    "id": "106",
@@ -248,7 +263,10 @@
    "cobertura": "parte",
    "falta": "Las funciones de varias variables, las ecuaciones diferenciales y las series de potencias.",
    "explicacion": "Derivadas e integrales con una y con varias variables, ecuaciones diferenciales y series. Es la base para optimizar, para simular y para entender cómo aprende una red neuronal.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55147.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55147.pdf",
+   "explicacionEn": "Derivatives and integrals with one and several variables, differential equations and series. It is the basis for optimising, simulating and understanding how a neural network learns.",
+   "faltaEn": "Functions of several variables, differential equations and power series.",
+   "notaEn": null
   },
   {
    "id": "107",
@@ -276,7 +294,10 @@
    "cobertura": "parte",
    "falta": "Los retículos, los grupos, los anillos y la factorización LU.",
    "explicacion": "Matrices, sistemas de ecuaciones y espacios vectoriales, con una parte más abstracta sobre las operaciones y sus propiedades. De esa parte salen, por ejemplo, los códigos que corrigen errores.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55148.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55148.pdf",
+   "explicacionEn": "Matrices, systems of equations and vector spaces, with a more abstract part about operations and their properties. That part gives rise, for example, to the codes that correct errors.",
+   "faltaEn": "Lattices, groups, rings and LU factorisation.",
+   "notaEn": null
   },
   {
    "id": "108",
@@ -304,7 +325,10 @@
    "cobertura": "parte",
    "falta": "La gestión del código, las pruebas y la calidad, que son la mayor parte. La nuestra sirve para las etapas de un proyecto, los ciclos de vida y los diagramas UML.",
    "explicacion": "Programar bien cuando el programa es grande y lo hace más de una persona. Se guardan versiones del código, se prueba y se revisa su calidad, y se conocen las etapas de un proyecto.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55156.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55156.pdf",
+   "explicacionEn": "Programming well when the program is large and more than one person works on it. You keep versions of the code, test it and review its quality, and learn about the stages of a project.",
+   "faltaEn": "Code management, testing and quality, which make up most of it. Ours is useful for the stages of a project, life cycles and UML diagrams.",
+   "notaEn": null
   },
   {
    "id": "109",
@@ -334,7 +358,10 @@
    "cobertura": "parte",
    "falta": "La lectura y escritura de archivos.",
    "explicacion": "Programación orientada a objetos con Java: clases, herencia, interfaces y errores. Se aprende a aprovechar lo que el lenguaje ya trae hecho, como sus colecciones de datos.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55151.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55151.pdf",
+   "explicacionEn": "Object-oriented programming with Java: classes, inheritance, interfaces and errors. You learn to make use of what the language already provides, such as its data collections.",
+   "faltaEn": "Reading and writing files.",
+   "notaEn": null
   },
   {
    "id": "110",
@@ -364,7 +391,10 @@
    "cobertura": "parte",
    "falta": "La programación con detalle en el ensamblador de un procesador real, RISC-V.",
    "explicacion": "Cómo ejecuta un procesador las instrucciones que recibe. Se programa en ensamblador, el lenguaje más cercano a la máquina, y se construye un procesador sencillo en un simulador.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55367.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55367.pdf",
+   "explicacionEn": "How a processor executes the instructions it receives. You program in assembly, the language closest to the machine, and build a simple processor in a simulator.",
+   "faltaEn": "Detailed programming in the assembly language of a real processor, RISC-V.",
+   "notaEn": null
   },
   {
    "id": "201",
@@ -396,7 +426,10 @@
    "cobertura": "parte",
    "falta": "La programación dinámica, la vuelta atrás y la ramificación y poda.",
    "explicacion": "Estrategias generales para resolver problemas y cómo saber si una solución será rápida. Se aprende a partir el problema, a no repetir cálculos y a descartar pronto lo que no lleva a nada.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55682.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55682.pdf",
+   "explicacionEn": "General strategies for solving problems and how to know whether a solution will be fast. You learn to split the problem up, not to repeat calculations and to quickly rule out what leads nowhere.",
+   "faltaEn": "Dynamic programming, backtracking and branch and bound.",
+   "notaEn": "It is taught at the same time as Estructuras de Datos and the two are coordinated."
   },
   {
    "id": "202",
@@ -427,7 +460,10 @@
    "cobertura": "parte",
    "falta": "Las consultas en bases de datos que no son relacionales, que nosotros solo presentamos.",
    "explicacion": "La primera toma de contacto con las bases de datos: diseñarlas, crear las tablas y consultarlas con SQL. También presenta las que guardan la información de otra manera, sin tablas.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55684.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55684.pdf",
+   "explicacionEn": "The first contact with databases: designing them, creating the tables and querying them with SQL. It also introduces those that store information in another way, without tables.",
+   "faltaEn": "Queries in non-relational databases, which we only introduce.",
+   "notaEn": null
   },
   {
    "id": "203",
@@ -456,7 +492,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Por qué un procesador hace varias cosas a la vez y qué problemas trae. Explica además cómo la memoria caché evita esperas y cómo se habla con discos y otros aparatos.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55153.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55153.pdf",
+   "explicacionEn": "Why a processor does several things at once and what problems that brings. It also explains how cache memory avoids waiting and how the computer talks to disks and other devices.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "204",
@@ -491,7 +530,10 @@
    "cobertura": "parte",
    "falta": "Los montículos, los árboles de búsqueda y las tablas de dispersión.",
    "explicacion": "Las distintas maneras de organizar datos en la memoria y cuándo conviene cada una. Empieza por los punteros y recorre listas, árboles, tablas de dispersión y grafos.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55683.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55683.pdf",
+   "explicacionEn": "The different ways of organising data in memory and when each one is suitable. It starts with pointers and goes through lists, trees, hash tables and graphs.",
+   "faltaEn": "Heaps, search trees and hash tables.",
+   "notaEn": null
   },
   {
    "id": "205",
@@ -519,7 +561,10 @@
    "cobertura": "parte",
    "falta": "Las series temporales y la estimación no paramétrica.",
    "explicacion": "Resumir datos, buscar relaciones entre ellos y sacar conclusiones con un margen de error conocido. Añade las series temporales, que estudian lo que cambia con el paso de los días o los años.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55149.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55149.pdf",
+   "explicacionEn": "Summarising data, looking for relationships in it and drawing conclusions with a known margin of error. It adds time series, which study what changes over days or years.",
+   "faltaEn": "Time series and non-parametric estimation.",
+   "notaEn": null
   },
   {
    "id": "206",
@@ -553,7 +598,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Una visión de conjunto de la inteligencia artificial en sus dos caras. Por un lado, programas que aprenden de los datos; por otro, programas que buscan soluciones y razonan con lo que saben.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55488.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55488.pdf",
+   "explicacionEn": "An overview of artificial intelligence and its two sides. On the one hand, programs that learn from data; on the other, programs that search for solutions and reason with what they know.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "207",
@@ -583,7 +631,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Dos formas nuevas de programar: la funcional, sin modificar los datos, y la concurrente, con varias tareas a la vez. También se hacen ventanas y botones que responden a quien los usa.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55681.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55681.pdf",
+   "explicacionEn": "Two new ways of programming: functional, without modifying data, and concurrent, with several tasks at once. You also make windows and buttons that respond to the person using them.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "208",
@@ -613,7 +664,10 @@
    "cobertura": "parte",
    "falta": "El nivel de enlace, las redes locales virtuales, la transferencia de archivos y los servicios multimedia.",
    "explicacion": "Qué pasa desde que pides una página hasta que aparece en la pantalla. Se recorren las capas de Internet, se programan aplicaciones que se comunican y se ven servicios como el correo y la nube.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55155.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55155.pdf",
+   "explicacionEn": "What happens from the moment you request a page until it appears on the screen. You go through the layers of the Internet, program applications that communicate and look at services such as email and the cloud.",
+   "faltaEn": "The link layer, virtual local area networks, file transfer and multimedia services.",
+   "notaEn": null
   },
   {
    "id": "209",
@@ -641,7 +695,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Cómo reparte el sistema operativo el procesador, la memoria y los archivos entre todos los programas. En las prácticas se usa Linux y se construye un pequeño intérprete de órdenes.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55154.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55154.pdf",
+   "explicacionEn": "How the operating system shares out the processor, memory and files among all the programs. In the practical work you use Linux and build a small command interpreter.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "210",
@@ -671,7 +728,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Qué es exactamente calcular y qué cosas no puede calcular ninguna máquina. Se llega a ello con autómatas y gramáticas, que sirven también para describir los lenguajes de programación.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55489.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55489.pdf",
+   "explicacionEn": "What exactly it means to compute and what no machine can compute. You get there through automata and grammars, which are also used to describe programming languages.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "301",
@@ -703,7 +763,10 @@
    "cobertura": "parte",
    "falta": "El plan de pruebas y la integración continua.",
    "explicacion": "Pasar de lo que necesita una organización al diseño de su aplicación, antes de escribir el código. Se usan diagramas, bocetos de pantallas y patrones, y se prepara cómo se va a probar.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55492.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55492.pdf",
+   "explicacionEn": "Going from what an organisation needs to the design of its application, before writing the code. Diagrams, screen sketches and patterns are used, and you prepare how it will be tested.",
+   "faltaEn": "The test plan and continuous integration.",
+   "notaEn": null
   },
   {
    "id": "302",
@@ -734,7 +797,10 @@
    "cobertura": "parte",
    "falta": "Los pagos electrónicos, la privacidad de los usuarios y los protocolos criptográficos avanzados.",
    "explicacion": "El primer contacto con la seguridad informática: cifrar, identificar a las personas y controlar quién entra. Se aplica al correo, a los pagos, a la web y a las redes inalámbricas.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55515.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55515.pdf",
+   "explicacionEn": "The first contact with computer security: encrypting, identifying people and controlling who gets in. It is applied to email, payments, the web and wireless networks.",
+   "faltaEn": "Electronic payments, user privacy and advanced cryptographic protocols.",
+   "notaEn": "Its guide recommends Redes y Sistemas Distribuidos, the former name of Redes y Servicios."
   },
   {
    "id": "306",
@@ -767,7 +833,10 @@
    "cobertura": "parte",
    "falta": "La gestión del espacio en el disco y la programación de paquetes y trabajos en el servidor.",
    "explicacion": "Llevar una base de datos por dentro: programar en el servidor, administrar el espacio y dar permisos. Se estudia cómo conservar los datos correctos cuando los cambia mucha gente.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55700.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55700.pdf",
+   "explicacionEn": "Running a database from the inside: programming on the server, managing space and granting permissions. You study how to keep the data correct when many people change it.",
+   "faltaEn": "Disk space management and programming packages and jobs on the server.",
+   "notaEn": null
   },
   {
    "id": "307",
@@ -805,7 +874,10 @@
    "cobertura": "parte",
    "falta": "Los mensajes entre servicios, su seguridad, los microservicios y los contenedores. Las nuestras sirven para los servicios REST, la arquitectura en capas y el guardado de los datos.",
    "explicacion": "Crear la parte de una aplicación web que no se ve, la que atiende las peticiones. Se divide en servicios pequeños que se comunican, y se aprende a empaquetarlos y a ponerlos en marcha.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55699.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55699.pdf",
+   "explicacionEn": "Creating the part of a web application that is not seen, the one that handles requests. It is divided into small services that communicate, and you learn to package them and put them into operation.",
+   "faltaEn": "Messaging between services, their security, microservices and containers. Ours are useful for REST services, layered architecture and data storage.",
+   "notaEn": null
   },
   {
    "id": "406",
@@ -831,7 +903,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "La parte legal y social de la profesión: datos personales, derechos sobre los programas e Internet. Enseña también cómo son los contratos y los proyectos, incluidos los de la administración.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55717.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55717.pdf",
+   "explicacionEn": "The legal and social side of the profession: personal data, rights over programs and the Internet. It also teaches what contracts and projects are like, including those with public bodies.",
+   "notaEn": "Its guide advises against it for anyone who is not about to finish the degree.",
+   "faltaEn": null
   },
   {
    "id": "450",
@@ -857,7 +932,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "El trabajo que cierra la carrera, con ayuda de un tutor o una tutora. Puede hacerse de forma individual o dentro de un equipo, sobre un tema propuesto o uno tuyo.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55641.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55641.pdf",
+   "explicacionEn": "The work that closes the degree, with the help of a supervisor. It can be done individually or as part of a team, on a proposed topic or one of your own.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "303",
@@ -887,7 +965,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Reunir los datos dispersos de una empresa para que ayuden a decidir. Se preparan en un almacén pensado para analizarlos y se muestran en informes y cuadros de mando.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55718.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55718.pdf",
+   "explicacionEn": "Bringing together a company's scattered data so that it helps with decisions. The data is prepared in a warehouse designed for analysis and shown in reports and dashboards.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "304",
@@ -915,7 +996,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "La parte humana de hacer software: cómo atendemos, recordamos y razonamos, y cómo trabajamos en grupo. Se practica hablar en público, negociar y convencer.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55691.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55691.pdf",
+   "explicacionEn": "The human side of making software: how we pay attention, remember and reason, and how we work in groups. You practise speaking in public, negotiating and persuading.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "305",
@@ -947,7 +1031,10 @@
    "cobertura": "parte",
    "falta": "Casi todo: el diseño de la red de una empresa y las normas para administrar sistemas. La nuestra sirve para los servicios en la nube.",
    "explicacion": "Diseñar la red de una empresa y mantener sus sistemas en marcha siguiendo normas reconocidas. Una parte se dedica a los servicios en la nube.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55719.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55719.pdf",
+   "explicacionEn": "Designing a company's network and keeping its systems running according to recognised standards. One part is devoted to cloud services.",
+   "faltaEn": "Almost everything: designing a company's network and the standards for managing systems. Ours is useful for cloud services.",
+   "notaEn": null
   },
   {
    "id": "308",
@@ -975,7 +1062,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Una forma distinta de calcular, que aprovecha las reglas de la física cuántica. Se programan circuitos sencillos con Python y algunos se ejecutan en un ordenador cuántico real.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55693.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55693.pdf",
+   "explicacionEn": "A different way of computing, which makes use of the rules of quantum physics. You program simple circuits with Python and run some of them on a real quantum computer.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "309",
@@ -1005,7 +1095,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Muchos ordenadores conectados que trabajan como uno solo, como los que hay detrás de los grandes servicios de Internet. Se configuran, se programan y se ve qué necesita un centro de datos.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55695.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55695.pdf",
+   "explicacionEn": "Many connected computers that work as one, like those behind the big Internet services. You configure them, program them and see what a data centre needs.",
+   "notaEn": "Its guide mentions Redes y Sistemas Distribuidos, the former name of Redes y Servicios.",
+   "faltaEn": null
   },
   {
    "id": "310",
@@ -1038,7 +1131,10 @@
    "cobertura": "parte",
    "falta": "Las tablas semánticas, los modelos de Herbrand, los resolutores automáticos y las alternativas a la lógica clásica.",
    "explicacion": "Escribir lo que se sabe en el lenguaje de la lógica para que un programa saque conclusiones por su cuenta. Se estudian métodos automáticos de demostración y el lenguaje Prolog.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55497.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55497.pdf",
+   "explicacionEn": "Writing what is known in the language of logic so that a program can draw conclusions on its own. You study automatic proof methods and the Prolog language.",
+   "faltaEn": "Semantic tableaux, Herbrand models, automatic solvers and alternatives to classical logic.",
+   "notaEn": null
   },
   {
    "id": "311",
@@ -1073,7 +1169,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Python para la inteligencia artificial, de la preparación de los datos al resultado final. Se construyen y se entrenan redes neuronales, algunas capaces de limpiar o generar imágenes.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55498.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55498.pdf",
+   "explicacionEn": "Python for artificial intelligence, from preparing the data to the final result. You build and train neural networks, some of them able to clean up or generate images.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "312",
@@ -1104,7 +1203,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Enseñar a jugar a un programa: resolver un rompecabezas, ganar a un rival o mover personajes con sentido. También se prueba a que aprenda solo, a base de premios y castigos.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55697.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55697.pdf",
+   "explicacionEn": "Teaching a program to play: solving a puzzle, beating an opponent or moving characters sensibly. You also try getting it to learn by itself, through rewards and punishments.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "314",
@@ -1135,7 +1237,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Los métodos clásicos con los que un programa aprende de ejemplos. Dedica atención a preparar los datos y a comprobar si lo aprendido funciona con casos nuevos.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55503.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55503.pdf",
+   "explicacionEn": "The classic methods by which a program learns from examples. It pays attention to preparing the data and checking whether what was learned works with new cases.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "315",
@@ -1167,7 +1272,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Construir un compilador, el programa que traduce lo que escribimos a algo que la máquina ejecuta. Se hace por fases y con herramientas que generan parte del trabajo.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55703.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55703.pdf",
+   "explicacionEn": "Building a compiler, the program that translates what we write into something the machine can run. It is done in stages and with tools that generate part of the work.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "316",
@@ -1199,7 +1307,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Para qué usa cada departamento de una empresa sus programas: ventas, almacén, personal o contabilidad. Se aprende a dibujar los procesos de trabajo y a valorar qué solución conviene.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55704.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55704.pdf",
+   "explicacionEn": "What each department of a company uses its programs for: sales, warehouse, staff or accounting. You learn to draw work processes and to assess which solution is suitable.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "317",
@@ -1236,7 +1347,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Preparar los equipos, los discos y la red de una empresa para que nada se pare aunque algo se rompa. Incluye el plan para recuperarse de un desastre y cuánto merece la pena gastar en él.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55721.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55721.pdf",
+   "explicacionEn": "Preparing a company's computers, disks and network so that nothing stops even if something breaks. It includes the plan for recovering from a disaster and how much it is worth spending on it.",
+   "notaEn": "The plan is designed for you to take it at the same time as Sistemas Virtualizados.",
+   "faltaEn": null
   },
   {
    "id": "318",
@@ -1270,7 +1384,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Hacer que un ordenador se comporte como si fueran muchos, con máquinas virtuales y contenedores. Se aprende a repartir la carga entre ellos y a automatizar su configuración.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55509.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55509.pdf",
+   "explicacionEn": "Making one computer behave as if it were many, with virtual machines and containers. You learn to share the load among them and to automate their configuration.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "320",
@@ -1300,7 +1417,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Cómo viajan los datos entre el procesador y los discos, y por qué unos son mucho más rápidos que otros. Va desde los conectores hasta los grandes sistemas de almacenamiento.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55499.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55499.pdf",
+   "explicacionEn": "How data travels between the processor and the disks, and why some disks are much faster than others. It ranges from connectors to large storage systems.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "321",
@@ -1332,7 +1452,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Los trucos con los que un procesador moderno gana velocidad: adelantarse, adivinar y hacer varias cosas a la vez. Se escriben programas que aprovechan varios núcleos y tarjetas gráficas.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55500.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55500.pdf",
+   "explicacionEn": "The tricks a modern processor uses to gain speed: getting ahead, guessing and doing several things at once. You write programs that make use of several cores and graphics cards.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "327",
@@ -1362,7 +1485,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Los grandes programas que unen toda la gestión de una empresa, conocidos como ERP. Se ve cómo se adaptan a cada negocio y cómo se conectan con otros sistemas mediante servicios.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55491.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55491.pdf",
+   "explicacionEn": "The large programs that bring together all of a company's management, known as ERP. You see how they are adapted to each business and how they connect with other systems through services.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "401",
@@ -1391,7 +1517,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Qué significa que un programa sea bueno y cómo conseguirlo de forma organizada. Trata las normas más usadas, la manera de medir, el control de los cambios y las pruebas.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55688.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55688.pdf",
+   "explicacionEn": "What it means for a program to be good and how to achieve it in an organised way. It covers the most widely used standards, how to measure, change control and testing.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "402",
@@ -1420,7 +1549,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Redes que se manejan con un programa central, en lugar de configurar los aparatos uno a uno. Se practica en simuladores y se prueba a que la inteligencia artificial ayude a gestionarlas.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55689.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55689.pdf",
+   "explicacionEn": "Networks managed by a central program, instead of by configuring the devices one by one. You practise in simulators and try using artificial intelligence to help manage them.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "404",
@@ -1450,7 +1582,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Circuitos hechos a medida para una tarea concreta, mucho más rápidos que un procesador normal. Se diseñan desde un lenguaje de alto nivel y se prueban en chips que se pueden reconfigurar.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55694.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55694.pdf",
+   "explicacionEn": "Circuits made to measure for a specific task, much faster than an ordinary processor. You design them from a high-level language and test them on chips that can be reconfigured.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "407",
@@ -1480,7 +1615,10 @@
    "cobertura": "parte",
    "falta": "Los modelos de cómputo, la jerarquía de Chomsky, las clases L y NL y la complejidad del aprendizaje automático.",
    "explicacion": "Una mirada a fondo a la dificultad de los problemas: cuánto tiempo y cuánta memoria exigen. Aborda la gran pregunta abierta de la informática, si P y NP son lo mismo.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55702.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55702.pdf",
+   "explicacionEn": "An in-depth look at how hard problems are: how much time and how much memory they demand. It tackles the great open question of computer science, whether P and NP are the same.",
+   "faltaEn": "Models of computation, the Chomsky hierarchy, the classes L and NL and the complexity of machine learning.",
+   "notaEn": null
   },
   {
    "id": "408",
@@ -1515,7 +1653,10 @@
    "cobertura": "parte",
    "falta": "Casi todo: el presupuesto, la oferta, la planificación, el seguimiento y el cierre. La nuestra sirve para los métodos y los ciclos de vida.",
    "explicacion": "Dirigir un proyecto de principio a fin: preparar la oferta, planificar, seguir la marcha y cerrarlo. Se trabaja sobre un caso real en el que hay que tomar esas decisiones.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55705.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55705.pdf",
+   "explicacionEn": "Managing a project from start to finish: preparing the bid, planning, monitoring progress and closing it. You work on a real case in which those decisions have to be made.",
+   "faltaEn": "Almost everything: the budget, the bid, planning, monitoring and closing. Ours is useful for methods and life cycles.",
+   "notaEn": null
   },
   {
    "id": "409",
@@ -1547,7 +1688,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Ponerse en el lugar de quien asesora a una empresa sobre su tecnología. Se aprende a preguntar, a encontrar el problema, a proponer una solución y a calcular si compensa.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55706.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55706.pdf",
+   "explicacionEn": "Putting yourself in the place of someone who advises a company on its technology. You learn to ask questions, find the problem, propose a solution and calculate whether it pays off.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "410",
@@ -1577,7 +1721,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Razonar cuando la información es dudosa, incompleta o imprecisa. Se usan probabilidades, reglas y lógica difusa, que admite respuestas intermedias entre el sí y el no.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55701.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55701.pdf",
+   "explicacionEn": "Reasoning when information is doubtful, incomplete or imprecise. Probabilities, rules and fuzzy logic are used; the latter allows answers in between yes and no.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "411",
@@ -1610,7 +1757,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Robots que se mueven solos y tienen que averiguar dónde están. Se estudia cómo construyen un mapa con sensores que se equivocan y cómo eligen el camino esquivando obstáculos.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55504.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55504.pdf",
+   "explicacionEn": "Robots that move by themselves and have to find out where they are. You study how they build a map with sensors that make mistakes and how they choose their path while avoiding obstacles.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "412",
@@ -1647,7 +1797,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Las redes neuronales profundas, que están detrás de los avances recientes. Se ven las que reconocen imágenes, las que inventan otras nuevas y las que trabajan con textos.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55505.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55505.pdf",
+   "explicacionEn": "Deep neural networks, which are behind recent advances. You see those that recognise images, those that invent new ones and those that work with text.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "413",
@@ -1682,7 +1835,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Montar servidores y redes escribiendo código, sin tocar los aparatos, en la nube o en la propia empresa. Se automatiza su instalación y se vigila que todo siga funcionando.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55720.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55720.pdf",
+   "explicacionEn": "Setting up servers and networks by writing code, without touching the devices, in the cloud or in the company itself. Their installation is automated and everything is monitored to make sure it keeps working.",
+   "notaEn": "The plan is designed for you to take it at the same time as Diseño de Redes para Organizaciones.",
+   "faltaEn": null
   },
   {
    "id": "414",
@@ -1712,7 +1868,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Organizar el servicio que da el departamento de informática al resto de la empresa. Trata cómo se atienden las averías, cómo se hacen los cambios y qué normas internacionales ayudan.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55707.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55707.pdf",
+   "explicacionEn": "Organising the service the IT department provides to the rest of the company. It covers how faults are dealt with, how changes are made and which international standards help.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "415",
@@ -1743,7 +1902,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Programar sistemas que deben responder antes de un plazo, desde un pequeño aparato hasta una instalación grande. Se combinan las conexiones con el exterior y el reparto del tiempo entre tareas.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55716.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55716.pdf",
+   "explicacionEn": "Programming systems that must respond before a deadline, from a small device to a large installation. It combines connections with the outside world and the sharing of time between tasks.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "416",
@@ -1769,7 +1931,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Trabajar durante un tiempo en una empresa y conocer la profesión desde dentro. Son unas trescientas horas, y ocupan el lugar de dos asignaturas optativas.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_56681.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_56681.pdf",
+   "explicacionEn": "Working for a time in a company and getting to know the profession from the inside. It involves some three hundred hours and takes the place of two elective subjects.",
+   "notaEn": "Those who choose it take only three other free electives, instead of five.",
+   "faltaEn": null
   },
   {
    "id": "420",
@@ -1803,7 +1968,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Un ordenador completo dentro de un solo chip, como el de un móvil. Se diseñan circuitos con el lenguaje VHDL y se unen a un procesador para que trabajen juntos.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55507.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55507.pdf",
+   "explicacionEn": "A complete computer inside a single chip, like the one in a mobile phone. You design circuits with the VHDL language and connect them to a processor so that they work together.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "421",
@@ -1841,7 +2009,10 @@
    "cobertura": "parte",
    "falta": "El cableado, las redes locales virtuales, los enlaces de respaldo y las conexiones entre sedes. Las nuestras sirven para las direcciones, los nombres de dominio y las reglas de los cortafuegos.",
    "explicacion": "Diseñar la red de una empresa entera, desde los cables del edificio hasta la conexión entre sedes. Incluye los nombres, la salida a Internet y las normas sobre quién puede acceder a qué.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55508.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55508.pdf",
+   "explicacionEn": "Designing the network of an entire company, from the cables in the building to the connection between sites. It includes names, Internet access and the rules about who can access what.",
+   "faltaEn": "Cabling, virtual local area networks, backup links and connections between sites. Ours are useful for addresses, domain names and firewall rules.",
+   "notaEn": null
   },
   {
    "id": "423",
@@ -1876,7 +2047,10 @@
    "cobertura": "parte",
    "falta": "La primera mitad: transformación digital, arquitectura empresarial y tecnologías emergentes.",
    "explicacion": "Cómo cambia una organización cuando incorpora tecnología de verdad y no solo compra ordenadores. La otra mitad trata de emprender: probar una idea, buscar clientes y presentarla a inversores.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55495.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55495.pdf",
+   "explicacionEn": "How an organisation changes when it really adopts technology and does not just buy computers. The other half deals with entrepreneurship: testing an idea, looking for customers and presenting it to investors.",
+   "faltaEn": "The first half: digital transformation, enterprise architecture and emerging technologies.",
+   "notaEn": null
   },
   {
    "id": "801",
@@ -1906,7 +2080,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Explorar datos y construir modelos para predecir lo que vendrá. Se analizan redes sociales, se hacen recomendaciones y se resuelven sistemas de ecuaciones enormes.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55516.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55516.pdf",
+   "explicacionEn": "Exploring data and building models to predict what is to come. You analyse social networks, make recommendations and solve huge systems of equations.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "803",
@@ -1934,7 +2111,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Programas de los que dependen vidas o mucho dinero y que no pueden fallar. Se analizan los peligros, se duplica lo importante y se comprueba el resultado con especial rigor.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55518.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55518.pdf",
+   "explicacionEn": "Programs on which lives or a lot of money depend and which cannot fail. The dangers are analysed, what is important is duplicated and the result is checked with special rigour.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "804",
@@ -1967,7 +2147,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Cómo medir cuánta información lleva un mensaje y cuánta puede pasar por un canal. Con ello se diseñan códigos que ocupan menos o que resisten los errores de la transmisión.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55519.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55519.pdf",
+   "explicacionEn": "How to measure how much information a message carries and how much can pass through a channel. This is used to design codes that take up less space or withstand transmission errors.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "808",
@@ -1993,7 +2176,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "La informática dentro de una fábrica: dibujar piezas, simular la producción y programar las máquinas. Se practica con las mismas herramientas que se usan en la industria.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55687.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55687.pdf",
+   "explicacionEn": "Computing inside a factory: drawing parts, simulating production and programming the machines. You practise with the same tools that are used in industry.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "809",
@@ -2022,7 +2208,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Automatizar una casa: luces, sensores de presencia y aparatos que se comunican entre sí. Se aprende conectando y programando los componentes.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55613.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55613.pdf",
+   "explicacionEn": "Automating a home: lights, presence sensors and devices that communicate with each other. You learn by connecting and programming the components.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "810",
@@ -2050,7 +2239,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Las redes que funcionan sin cables, desde Bluetooth hasta los móviles 5G y los satélites. Se ve cómo han evolucionado y se programan aplicaciones para ellas.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55614.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55614.pdf",
+   "explicacionEn": "Networks that work without cables, from Bluetooth to 5G mobile phones and satellites. You see how they have evolved and program applications for them.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "812",
@@ -2079,7 +2271,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Conseguir que un ordenador saque información de una foto. Se detectan bordes y objetos, se usan redes neuronales y se reconstruyen formas en tres dimensiones a partir de varias imágenes.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55616.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55616.pdf",
+   "explicacionEn": "Getting a computer to extract information from a photo. You detect edges and objects, use neural networks and reconstruct three-dimensional shapes from several images.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "813",
@@ -2105,7 +2300,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "La física que hace creíble un videojuego: choques, proyectiles, coches y barcos. Se aprende a calcular esos movimientos para que el juego los reproduzca.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55698.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55698.pdf",
+   "explicacionEn": "The physics that makes a video game believable: collisions, projectiles, cars and boats. You learn to calculate those movements so that the game can reproduce them.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "816",
@@ -2131,7 +2329,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Representar en el ordenador un mecanismo o una cola de espera para ver cómo se comportaría. Se hace con ecuaciones cuando el cambio es continuo y con probabilidades cuando va por sucesos.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55685.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55685.pdf",
+   "explicacionEn": "Representing a mechanism or a waiting line on the computer to see how it would behave. It is done with equations when the change is continuous and with probabilities when it goes by events.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "855",
@@ -2159,7 +2360,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Trabajar dentro de un sistema operativo, en lugar de usarlo desde fuera. Se aprende con proyectos, como escribir el programa que maneja un aparato o un sistema de archivos.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55625.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55625.pdf",
+   "explicacionEn": "Working inside an operating system, instead of using it from the outside. You learn through projects, such as writing the program that operates a device or a file system.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "856",
@@ -2188,7 +2392,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Formas avanzadas de representar el conocimiento, con lógicas en las que caben más valores que verdadero y falso. Incluye métodos matemáticos para encontrar conceptos en los datos.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55626.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55626.pdf",
+   "explicacionEn": "Advanced ways of representing knowledge, with logics that allow more values than true and false. It includes mathematical methods for finding concepts in data.",
+   "notaEn": "Its guide also mentions Sistemas Inteligentes I and II, which do not exist in this plan.",
+   "faltaEn": null
   },
   {
    "id": "861",
@@ -2216,7 +2423,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Hacer un videojuego con Unity, desde la idea y su documento de diseño hasta los personajes que toman decisiones. También explica cómo es la industria y qué perfiles trabajan en ella.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55631.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55631.pdf",
+   "explicacionEn": "Making a video game with Unity, from the idea and its design document to the characters that make decisions. It also explains what the industry is like and what kinds of professionals work in it.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "862",
@@ -2245,7 +2455,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Programar robots de tres clases: brazos que cogen objetos, robots muy pequeños y robots con movilidad propia. Se estudia cómo se mueven y cómo se orientan.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55632.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55632.pdf",
+   "explicacionEn": "Programming three kinds of robots: arms that pick up objects, very small robots and robots that can move around. You study how they move and how they find their bearings.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "865",
@@ -2271,7 +2484,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Los programas que controlan una fábrica y los que la conectan con las oficinas. Se recogen datos de los sensores, se muestran en una pantalla y se gestionan las alarmas.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55635.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55635.pdf",
+   "explicacionEn": "The programs that control a factory and those that connect it with the offices. Data is collected from sensors, shown on a screen, and alarms are managed.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "866",
@@ -2301,7 +2517,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Los chips que se pueden volver a configurar después de fabricados, llamados FPGA. Se estudia cómo son por dentro y se diseñan circuitos para ellos con el lenguaje VHDL.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55636.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55636.pdf",
+   "explicacionEn": "Chips that can be configured again after they are manufactured, called FPGAs. You study what they are like inside and design circuits for them with the VHDL language.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "870",
@@ -2332,7 +2551,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Mejorar una imagen, separar lo que aparece en ella y describir sus formas. Se trata también cómo comprimirla y cómo analizar el movimiento en un vídeo.",
-   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55640.pdf"
+   "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55640.pdf",
+   "explicacionEn": "Improving an image, separating what appears in it and describing its shapes. It also covers how to compress it and how to analyse movement in a video.",
+   "faltaEn": null,
+   "notaEn": null
   },
   {
    "id": "N1",
@@ -2358,7 +2580,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Representar datos con gráficos para entenderlos de un vistazo y descubrir lo que una tabla esconde. Elegir mal el dibujo puede engañar, así que también hay que saber leerlos con cuidado.",
-   "fuente": null
+   "fuente": null,
+   "explicacionEn": "Representing data with charts in order to understand it at a glance and discover what a table hides. Choosing the wrong picture can be misleading, so you also have to know how to read them carefully.",
+   "notaEn": "It is in the plan, but it is not offered in the 2026-2027 academic year and does not have a guide yet: the explanation is based only on its name.",
+   "faltaEn": null
   },
   {
    "id": "N2",
@@ -2384,7 +2609,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Programas que aprenden probando: repiten lo que da buen resultado y evitan lo que no. Es la técnica con la que se han entrenado programas que ganan a los mejores jugadores de ajedrez o de go.",
-   "fuente": null
+   "fuente": null,
+   "explicacionEn": "Programs that learn by trying: they repeat what gives good results and avoid what does not. It is the technique used to train programs that beat the best chess or Go players.",
+   "notaEn": "It is in the plan, but it is not offered in the 2026-2027 academic year and does not have a guide yet: the explanation is based only on its name.",
+   "faltaEn": null
   },
   {
    "id": "N3",
@@ -2410,7 +2638,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Registros compartidos entre muchos ordenadores que nadie puede cambiar por su cuenta. Son la base de las criptomonedas y se han propuesto para otros usos, como seguir el recorrido de un producto.",
-   "fuente": null
+   "fuente": null,
+   "explicacionEn": "Records shared among many computers that nobody can change on their own. They are the basis of cryptocurrencies and have been proposed for other uses, such as tracking a product's journey.",
+   "notaEn": "It is in the plan, but it is not offered in the 2026-2027 academic year and does not have a guide yet: the explanation is based only on its name.",
+   "faltaEn": null
   },
   {
    "id": "N4",
@@ -2436,7 +2667,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Máquinas que miden lo que pasa a su alrededor y se corrigen solas, dirigidas por un programa. Une la informática con el control de aparatos reales, como un dron o un termostato.",
-   "fuente": null
+   "fuente": null,
+   "explicacionEn": "Machines that measure what is happening around them and correct themselves, directed by a program. It brings together computing and the control of real devices, such as a drone or a thermostat.",
+   "notaEn": "It is in the plan, but it is not offered in the 2026-2027 academic year and does not have a guide yet: the explanation is based only on its name.",
+   "faltaEn": null
   },
   {
    "id": "N5",
@@ -2462,7 +2696,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Un espacio para tecnologías que salen de la investigación más reciente. El nombre no concreta cuáles, así que habrá que esperar a la guía para saberlo.",
-   "fuente": null
+   "fuente": null,
+   "explicacionEn": "A space for technologies that come out of the most recent research. The name does not specify which ones, so we will have to wait for the guide to find out.",
+   "notaEn": "It is in the plan, but it is not offered in the 2026-2027 academic year and does not have a guide yet: the explanation is based only on its name.",
+   "faltaEn": null
   },
   {
    "id": "N6",
@@ -2488,7 +2725,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "La segunda asignatura del plan sobre tecnologías nacidas en la investigación. Tampoco su nombre dice cuáles se tratarán, ni si hará falta haber cursado la primera.",
-   "fuente": null
+   "fuente": null,
+   "explicacionEn": "The second subject in the plan about technologies born from research. Its name does not say which ones will be covered either, or whether you will need to have taken the first one.",
+   "notaEn": "It is in the plan, but it is not offered in the 2026-2027 academic year and does not have a guide yet: the explanation is based only on its name.",
+   "faltaEn": null
   },
   {
    "id": "N7",
@@ -2514,7 +2754,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Dibujar primero el programa en un modelo muy preciso y obtener de él parte del código de forma automática. Lo importante pasa a ser el modelo, y no cada línea escrita a mano.",
-   "fuente": null
+   "fuente": null,
+   "explicacionEn": "First drawing the program in a very precise model and then obtaining part of the code from it automatically. What matters becomes the model, rather than each line written by hand.",
+   "notaEn": "It is in the plan, but it is not offered in the 2026-2027 academic year and does not have a guide yet: the explanation is based only on its name.",
+   "faltaEn": null
   },
   {
    "id": "N8",
@@ -2540,7 +2783,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "La relación entre la lógica y los ordenadores: razonar con reglas exactas y hacer que una máquina lo compruebe. Sirve, por ejemplo, para demostrar que un programa es correcto.",
-   "fuente": null
+   "fuente": null,
+   "explicacionEn": "The relationship between logic and computers: reasoning with exact rules and having a machine check it. It is used, for example, to prove that a program is correct.",
+   "notaEn": "It is in the plan, but it is not offered in the 2026-2027 academic year and does not have a guide yet: the explanation is based only on its name.",
+   "faltaEn": null
   },
   {
    "id": "N9",
@@ -2566,7 +2812,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Materiales y aparatos de un tamaño miles de veces menor que el grosor de un cabello. A esa escala se fabrican los chips actuales, y la materia se comporta de otra manera.",
-   "fuente": null
+   "fuente": null,
+   "explicacionEn": "Materials and devices thousands of times smaller than the thickness of a hair. Today's chips are made at that scale, where matter behaves differently.",
+   "notaEn": "It is in the plan, but it is not offered in the 2026-2027 academic year and does not have a guide yet: the explanation is based only on its name.",
+   "faltaEn": null
   },
   {
    "id": "N10",
@@ -2592,7 +2841,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Encontrar la mejor solución posible cuando hay demasiadas para mirarlas todas, como al repartir paquetes o hacer horarios. Se buscan métodos que den una respuesta buena en poco tiempo.",
-   "fuente": null
+   "fuente": null,
+   "explicacionEn": "Finding the best possible solution when there are too many to look at them all, as when delivering parcels or making timetables. The aim is to find methods that give a good answer in a short time.",
+   "notaEn": "It is in the plan, but it is not offered in the 2026-2027 academic year and does not have a guide yet: the explanation is based only on its name.",
+   "faltaEn": null
   },
   {
    "id": "N11",
@@ -2618,7 +2870,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Que un ordenador trabaje con el lenguaje de las personas: traducir, resumir, buscar o responder. Es el campo del que han salido los asistentes con los que hoy se conversa.",
-   "fuente": null
+   "fuente": null,
+   "explicacionEn": "Getting a computer to work with human language: translating, summarising, searching or answering. It is the field that has given us the assistants people chat with today.",
+   "notaEn": "It is in the plan, but it is not offered in the 2026-2027 academic year and does not have a guide yet: the explanation is based only on its name.",
+   "faltaEn": null
   },
   {
    "id": "N12",
@@ -2644,7 +2899,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Llevar sonido y vídeo por la red sin cortes, sea una película, una llamada o una clase en directo. Importan tanto la compresión como el retraso con el que llega.",
-   "fuente": null
+   "fuente": null,
+   "explicacionEn": "Carrying sound and video over the network without interruptions, whether it is a film, a call or a live class. Compression matters as much as the delay with which it arrives.",
+   "notaEn": "It is in the plan, but it is not offered in the 2026-2027 academic year and does not have a guide yet: the explanation is based only on its name.",
+   "faltaEn": null
   },
   {
    "id": "N13",
@@ -2670,7 +2928,10 @@
    "cobertura": "ninguna",
    "falta": null,
    "explicacion": "Hacer aplicaciones para móviles y tabletas, que tienen pantalla pequeña, batería limitada y conexión que va y viene. Esas limitaciones cambian la manera de diseñar y de programar.",
-   "fuente": null
+   "fuente": null,
+   "explicacionEn": "Making applications for phones and tablets, which have a small screen, limited battery and a connection that comes and goes. Those limitations change the way you design and program.",
+   "notaEn": "It is in the plan, but it is not offered in the 2026-2027 academic year and does not have a guide yet: the explanation is based only on its name.",
+   "faltaEn": null
   }
  ]
 }

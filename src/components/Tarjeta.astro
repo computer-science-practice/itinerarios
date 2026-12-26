@@ -1,14 +1,15 @@
 ---
 // Una asignatura en el plan: casilla para darla por aprobada y nombre, que abre el detalle.
-import { grupo, lineaAntes, numero, t, type Asignatura, type Ficha } from '../lib/planes';
-const { a, f } = Astro.props as { a: Asignatura; f: Ficha };
+import { para, type Asignatura, type Ficha, type Lang } from '../lib/planes';
+const { a, f, lang } = Astro.props as { a: Asignatura; f: Ficha; lang: Lang };
+const { t, grupo, lineaAntes, numero, oficial } = para(lang);
 const antes = lineaAntes(a, f);
 ---
 
 <li class="tarjeta" data-id={a.id}>
 	<input type="checkbox" data-casilla aria-label={`${t.plan.approvedLabel} ${a.nombre}`} />
 	<div>
-		<button type="button" class="nombre" data-abre={a.id} aria-haspopup="dialog">{a.nombre}</button>
+		<button type="button" class="nombre" data-abre={a.id} aria-haspopup="dialog" lang={oficial}>{a.nombre}</button>
 		<span class="cr">{numero(a.creditos)} {t.plan.short} · {t.types[a.tipo].one}{a.nuestras.length > 0 && <> · {t.plan.ours}</>}</span>
 		{antes && <span class="cr">{antes}</span>}
 		{a.itinerarios.length > 0 && <span class="suya" data-suya hidden>{grupo(f).tag}</span>}
