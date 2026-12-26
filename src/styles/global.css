@@ -331,8 +331,15 @@ ul.tarjetas {
 	scroll-margin-top: 1rem;
 }
 
-.curso ul.ancho + h4 {
+#otras {
 	margin-top: 1rem;
+}
+
+#otras summary {
+	margin-bottom: 0.5rem;
+	color: var(--muted);
+	font-weight: 600;
+	cursor: pointer;
 }
 
 .curso h4 {

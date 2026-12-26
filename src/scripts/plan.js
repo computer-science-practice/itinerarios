@@ -34,6 +34,11 @@ function guarda() {
 	}
 }
 
+/** Con un itinerario elegido, las demás optativas empiezan plegadas. */
+function pliega() {
+	const otras = $('#otras');
+	if (otras) otras.open = delItinerario().length === 0;
+}
 /** Las asignaturas obligatorias del itinerario elegido. */
 const delItinerario = () => (Object.hasOwn(datos.itinerarios, grado().itinerario ?? '') ? datos.itinerarios[grado().itinerario] : []);
 const elegida = (id) => grado().elegidas.includes(id) || !!grado().asignaturas[id] || delItinerario().includes(id);
@@ -67,7 +72,7 @@ function marca(id) {
 }
 
 function pintaCreditos() {
-	const c = creditos(asignaturas, datos.creditos, grado());
+	const c = creditos(asignaturas, datos.creditos, grado(), delItinerario());
 	$('#hechos').textContent = num(c.hechos);
 	$('#barra').value = c.hechos;
 	const m = media(asignaturas, grado());
@@ -76,7 +81,18 @@ function pintaCreditos() {
 	if (m !== null) partes.push(`${t.credits.average} ${num(m, 2)}`);
 	$('#resumen').textContent = `${partes.join(' · ')}.`;
 	$('#media-nota').hidden = m === null;
-	for (const el of $$('[data-tipo]')) el.textContent = num(c.tipos[el.dataset.tipo].hechos);
+	for (const el of $$('[data-tipo]')) {
+		const tipo = c.tipos[el.dataset.tipo];
+		const caja = el.closest('div');
+		caja.hidden = !tipo;
+		if (!tipo) continue;
+		el.textContent = num(tipo.hechos);
+		$('[data-plan]', caja).textContent = num(tipo.plan);
+		if (el.dataset.tipo === 'optativa') $('dt', caja).textContent = c.tipos.itinerario ? t.credits.others : t.types.optativa.many;
+	}
+	const sobran = c.tipos.itinerario ? Math.max(0, c.tipos.optativa.hechos - c.tipos.optativa.plan) : 0;
+	$('#sobran').hidden = sobran === 0;
+	$('#sobran').textContent = sobran === 0 ? '' : t.credits.extra.replace('{n}', num(sobran));
 }
 
 function pintaOptativas() {
@@ -101,7 +117,9 @@ function pintaOptativas() {
 	}
 	const sueltas = $('#optativas-elegidas').children.length > 0;
 	$('#t-elegidas').hidden = !sueltas;
-	$('#t-por-elegir').hidden = !sueltas || lista.children.length === 0;
+	$('#otras').hidden = lista.children.length === 0;
+	const titulo = delItinerario().length ? t.plan.electivesOutside : t.plan.electivesOthers;
+	$('#otras summary').textContent = titulo.replace('{n}', String(lista.children.length));
 	const elegidas = optativasElegidas(asignaturas, grado(), delItinerario());
 	const quedan = huecos(datos.porSemestre, elegidas, datos.creditos.optativa);
 	for (const el of $$('[data-hueco]')) {
@@ -121,10 +139,9 @@ function pintaItinerario() {
 		const suya = $('[data-suya]', li);
 		if (suya) suya.hidden = !suyas.includes(li.dataset.id);
 	}
-	const suma = (ids) => num(ids.reduce((c, id) => c + porId[id].creditos, 0));
-	$('#avance-itinerario').textContent = suyas.length
-		? t.track.progress.replace('{a}', suma(suyas.filter((id) => grado().asignaturas[id]?.estado === 'aprobada'))).replace('{b}', suma(suyas))
-		: '';
+	const suman = suyas.reduce((c, id) => c + porId[id].creditos, 0);
+	const libres = datos.creditos.optativa - suman;
+	$('#libres-itinerario').textContent = suyas.length && libres > 0 ? t.track.free.replace('{a}', num(suman)).replace('{b}', num(libres)) : '';
 }
 
 function pintaDetalle(id) {
@@ -230,6 +247,8 @@ document.addEventListener('keydown', (e) => {
 	if (e.key === 'Escape' && !$('#confirmar').open && $('dialog.detalle[open]:not(:modal)')) cierra();
 });
 document.addEventListener('click', (e) => {
+	// El hueco de una optativa lleva a la lista: si está plegada, se abre.
+	if (e.target instanceof Element && e.target.closest('.hueco a')) $('#otras').open = true;
 	const el = e.target instanceof Element ? e.target.closest('[data-abre], [data-cierra], [data-elige]') : null;
 	if (!el) return;
 	if ('abre' in el.dataset) abre(el.dataset.abre, el);
@@ -242,7 +261,8 @@ document.addEventListener('change', (e) => {
 		if (el.value) grado().itinerario = el.value;
 		else delete grado().itinerario;
 		guarda();
-		return pinta();
+		pinta();
+		return pliega();
 	}
 	if (el.matches('[data-casilla]')) return ponEstado(el.closest('.tarjeta').dataset.id, el.checked ? 'aprobada' : '');
 	const d = el.closest('dialog.detalle');
@@ -301,6 +321,7 @@ $('#archivo').addEventListener('change', async (e) => {
 	notas.clear();
 	guarda();
 	pinta();
+	pliega();
 	mensaje(t.data.loaded);
 });
 $('#vaciar').addEventListener('click', async () => {
@@ -310,6 +331,7 @@ $('#vaciar').addEventListener('click', async () => {
 	notas.clear();
 	guarda();
 	pinta();
+	pliega();
 	mensaje(t.data.cleared);
 });
 
@@ -318,9 +340,11 @@ addEventListener('storage', (e) => {
 	if (e.key !== CLAVE && e.key !== null) return;
 	carga();
 	pinta();
+	pliega();
 });
 
 carga();
 progreso.ultimo = siglas;
 guarda();
 pinta();
+pliega();

@@ -39,6 +39,9 @@
     "leftNone": "Has completado todos los créditos",
     "studying": "Cursando",
     "average": "Media",
+    "track": "Del itinerario",
+    "others": "Otras optativas",
+    "extra": "Tienes {n} créditos de más en otras optativas: no cuentan para el total.",
     "averageNote": "Media orientativa de las notas que has puesto, según los créditos de cada asignatura. Tu universidad puede calcularla de otra forma."
   },
   "types": {
@@ -61,7 +64,8 @@
     "electivesHelp": "Elige las que quieras cursar y pasarán a su semestre en el plan. Te quedan {n} créditos por elegir.",
     "electivesFree": "Elige las que quieras cursar. La universidad no publica en qué semestre va cada una. Te quedan {n} créditos por elegir.",
     "electivesChosen": "Elegidas",
-    "electivesOthers": "Por elegir",
+    "electivesOthers": "Por elegir ({n})",
+    "electivesOutside": "Otras optativas, fuera de tu itinerario ({n})",
     "before": "Antes:",
     "beforeRequired": "necesaria",
     "beforeMore": "y {n} más",
@@ -76,7 +80,7 @@
     "optional": "No es obligatorio. Puedes cambiarlo cuando quieras: lo que hayas marcado no se pierde.",
     "sum": "Son {n} créditos.",
     "sumFinal": "Son {n} créditos, con los {f} del trabajo final incluidos.",
-    "progress": "Has aprobado {a} de los {b} créditos de sus asignaturas.",
+    "free": "Sus asignaturas suman {a} créditos. Los otros {b} optativos se hacen con las optativas que quieras.",
     "tag": "De tu itinerario",
     "of": "Es del itinerario de"
   },
@@ -106,8 +110,6 @@
     "complement": "Es un complemento, con resúmenes y ejercicios: no sustituye al material de tu universidad.",
     "partial": "Lo que no tratamos:",
     "whole": "Repasa todos los temas de su guía.",
-    "soon": "En preparación: una asignatura nuestra que encaja con esta.",
-    "soonMore": "Hay otra asignatura nuestra en preparación que también encaja.",
     "minimum": "Créditos superados que hacen falta:",
     "guide": "Guía oficial",
     "missingRequired": "La guía da por necesario algo que no tienes aprobado:",

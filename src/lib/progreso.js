@@ -78,19 +78,28 @@ export function leeNota(texto) {
 /**
  * Créditos hechos y cursando, por tipo y en total. Los que pasan del mínimo del plan no cuentan para el total:
  * hacer una optativa de más no acerca al título.
+ * Con un itinerario elegido, sus asignaturas se cuentan aparte (`itinerario`) y las demás optativas solo llenan los créditos
+ * libres: las que pasen de ahí van en `sobran`.
  * @param {Asignatura[]} asignaturas @param {Record<string, number>} plan créditos de cada tipo @param {Grado} grado
+ * @param {string[]} [delItinerario] las obligatorias del itinerario elegido
  */
-export function creditos(asignaturas, plan, grado) {
+export function creditos(asignaturas, plan, grado, delItinerario = []) {
 	/** @type {Record<string, { hechos: number, cursando: number, plan: number }>} */
 	const tipos = {};
 	for (const [tipo, n] of Object.entries(plan)) if (tipo !== 'total') tipos[tipo] = { hechos: 0, cursando: 0, plan: n };
+	if (delItinerario.length > 0) {
+		const suyos = asignaturas.filter((a) => delItinerario.includes(a.id)).reduce((s, a) => s + a.creditos, 0);
+		tipos.itinerario = { hechos: 0, cursando: 0, plan: suyos };
+		tipos.optativa.plan -= suyos;
+	}
 	for (const a of asignaturas) {
 		const estado = grado.asignaturas[a.id]?.estado;
-		if (estado === 'aprobada') tipos[a.tipo].hechos += a.creditos;
-		if (estado === 'cursando') tipos[a.tipo].cursando += a.creditos;
+		const tipo = delItinerario.includes(a.id) ? 'itinerario' : a.tipo;
+		if (estado === 'aprobada') tipos[tipo].hechos += a.creditos;
+		if (estado === 'cursando') tipos[tipo].cursando += a.creditos;
 	}
 	const suma = (/** @type {(t: { hechos: number, cursando: number, plan: number }) => number} */ f) => Object.values(tipos).reduce((s, t) => s + f(t), 0);
-	return { tipos, hechos: suma((t) => Math.min(t.hechos, t.plan)), cursando: suma((t) => t.cursando), plan: suma((t) => t.plan) };
+	return { tipos, hechos: suma((t) => Math.min(t.hechos, t.plan)), cursando: suma((t) => t.cursando), plan: suma((t) => t.plan), sobran: suma((t) => Math.max(0, t.hechos - t.plan)) };
 }
 
 /** Media de las notas puestas, ponderada por créditos; null si no hay ninguna. @param {Asignatura[]} asignaturas @param {Grado} grado */
