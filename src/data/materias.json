@@ -1,0 +1,78 @@
+{
+ "matematicas": {
+  "es": "Matemáticas para la Ingeniería",
+  "en": "Mathematics for Engineering"
+ },
+ "logica": {
+  "es": "Lógica",
+  "en": "Logic"
+ },
+ "algebra": {
+  "es": "Álgebra",
+  "en": "Algebra"
+ },
+ "calculo": {
+  "es": "Cálculo",
+  "en": "Calculus"
+ },
+ "grafos": {
+  "es": "Grafos y Complejidad",
+  "en": "Graphs and Complexity"
+ },
+ "estadistica": {
+  "es": "Estadística",
+  "en": "Statistics"
+ },
+ "fundamentos-programacion": {
+  "es": "Fundamentos de la Programación",
+  "en": "Programming Fundamentals"
+ },
+ "fundamentos-programacion-2": {
+  "es": "Fundamentos de la Programación II",
+  "en": "Programming Fundamentals II"
+ },
+ "programacion-orientada-objetos": {
+  "es": "Diseño y Programación Orientada a Objetos",
+  "en": "Object-Oriented Design and Programming"
+ },
+ "fundamentos-computadores": {
+  "es": "Fundamentos de Computadores",
+  "en": "Computer Fundamentals"
+ },
+ "bases-datos": {
+  "es": "Bases de Datos",
+  "en": "Databases"
+ },
+ "diseno-bases-datos": {
+  "es": "Diseño de Bases de Datos",
+  "en": "Database Design"
+ },
+ "ingenieria-software": {
+  "es": "Ingeniería del Software",
+  "en": "Software Engineering"
+ },
+ "diseno-software": {
+  "es": "Diseño de Software",
+  "en": "Software Design"
+ },
+ "redes-computadores": {
+  "es": "Redes de Computadores",
+  "en": "Computer Networks"
+ },
+ "seguridad-redes": {
+  "es": "Seguridad en Redes",
+  "en": "Network Security"
+ },
+ "organizaciones": {
+  "es": "Empresas y Organizaciones",
+  "en": "Business and Organisations"
+ },
+ "creacion-empresas": {
+  "es": "Creación de Empresas",
+  "en": "Entrepreneurship"
+ },
+ "comunicacion-profesional": {
+  "es": "Comunicación Profesional",
+  "en": "Professional Communication"
+ }
+}
