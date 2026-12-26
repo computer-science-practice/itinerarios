@@ -12,7 +12,8 @@ to the course guide and the date we checked it. The university's own information
 - Shows the plan by year and semester, with electives kept apart until you choose them.
 - For each subject, it explains what it is about, which ones to take first and which ones it leads to. It
   says whether the guide requires or recommends that relation, or whether we added it.
-- Links to the Computer Science Practice subjects that help you study it, and says what they do not cover.
+- Links to the Computer Science Practice subjects that help you review it, and says what they do not cover.
+  They are a complement, not a replacement for the university's own material.
 - Counts completed and remaining credits, and works out an approximate average grade.
 - Keeps your progress only in the browser, and lets you download it and load it as a JSON file.
 
