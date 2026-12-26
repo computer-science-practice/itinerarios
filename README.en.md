@@ -9,7 +9,8 @@ to the course guide and the date we checked it. The university's own information
 
 ## What it does
 
-- Shows the plan by year and semester, with electives kept apart until you choose them.
+- Shows the plan by year and semester, with electives kept apart until you choose them, and
+  lets you pick a specialisation at universities that offer them.
 - For each subject, it explains what it is about, which ones to take first and which ones it leads to. It
   says whether the guide requires or recommends that relation, or whether we added it.
 - Links to the Computer Science Practice subjects that help you review it, and says what they do not cover.
@@ -17,7 +18,7 @@ to the course guide and the date we checked it. The university's own information
 - Counts completed and remaining credits, and works out an approximate average grade.
 - Keeps your progress only in the browser, and lets you download it and load it as a JSON file.
 
-Universities: Salamanca.
+Universities: Oberta de Catalunya and Salamanca.
 
 ## Structure
 
