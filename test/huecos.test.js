@@ -17,3 +17,6 @@ test('si se elige de más en un semestre, sobra un hueco del último', () => {
 test('con todos los créditos elegidos no queda ningún hueco', () => {
 	assert.deepEqual(huecos(plan, [op(5), op(5), op(8, 12), op(8)], 30), { 5: 0, 6: 0, 7: 0, 8: 0 });
 });
+test('las que no tienen semestre ocupan los huecos por orden', () => {
+	assert.deepEqual(huecos({ 6: 24, 7: 30, 8: 18 }, [op(null), op(null, 24)], 72), { 6: 0, 7: 24, 8: 18 });
+});

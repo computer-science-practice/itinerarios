@@ -5,7 +5,7 @@
 /**
  * @typedef {'aprobada' | 'cursando'} Estado   Lo que no está marcado está pendiente y no se guarda.
  * @typedef {{ estado: Estado, nombre: string, nota?: number }} Marca
- * @typedef {{ plan: string, asignaturas: Record<string, Marca>, elegidas: string[] }} Grado
+ * @typedef {{ plan: string, asignaturas: Record<string, Marca>, elegidas: string[], itinerario?: string }} Grado   `itinerario`: el nombre de la mención o itinerario; sin él, aún no se sabe.
  * @typedef {{ formato: number, ultimo: string | null, grados: Record<string, Grado> }} Progreso
  * @typedef {{ id: string, nombre: string, creditos: number, tipo: string, semestre?: number | null, requisitos: string[], recomendadas: string[],
  *   deducidas: string[], aLaVez: string[], bastaCursada: string[], bastaUna: string[], creditosMinimos: number | null }} Asignatura
@@ -41,6 +41,7 @@ export function valida(dato) {
 			if (marca.estado === 'aprobada' && typeof marca.nota === 'number' && marca.nota >= 5 && marca.nota <= 10) g.asignaturas[id].nota = marca.nota;
 		}
 		if (Array.isArray(grado.elegidas)) g.elegidas = [...new Set(grado.elegidas.filter((x) => typeof x === 'string' && claveValida(x)))];
+		if (typeof grado.itinerario === 'string' && grado.itinerario !== '') g.itinerario = grado.itinerario.slice(0, 100);
 		limpio.grados[siglas] = g;
 	}
 	if (typeof dato.ultimo === 'string' && claveValida(dato.ultimo)) limpio.ultimo = dato.ultimo;
@@ -57,7 +58,7 @@ export function lee(texto) {
 }
 
 /** Si hay algo que merezca guardarse o descargarse. @param {Grado | undefined} grado */
-export const conDatos = (grado) => !!grado && (Object.keys(grado.asignaturas).length > 0 || grado.elegidas.length > 0);
+export const conDatos = (grado) => !!grado && (Object.keys(grado.asignaturas).length > 0 || grado.elegidas.length > 0 || !!grado.itinerario);
 
 /** Lo que se descarga: solo los grados con algo marcado. @param {Progreso} p @returns {Progreso} */
 export const paraDescargar = (p) => ({ ...p, grados: Object.fromEntries(Object.entries(p.grados).filter(([, g]) => conDatos(g))) });
@@ -133,7 +134,7 @@ export function desaparecidas(asignaturas, grado) {
 
 /**
  * Créditos de optativas que quedan por elegir en cada semestre. Si se elige de más en uno, sobran huecos en los otros:
- * se quitan empezando por el último.
+ * se quitan empezando por el último. Las que no tienen semestre fijo ocupan los huecos por orden, desde el primero.
  * @param {Record<string, number>} porSemestre @param {Asignatura[]} elegidas con su `semestre` @param {number} total
  * @returns {Record<string, number>}
  */
@@ -144,6 +145,12 @@ export function huecos(porSemestre, elegidas, total) {
 		const puestos = elegidas.filter((a) => String(a.semestre) === s).reduce((c, a) => c + a.creditos, 0);
 		quedan[s] = Math.max(0, n - puestos);
 	}
+	let sueltos = elegidas.filter((a) => !a.semestre).reduce((c, a) => c + a.creditos, 0);
+	for (const s of Object.keys(quedan).sort((a, b) => Number(a) - Number(b))) {
+		const ocupa = Math.min(sueltos, quedan[s]);
+		quedan[s] -= ocupa;
+		sueltos -= ocupa;
+	}
 	const faltanCreditos = Math.max(0, total - elegidas.reduce((c, a) => c + a.creditos, 0));
 	let sobran = Object.values(quedan).reduce((c, n) => c + n, 0) - faltanCreditos;
 	for (const s of Object.keys(quedan).sort((a, b) => Number(b) - Number(a))) {
@@ -153,3 +160,8 @@ export function huecos(porSemestre, elegidas, total) {
 	}
 	return quedan;
 }
+
+/** Optativas que cuentan como elegidas: las que elige el estudiante, las marcadas y las obligatorias de su itinerario.
+ * @param {Asignatura[]} asignaturas @param {Grado} grado @param {string[]} delItinerario @returns {Asignatura[]} */
+export const optativasElegidas = (asignaturas, grado, delItinerario) =>
+	asignaturas.filter((a) => a.tipo === 'optativa' && (grado.elegidas.includes(a.id) || !!grado.asignaturas[a.id] || delItinerario.includes(a.id)));
