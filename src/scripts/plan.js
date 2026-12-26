@@ -1,7 +1,7 @@
 // @ts-nocheck
 // La página de un plan: pinta el progreso guardado y responde a las casillas, los detalles y los botones.
 // Todo lo que se calcula está en lib/progreso.js.
-import { CLAVE, conDatos, creditos, desaparecidas, faltan, huecos, lee, leeNota, media, paraDescargar, une, vacio } from '../lib/progreso.js';
+import { CLAVE, conDatos, creditos, desaparecidas, faltan, huecos, lee, leeNota, media, optativasElegidas, paraDescargar, une, vacio } from '../lib/progreso.js';
 
 const $ = (/** @type {string} */ s, raiz = document) => raiz.querySelector(s);
 const $$ = (/** @type {string} */ s, raiz = document) => [...raiz.querySelectorAll(s)];
@@ -34,7 +34,9 @@ function guarda() {
 	}
 }
 
-const elegida = (id) => grado().elegidas.includes(id) || !!grado().asignaturas[id];
+/** Las asignaturas obligatorias del itinerario elegido. */
+const delItinerario = () => (Object.hasOwn(datos.itinerarios, grado().itinerario ?? '') ? datos.itinerarios[grado().itinerario] : []);
+const elegida = (id) => grado().elegidas.includes(id) || !!grado().asignaturas[id] || delItinerario().includes(id);
 
 function ponEstado(id, estado) {
 	const g = grado();
@@ -85,10 +87,10 @@ function pintaOptativas() {
 	for (const a of optativas) {
 		const li = $(`.tarjeta[data-id="${a.id}"]`);
 		const semestre = elegida(a.id) && a.semestre ? $(`.tarjetas[data-semestre="${a.semestre}"]`) : null;
-		const destino = semestre ?? lista;
+		const destino = semestre ?? (elegida(a.id) ? $('#optativas-elegidas') : lista);
 		if (li.parentElement !== destino) {
-			// En el semestre, delante del hueco; en la lista, en el orden del plan.
-			const siguiente = semestre ? $('.hueco', semestre) : $$('.tarjeta', lista).find((x) => optativas.findIndex((o) => o.id === x.dataset.id) > optativas.indexOf(a));
+			// En el semestre, delante del hueco; en las listas, en el orden del plan.
+			const siguiente = semestre ? $('.hueco', semestre) : $$('.tarjeta', destino).find((x) => optativas.findIndex((o) => o.id === x.dataset.id) > optativas.indexOf(a));
 			destino.insertBefore(li, siguiente ?? null);
 		}
 		$('.elegir', li).hidden = elegida(a.id);
@@ -97,14 +99,32 @@ function pintaOptativas() {
 	if (foco instanceof HTMLElement && foco !== document.activeElement && foco.isConnected) {
 		(foco.hidden ? $('.nombre', foco.closest('.tarjeta')) : foco).focus();
 	}
-	const elegidas = optativas.filter((a) => elegida(a.id));
+	const sueltas = $('#optativas-elegidas').children.length > 0;
+	$('#t-elegidas').hidden = !sueltas;
+	$('#t-por-elegir').hidden = !sueltas || lista.children.length === 0;
+	const elegidas = optativasElegidas(asignaturas, grado(), delItinerario());
 	const quedan = huecos(datos.porSemestre, elegidas, datos.creditos.optativa);
 	for (const el of $$('[data-hueco]')) {
 		el.hidden = quedan[el.dataset.hueco] === 0;
 		$('[data-n]', el).textContent = num(quedan[el.dataset.hueco]);
 	}
 	const falta = datos.creditos.optativa - elegidas.reduce((c, a) => c + a.creditos, 0);
-	$('#ayuda-optativas').textContent = falta <= 0 ? t.plan.electivesDone : t.plan.electivesHelp.replace('{n}', num(falta));
+	$('#ayuda-optativas').textContent = falta <= 0 ? t.plan.electivesDone : (optativas.some((a) => a.semestre) ? t.plan.electivesHelp : t.plan.electivesFree).replace('{n}', num(falta));
+}
+
+function pintaItinerario() {
+	const select = $('#itinerario');
+	if (!select) return;
+	const suyas = delItinerario();
+	select.value = suyas.length ? grado().itinerario : '';
+	for (const li of $$('.tarjeta')) {
+		const suya = $('[data-suya]', li);
+		if (suya) suya.hidden = !suyas.includes(li.dataset.id);
+	}
+	const suma = (ids) => num(ids.reduce((c, id) => c + porId[id].creditos, 0));
+	$('#avance-itinerario').textContent = suyas.length
+		? t.track.progress.replace('{a}', suma(suyas.filter((id) => grado().asignaturas[id]?.estado === 'aprobada'))).replace('{b}', suma(suyas))
+		: '';
 }
 
 function pintaDetalle(id) {
@@ -121,7 +141,7 @@ function pintaDetalle(id) {
 	const casilla = $('[data-elegida]', d);
 	if (casilla) {
 		casilla.checked = elegida(id);
-		casilla.disabled = !!m;
+		casilla.disabled = !!m || delItinerario().includes(id);
 	}
 	for (const li of $$('[data-rel]', d)) $('[data-marca]', li).textContent = marca(li.dataset.rel);
 
@@ -147,6 +167,7 @@ function errorNota(d, mal) {
 function pinta() {
 	const g = grado();
 	pintaOptativas();
+	pintaItinerario();
 	for (const li of $$('.tarjeta')) {
 		const m = g.asignaturas[li.dataset.id];
 		$('[data-casilla]', li).checked = m?.estado === 'aprobada';
@@ -217,6 +238,12 @@ document.addEventListener('click', (e) => {
 });
 document.addEventListener('change', (e) => {
 	const el = e.target;
+	if (el.matches('#itinerario')) {
+		if (el.value) grado().itinerario = el.value;
+		else delete grado().itinerario;
+		guarda();
+		return pinta();
+	}
 	if (el.matches('[data-casilla]')) return ponEstado(el.closest('.tarjeta').dataset.id, el.checked ? 'aprobada' : '');
 	const d = el.closest('dialog.detalle');
 	if (!d) return;

@@ -299,11 +299,40 @@ ul.tarjetas {
 	font-size: 0.875rem;
 }
 
+.itinerario h2 {
+	margin-bottom: 0.5rem;
+	font-size: 1.1rem;
+}
+
+.itinerario select {
+	max-width: 100%;
+	padding: 0.4rem 0.6rem;
+	font: inherit;
+	color: var(--text);
+	background: var(--surface);
+	border: 1px solid var(--muted);
+	border-radius: 0.5rem;
+}
+
+.itinerario p {
+	margin: 0.5rem 0;
+}
+
+.suya {
+	display: block;
+	font-size: 0.875rem;
+	font-weight: 600;
+}
+
 /* Plan */
 .curso h3 {
 	margin: 2rem 0 0.5rem;
 	font-size: 1.25rem;
 	scroll-margin-top: 1rem;
+}
+
+.curso ul.ancho + h4 {
+	margin-top: 1rem;
 }
 
 .curso h4 {

@@ -19,8 +19,11 @@ const datos = {
 	asignaturas: f.asignaturas.map(({ id, nombre, creditos, tipo, semestre, requisitos, recomendadas, deducidas, aLaVez, bastaCursada, bastaUna, creditosMinimos }) => ({
 		id, nombre, creditos, tipo, semestre, requisitos, recomendadas, deducidas, aLaVez, bastaCursada, bastaUna, creditosMinimos,
 	})),
-	t: { credits: t.credits, detail: t.detail, data: t.data, plan: t.plan },
+	itinerarios: Object.fromEntries((f.itinerarios?.lista ?? []).map((i) => [i.nombre, i.asignaturas])),
+	t: { track: t.track, credits: t.credits, detail: t.detail, data: t.data, plan: t.plan },
 };
+const conSemestre = optativas.some((a) => a.semestre);
+const iti = f.itinerarios;
 const titulo = `${f.universidad}: ${f.titulo}`;
 ---
 
@@ -44,6 +47,18 @@ const titulo = `${f.universidad}: ${f.titulo}`;
 		<p class="muted media" id="media-nota" hidden>{t.credits.averageNote}</p>
 	</section>
 
+	{iti && (
+		<section class="itinerario" aria-labelledby="t-itinerario">
+			<h2 id="t-itinerario"><label for="itinerario">{iti.nombre}</label></h2>
+			<select id="itinerario">
+				<option value="">{t.track.unknown}</option>
+				{iti.lista.map((i) => <option value={i.nombre}>{i.nombre}</option>)}
+			</select>
+			<p>{iti.obligatorio ? t.track.required : t.track.optional} {(iti.incluyeTrabajoFinal ? t.track.sumFinal : t.track.sum).replace('{n}', numero(iti.creditos)).replace('{f}', numero(f.creditos.tfg))}</p>
+			<p id="avance-itinerario" role="status"></p>
+		</section>
+	)}
+
 	<h2>{t.plan.title}</h2>
 	<p>{t.plan.help}</p>
 	<p id="desaparecidas" class="aviso" hidden></p>
@@ -55,7 +70,7 @@ const titulo = `${f.universidad}: ${f.titulo}`;
 					<div>
 						<h4>{t.plan.semester} {s}</h4>
 						<ul class="tarjetas" data-semestre={s}>
-							{fijas.filter((a) => a.semestre === s).map((a) => <Tarjeta a={a} />)}
+							{fijas.filter((a) => a.semestre === s).map((a) => <Tarjeta a={a} f={f} />)}
 							{(f.optativasPorSemestre[s] ?? 0) > 0 && (
 								<li class="hueco" data-hueco={s}><a href="#optativas">{t.plan.slot}</a> <span class="cr"><span data-n>{numero(f.optativasPorSemestre[s])}</span> {t.plan.short}</span></li>
 							)}
@@ -69,9 +84,12 @@ const titulo = `${f.universidad}: ${f.titulo}`;
 	{optativas.length > 0 && (
 		<section class="curso" aria-labelledby="optativas">
 			<h3 id="optativas">{t.plan.electives}</h3>
-			<p id="ayuda-optativas">{t.plan.electivesHelp.replace('{n}', numero(f.creditos.optativa))}</p>
+			<p id="ayuda-optativas">{(conSemestre ? t.plan.electivesHelp : t.plan.electivesFree).replace('{n}', numero(f.creditos.optativa))}</p>
+			<h4 id="t-elegidas" hidden>{t.plan.electivesChosen}</h4>
+			<ul class="tarjetas ancho" id="optativas-elegidas" aria-labelledby="t-elegidas"></ul>
+			<h4 id="t-por-elegir" hidden>{t.plan.electivesOthers}</h4>
 			<ul class="tarjetas ancho" id="lista-optativas">
-				{optativas.map((a) => <Tarjeta a={a} />)}
+				{optativas.map((a) => <Tarjeta a={a} f={f} />)}
 			</ul>
 		</section>
 	)}

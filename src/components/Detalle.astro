@@ -1,6 +1,6 @@
 ---
 // Lo que se ve al pulsar una asignatura. El HTML va completo; el programa solo pone el estado de cada una.
-import { materias, numero, t, type Asignatura, type Ficha } from '../lib/planes';
+import { bloques, materias, numero, t, type Asignatura, type Ficha } from '../lib/planes';
 const { a, f } = Astro.props as { a: Asignatura; f: Ficha };
 const d = t.detail;
 const de = (id: string) => f.asignaturas.find((x) => x.id === id)!;
@@ -24,6 +24,7 @@ const despues = f.asignaturas.filter((x) => [...x.requisitos, ...x.recomendadas,
 		{numero(a.creditos)} {t.plan.credits} · {t.types[a.tipo].one}{a.semestre && <> · {t.plan.semester} {a.semestre}{a.anual && ` y ${a.semestre + 1}`}</>}
 	</p>
 	<p>{a.explicacion}</p>
+	{a.itinerarios.length > 0 && <p class="muted">{t.track.of} {a.itinerarios.join(' / ')}.</p>}
 
 	<fieldset>
 		<legend>{d.status}</legend>
@@ -40,8 +41,9 @@ const despues = f.asignaturas.filter((x) => [...x.requisitos, ...x.recomendadas,
 	<p class="falta" data-falta role="status" hidden></p>
 
 	<h3>{d.before}</h3>
-	{antes.length > 0 ? (
+	{antes.length > 0 || a.bloques.length > 0 ? (
 		<ul class="relaciones">
+			{a.bloques.length > 0 && <li>{bloques(a)} <small>{d.recommended}</small></li>}
 			{antes.map((x) => (
 				<li data-rel={x.id}><button type="button" class="nombre" data-abre={x.id}>{de(x.id).nombre}</button> <small>{[x.tipo, ...x.extra].join(', ')}</small> <span class="marca" data-marca></span></li>
 			))}
