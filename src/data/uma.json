@@ -16,6 +16,7 @@
   "tfg": 12
  },
  "formato": 1,
+ "conSiglas": false,
  "publicaRelaciones": true,
  "optativasPorSemestre": {
   "5": 18,

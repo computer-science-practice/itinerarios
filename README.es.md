@@ -1,23 +1,23 @@
 # Itinerarios
 
-Web de **Computer Science Practice** para ver el plan de estudios de Ingeniería Informática de tu
-universidad y marcar lo que llevas hecho. Está en construcción y todavía no se ha publicado.
+Web de **Computer Science Practice** para consultar el plan de estudios de Ingeniería Informática de tu
+universidad y registrar tu progreso. Está en construcción y todavía no se ha publicado.
 
-No es una página oficial de ninguna universidad: los datos salen de lo que publica cada una, con enlace
-a la guía y fecha de consulta, y siempre manda lo que diga la universidad.
+No es una página oficial ni tiene contacto con las universidades: los datos proceden de lo que publica
+cada una, con enlace a la guía y fecha de consulta, y la página oficial siempre tiene preferencia.
 
 ## Qué hace
 
 - Muestra el plan por cursos y semestres, con las optativas aparte hasta que se eligen, y deja
   elegir el itinerario en las universidades que los tienen.
-- De cada asignatura explica de qué va, cuáles conviene haber hecho antes y cuáles abre. Dice si esa
+- De cada asignatura resume el contenido e indica cuáles conviene cursar antes y para cuáles sirve de base. Dice si esa
   relación es necesaria o recomendada según la guía, o si la hemos añadido nosotros.
 - Enlaza con las asignaturas de Computer Science Practice que sirven para repasarla y dice qué no tratan. Son un
   complemento: no sustituyen al material de la universidad.
-- Cuenta los créditos hechos y los que quedan, y calcula una media orientativa.
+- Cuenta los créditos superados y los pendientes, y calcula una media orientativa.
 - Guarda el progreso solo en el navegador, y deja descargarlo y cargarlo en un archivo JSON.
 
-Universidades: Málaga, Nacional de Educación a Distancia, Oberta de Catalunya y Salamanca.
+Universidades: Málaga, Nacional de Educación a Distancia (UNED), Oberta de Catalunya (UOC) y Salamanca.
 
 ## Estructura
 

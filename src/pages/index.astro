@@ -1,10 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
 import Confirmar from '../components/Confirmar.astro';
-import { fichas, ruta, t } from '../lib/planes';
+import { fichas, nombre, ruta, t } from '../lib/planes';
 import { CLAVE } from '../lib/progreso.js';
 const destinos = Object.fromEntries(fichas.map((f) => [f.siglas.toLowerCase(), ruta(f)]));
-const datos = { destinos, nombres: Object.fromEntries(fichas.map((f) => [f.siglas.toLowerCase(), f.universidad])), t: { home: t.home, data: t.data } };
+const datos = { destinos, nombres: Object.fromEntries(fichas.map((f) => [f.siglas.toLowerCase(), nombre(f)])), t: { home: t.home, data: t.data } };
 ---
 
 <Base>
@@ -24,7 +24,7 @@ const datos = { destinos, nombres: Object.fromEntries(fichas.map((f) => [f.sigla
 		{fichas.map((f) => (
 			<li>
 				<a href={ruta(f)}>
-					<strong>{f.universidad}</strong>
+					<strong>{nombre(f)}</strong>
 					<span>{f.titulo}</span>
 					<span class="datos">{f.modalidad} · {f.creditos.total} {t.plan.credits} · {f.asignaturas.length} {t.home.subjects}</span>
 				</a>

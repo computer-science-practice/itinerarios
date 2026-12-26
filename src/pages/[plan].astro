@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Confirmar from '../components/Confirmar.astro';
 import Detalle from '../components/Detalle.astro';
 import Tarjeta from '../components/Tarjeta.astro';
-import { base, fecha, fichas, grupo, numero, t, type Ficha } from '../lib/planes';
+import { base, fecha, fichas, grupo, nombre, numero, t, type Ficha } from '../lib/planes';
 
 export const getStaticPaths = () => fichas.map((f) => ({ params: { plan: f.siglas.toLowerCase() }, props: { f } }));
 const { f } = Astro.props as { f: Ficha };
@@ -24,13 +24,13 @@ const datos = {
 };
 const conSemestre = optativas.some((a) => a.semestre);
 const iti = f.itinerarios;
-const titulo = `${f.universidad}: ${f.titulo}`;
+const titulo = `${nombre(f)}: ${f.titulo}`;
 ---
 
-<Base title={`${titulo} — ${t.site}`} description={`Plan de estudios por cursos de ${f.titulo} (${f.universidad}): qué se estudia en cada asignatura, cuáles van antes y créditos que te quedan.`} plan>
-	<h1><span class="uni">{f.universidad}</span> {f.titulo}</h1>
+<Base title={`${titulo} — ${t.site}`} description={`Plan de estudios por cursos de ${f.titulo} de la ${nombre(f)}: contenido de cada asignatura, cuáles conviene cursar antes y créditos pendientes.`} plan>
+	<h1><span class="uni">{nombre(f)}</span> {f.titulo}</h1>
 	<p class="aviso">
-		<strong>{t.unofficial.title}</strong> {t.unofficial.text} <a href={f.fuente}>{t.unofficial.link}</a>. {t.unofficial.checked} {fecha(f.consultado)}.
+		<strong>{t.unofficial.title}</strong> {t.unofficial.text} <a href={f.fuente}>{t.unofficial.link}</a>{t.unofficial.tail} {t.unofficial.checked} {fecha(f.consultado)}.
 	</p>
 	<noscript><p class="aviso">{t.plan.noscript}</p></noscript>
 

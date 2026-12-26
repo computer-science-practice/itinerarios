@@ -14,7 +14,7 @@ export interface Asignatura {
 	cobertura: string; falta: string | null; explicacion: string; fuente: string | null;
 }
 export interface Ficha {
-	universidad: string; siglas: string; titulo: string; modalidad: string; fuente: string; consultado: string;
+	universidad: string; siglas: string; conSiglas: boolean; titulo: string; modalidad: string; fuente: string; consultado: string;
 	creditos: Record<'total' | Asignatura['tipo'], number>; publicaRelaciones: boolean; optativasPorSemestre: Record<string, number>;
 	itinerarios: null | { nombre: string; obligatorio: boolean; creditos: number; incluyeTrabajoFinal: boolean; lista: { nombre: string; creditosObligatorios: number; asignaturas: string[] }[] };
 	asignaturas: Asignatura[];
@@ -28,6 +28,8 @@ export const fichas = Object.entries(archivos)
 
 /** Cómo llama la universidad a sus grupos de optativas: itinerario o mención. */
 export const grupo = (f: Ficha) => t.track.names[(f.itinerarios?.nombre ?? 'Itinerario') as keyof typeof t.track.names];
+/** El nombre de la universidad, con las siglas detrás si se la conoce más por ellas. */
+export const nombre = (f: Ficha) => (f.conSiglas ? `${f.universidad} (${f.siglas})` : f.universidad);
 export const ruta = (f: Ficha) => `${base}${f.siglas.toLowerCase()}/`;
 /** Fecha escrita como en el resto de la web: "26 dic. 2026". */
 export const fecha = (iso: string) => {

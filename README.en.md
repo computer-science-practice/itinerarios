@@ -4,8 +4,8 @@
 marking what you have completed. It is under construction and has not been published yet. It follows
 Spanish study plans, and for now it is only available in Spanish.
 
-This is not an official page of any university: the data comes from what each one publishes, with a link
-to the course guide and the date we checked it. The university's own information always prevails.
+This is not an official page and has no contact with the universities: the data comes from what each one
+publishes, with a link to the course guide and the date we checked it. The official page always takes precedence.
 
 ## What it does
 
@@ -18,7 +18,7 @@ to the course guide and the date we checked it. The university's own information
 - Counts completed and remaining credits, and works out an approximate average grade.
 - Keeps your progress only in the browser, and lets you download it and load it as a JSON file.
 
-Universities: Málaga, Nacional de Educación a Distancia, Oberta de Catalunya and Salamanca.
+Universities: Málaga, Nacional de Educación a Distancia (UNED), Oberta de Catalunya (UOC) and Salamanca.
 
 ## Structure
 
