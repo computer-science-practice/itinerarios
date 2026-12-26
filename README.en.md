@@ -1,8 +1,9 @@
 # Pathways
 
 **Computer Science Practice** website for viewing your university's Computer Engineering study plan and
-marking what you have completed. It is under construction and has not been published yet. It follows
-Spanish study plans, and for now it is only available in Spanish.
+recording your progress. It follows the study plans of Spanish universities.
+
+Website: https://computer-science-practice.github.io/itinerarios/en/
 
 This is not an official page and has no contact with the universities: the data comes from what each one
 publishes, with a link to the course guide and the date we checked it. The official page always takes precedence.
@@ -16,6 +17,7 @@ publishes, with a link to the course guide and the date we checked it. The offic
 - Links to the Computer Science Practice subjects that help you review it, and says what they do not cover.
   They are a complement, not a replacement for the university's own material.
 - Counts completed and remaining credits, and works out an approximate average grade.
+- Is available in Spanish and English; subject names stay in their official language.
 - Keeps your progress only in the browser, and lets you download it and load it as a JSON file.
 
 Universities: Málaga, Nacional de Educación a Distancia (UNED), Oberta de Catalunya (UOC) and Salamanca.
@@ -46,6 +48,11 @@ npm run build   # builds the site into dist/
 ```
 
 Links to the home page and to the subjects do not work locally, because they are separate websites.
+
+## Deployment
+
+It is built and published to GitHub Pages on every push to `main`, using the shared workflow in
+[toolkit](https://github.com/computer-science-practice/toolkit).
 
 ## Licence
 

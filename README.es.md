@@ -1,7 +1,9 @@
 # Itinerarios
 
 Web de **Computer Science Practice** para consultar el plan de estudios de Ingeniería Informática de tu
-universidad y registrar tu progreso. Está en construcción y todavía no se ha publicado.
+universidad y registrar tu progreso.
+
+Web: https://computer-science-practice.github.io/itinerarios/
 
 No es una página oficial ni tiene contacto con las universidades: los datos proceden de lo que publica
 cada una, con enlace a la guía y fecha de consulta, y la página oficial siempre tiene preferencia.
@@ -15,6 +17,7 @@ cada una, con enlace a la guía y fecha de consulta, y la página oficial siempr
 - Enlaza con las asignaturas de Computer Science Practice que sirven para repasarla y dice qué no tratan. Son un
   complemento: no sustituyen al material de la universidad.
 - Cuenta los créditos superados y los pendientes, y calcula una media orientativa.
+- Está en español y en inglés; los nombres de las asignaturas se quedan en su idioma oficial.
 - Guarda el progreso solo en el navegador, y deja descargarlo y cargarlo en un archivo JSON.
 
 Universidades: Málaga, Nacional de Educación a Distancia (UNED), Oberta de Catalunya (UOC) y Salamanca.
@@ -45,6 +48,11 @@ npm run build   # compila la web en dist/
 ```
 
 En local no funcionan los enlaces a la portada y a las asignaturas, que son otras webs.
+
+## Despliegue
+
+Se compila y publica en GitHub Pages en cada push a `main`, con el flujo común de
+[toolkit](https://github.com/computer-science-practice/toolkit).
 
 ## Licencia
 
