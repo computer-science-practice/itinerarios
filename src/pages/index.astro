@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import { fichas, ruta, t } from '../lib/planes';
+import { CLAVE } from '../lib/progreso.js';
+const destinos = Object.fromEntries(fichas.map((f) => [f.siglas.toLowerCase(), ruta(f)]));
+---
+
+<Base>
+	<!-- Quien ya tiene un plan abierto entra directamente en él, salvo que pida elegir otro. -->
+	<script is:inline slot="head" define:vars={{ CLAVE, destinos }}>
+		if (location.search !== '?elegir') {
+			try {
+				const { ultimo } = JSON.parse(localStorage.getItem(CLAVE));
+				if (Object.hasOwn(destinos, ultimo)) location.replace(destinos[ultimo]);
+			} catch {}
+		}
+	</script>
+	<h1>{t.home.title}</h1>
+	<p class="lead">{t.home.lead}</p>
+	<h2>{t.home.choose}</h2>
+	<ul class="universidades">
+		{fichas.map((f) => (
+			<li>
+				<a href={ruta(f)}>
+					<strong>{f.universidad}</strong>
+					<span>{f.titulo}</span>
+					<span class="datos">{f.modalidad} · {f.creditos.total} {t.plan.credits} · {f.asignaturas.length} {t.home.subjects}</span>
+				</a>
+			</li>
+		))}
+	</ul>
+	<p class="muted">{t.home.more}</p>
+	<h2>{t.home.how}</h2>
+	<p>{t.home.howText}</p>
+</Base>

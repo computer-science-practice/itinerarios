@@ -1,0 +1,75 @@
+---
+// Documento común: cabecera, contenido y pie, con el mismo aspecto que la portada del proyecto.
+import { GITHUB_ORG, PROJECT_NAME, TEAM_ANCHOR } from '@computer-science-practice/toolkit/project';
+import { base, t } from '../lib/planes';
+import '../styles/global.css';
+
+interface Props {
+	title?: string;
+	description?: string;
+	/** Enlace para volver a la lista de universidades. */
+	change?: boolean;
+}
+const { title = t.meta.title, description = t.meta.description, change = false } = Astro.props;
+---
+
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>{title}</title>
+		<meta name="description" content={description} />
+		<meta name="application-name" content={PROJECT_NAME} />
+		<!-- Tema claro u oscuro antes de pintar (sin parpadeo): la misma preferencia que las asignaturas. -->
+		<script is:inline>
+			(() => {
+				let stored = '';
+				try { stored = localStorage.getItem('starlight-theme') || ''; } catch {}
+				const theme = stored || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+				document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark';
+			})();
+		</script>
+		<slot name="head" />
+		<link rel="icon" href={`${base}favicon.png`} type="image/png" />
+		<link rel="apple-touch-icon" href={`${base}apple-touch-icon.png`} />
+		<link rel="canonical" href={new URL(Astro.url.pathname, Astro.site).href} />
+	</head>
+	<body>
+		<a class="skip-link" href="#contenido">{t.nav.skip}</a>
+		<header class="site-header">
+			<div class="container bar">
+				<div class="brands">
+					<a class="brand" href="/" translate="no"><img src={`${base}logo.png`} alt="" width="32" height="32" />{PROJECT_NAME}</a>
+					<a class="section" href={`${base}?elegir`}>{t.site}</a>
+				</div>
+				<nav aria-label={t.nav.label}>
+					{change && <a href={`${base}?elegir`}>{t.nav.change}</a>}
+					<a href="/#asignaturas">{t.nav.subjects}</a>
+					<label class="theme-select">
+						<select aria-label={t.nav.themeLabel}>
+							<option value="auto">{t.nav.themeAuto}</option>
+							<option value="light">{t.nav.themeLight}</option>
+							<option value="dark">{t.nav.themeDark}</option>
+						</select>
+					</label>
+				</nav>
+			</div>
+		</header>
+		<main id="contenido" class="container"><slot /></main>
+		<footer class="site-footer">
+			<div class="container bar">
+				<span translate="no">{PROJECT_NAME}</span>
+				<nav>
+					<a href={`/#${TEAM_ANCHOR}`}>{t.footer.team}</a>
+					<a href="/aviso-legal/">{t.footer.legal}</a>
+					<a href={`https://github.com/${GITHUB_ORG}`}>{t.footer.github}</a>
+				</nav>
+			</div>
+		</footer>
+		<script>
+			import '@computer-science-practice/toolkit/scripts/analytics.js';
+			import '../scripts/tema.js';
+		</script>
+	</body>
+</html>
