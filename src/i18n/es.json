@@ -43,7 +43,6 @@
     "leftNone": "Has completado todos los créditos",
     "studying": "Cursando",
     "average": "Media",
-    "track": "Del itinerario",
     "others": "Otras optativas",
     "extra": "Tienes {n} créditos de más en otras optativas: no cuentan para el total.",
     "averageNote": "Media orientativa de las notas que has puesto, según los créditos de cada asignatura. Tu universidad puede calcularla de otra forma."
@@ -69,7 +68,6 @@
     "electivesFree": "Elige las que quieras cursar. La universidad no publica en qué semestre va cada una. Te quedan {n} créditos por elegir.",
     "electivesChosen": "Elegidas",
     "electivesOthers": "Por elegir ({n})",
-    "electivesOutside": "Otras optativas, fuera de tu itinerario ({n})",
     "before": "Antes:",
     "beforeRequired": "necesaria",
     "beforeMore": "y {n} más",
@@ -80,13 +78,15 @@
   },
   "track": {
     "unknown": "Aún no lo sé",
-    "required": "Para terminar la carrera hay que elegir uno. Puedes cambiarlo cuando quieras: lo que hayas marcado no se pierde.",
+    "required": "Para terminar la carrera hay que elegir. Puedes cambiarlo cuando quieras: lo que hayas marcado no se pierde.",
     "optional": "No es obligatorio. Puedes cambiarlo cuando quieras: lo que hayas marcado no se pierde.",
     "sum": "Son {n} créditos.",
     "sumFinal": "Son {n} créditos, con los {f} del trabajo final incluidos.",
     "free": "Sus asignaturas suman {a} créditos. Los otros {b} optativos se hacen con las optativas que quieras.",
-    "tag": "De tu itinerario",
-    "of": "Es del itinerario de"
+    "names": {
+      "Itinerario": { "name": "Itinerario", "credits": "Del itinerario", "tag": "De tu itinerario", "of": "Es del itinerario de", "outside": "Otras optativas, fuera de tu itinerario ({n})" },
+      "Mención": { "name": "Mención", "credits": "De la mención", "tag": "De tu mención", "of": "Es de la mención de", "outside": "Otras optativas, fuera de tu mención ({n})" }
+    }
   },
   "detail": {
     "close": "Cerrar",
@@ -100,6 +100,7 @@
     "chosen": "La tengo elegida",
     "before": "Antes",
     "beforeNone": "No hace falta haber hecho ninguna otra.",
+    "beforeNoGuide": "Todavía no tiene guía, así que no se sabe cuáles conviene haber hecho.",
     "blocks": "Todas las {x}",
     "beforeUnknown": "Esta universidad no publica qué asignaturas van antes.",
     "after": "Después te servirá para",

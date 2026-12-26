@@ -1,6 +1,6 @@
 ---
 // Lo que se ve al pulsar una asignatura. El HTML va completo; el programa solo pone el estado de cada una.
-import { bloques, materias, numero, t, type Asignatura, type Ficha } from '../lib/planes';
+import { bloques, grupo, materias, numero, t, type Asignatura, type Ficha } from '../lib/planes';
 const { a, f } = Astro.props as { a: Asignatura; f: Ficha };
 const d = t.detail;
 const de = (id: string) => f.asignaturas.find((x) => x.id === id)!;
@@ -24,7 +24,7 @@ const despues = f.asignaturas.filter((x) => [...x.requisitos, ...x.recomendadas,
 		{numero(a.creditos)} {t.plan.credits} · {t.types[a.tipo].one}{a.semestre && <> · {t.plan.semester} {a.semestre}{a.anual && ` y ${a.semestre + 1}`}</>}
 	</p>
 	<p>{a.explicacion}</p>
-	{a.itinerarios.length > 0 && <p class="muted">{t.track.of} {a.itinerarios.join(' / ')}.</p>}
+	{a.itinerarios.length > 0 && <p class="muted">{grupo(f).of} {a.itinerarios.join(' / ')}.</p>}
 
 	<fieldset>
 		<legend>{d.status}</legend>
@@ -48,7 +48,7 @@ const despues = f.asignaturas.filter((x) => [...x.requisitos, ...x.recomendadas,
 				<li data-rel={x.id}><button type="button" class="nombre" data-abre={x.id}>{de(x.id).nombre}</button> <small>{[x.tipo, ...x.extra].join(', ')}</small> <span class="marca" data-marca></span></li>
 			))}
 		</ul>
-	) : <p>{f.publicaRelaciones ? d.beforeNone : d.beforeUnknown}</p>}
+	) : <p>{f.publicaRelaciones ? (a.fuente ? d.beforeNone : d.beforeNoGuide) : d.beforeUnknown}</p>}
 	{a.deducidas.length > 0 && <p class="muted">{d.deduced[0].toUpperCase() + d.deduced.slice(1)}: {d.deducedHelp[0].toLowerCase() + d.deducedHelp.slice(1)}</p>}
 	{a.creditosMinimos && <p>{d.minimum} {a.creditosMinimos}.</p>}
 	{despues.length > 0 && <>

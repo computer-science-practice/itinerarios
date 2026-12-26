@@ -1,6 +1,6 @@
 ---
 // Una asignatura en el plan: casilla para darla por aprobada y nombre, que abre el detalle.
-import { lineaAntes, numero, t, type Asignatura, type Ficha } from '../lib/planes';
+import { grupo, lineaAntes, numero, t, type Asignatura, type Ficha } from '../lib/planes';
 const { a, f } = Astro.props as { a: Asignatura; f: Ficha };
 const antes = lineaAntes(a, f);
 ---
@@ -11,7 +11,7 @@ const antes = lineaAntes(a, f);
 		<button type="button" class="nombre" data-abre={a.id} aria-haspopup="dialog">{a.nombre}</button>
 		<span class="cr">{numero(a.creditos)} {t.plan.short} · {t.types[a.tipo].one}{a.nuestras.length > 0 && <> · {t.plan.ours}</>}</span>
 		{antes && <span class="cr">{antes}</span>}
-		{a.itinerarios.length > 0 && <span class="suya" data-suya hidden>{t.track.tag}</span>}
+		{a.itinerarios.length > 0 && <span class="suya" data-suya hidden>{grupo(f).tag}</span>}
 		<span class="marca" data-marca></span>
 	</div>
 	{a.tipo === 'optativa' && <button type="button" class="elegir" data-elige aria-label={`${t.plan.choose}: ${a.nombre}`}>{t.plan.choose}</button>}

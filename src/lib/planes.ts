@@ -26,6 +26,8 @@ export const fichas = Object.entries(archivos)
 	.map(([, ficha]) => ficha)
 	.sort((a, b) => a.universidad.localeCompare(b.universidad, 'es'));
 
+/** Cómo llama la universidad a sus grupos de optativas: itinerario o mención. */
+export const grupo = (f: Ficha) => t.track.names[(f.itinerarios?.nombre ?? 'Itinerario') as keyof typeof t.track.names];
 export const ruta = (f: Ficha) => `${base}${f.siglas.toLowerCase()}/`;
 /** Fecha escrita como en el resto de la web: "26 dic. 2026". */
 export const fecha = (iso: string) => {

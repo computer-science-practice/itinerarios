@@ -119,7 +119,7 @@ function pintaOptativas() {
 	const sueltas = $('#optativas-elegidas').children.length > 0;
 	$('#t-elegidas').hidden = !sueltas;
 	$('#otras').hidden = lista.children.length === 0;
-	const titulo = delItinerario().length ? t.plan.electivesOutside : t.plan.electivesOthers;
+	const titulo = delItinerario().length ? t.track.outside : t.plan.electivesOthers;
 	$('#otras summary').textContent = titulo.replace('{n}', String(lista.children.length));
 	const elegidas = optativasElegidas(asignaturas, grado(), delItinerario());
 	const quedan = huecos(datos.porSemestre, elegidas, datos.creditos.optativa);

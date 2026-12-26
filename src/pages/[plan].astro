@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Confirmar from '../components/Confirmar.astro';
 import Detalle from '../components/Detalle.astro';
 import Tarjeta from '../components/Tarjeta.astro';
-import { base, fecha, fichas, numero, t, type Ficha } from '../lib/planes';
+import { base, fecha, fichas, grupo, numero, t, type Ficha } from '../lib/planes';
 
 export const getStaticPaths = () => fichas.map((f) => ({ params: { plan: f.siglas.toLowerCase() }, props: { f } }));
 const { f } = Astro.props as { f: Ficha };
@@ -20,7 +20,7 @@ const datos = {
 		id, nombre, creditos, tipo, semestre, requisitos, recomendadas, deducidas, aLaVez, bastaCursada, bastaUna, creditosMinimos,
 	})),
 	itinerarios: Object.fromEntries((f.itinerarios?.lista ?? []).map((i) => [i.nombre, i.asignaturas])),
-	t: { track: t.track, types: t.types, credits: t.credits, detail: t.detail, data: t.data, plan: t.plan },
+	t: { track: { free: t.track.free, ...grupo(f) }, types: t.types, credits: t.credits, detail: t.detail, data: t.data, plan: t.plan },
 };
 const conSemestre = optativas.some((a) => a.semestre);
 const iti = f.itinerarios;
@@ -41,7 +41,7 @@ const titulo = `${f.universidad}: ${f.titulo}`;
 		<p class="resumen" id="resumen">{t.credits.left} {f.creditos.total} {t.credits.credits}.</p>
 		<dl>
 			{tipos.map((x) => <>
-				{x === 'optativa' && iti && <div hidden><dt>{t.credits.track}</dt><dd><span data-tipo="itinerario">0</span> / <span data-plan>0</span></dd></div>}
+				{x === 'optativa' && iti && <div hidden><dt>{grupo(f).credits}</dt><dd><span data-tipo="itinerario">0</span> / <span data-plan>0</span></dd></div>}
 				<div><dt>{t.types[x].many}</dt><dd><span data-tipo={x}>0</span> / <span data-plan>{numero(f.creditos[x])}</span></dd></div>
 			</>)}
 		</dl>
@@ -51,7 +51,7 @@ const titulo = `${f.universidad}: ${f.titulo}`;
 
 	{iti && (
 		<section class="itinerario" aria-labelledby="t-itinerario">
-			<h2 id="t-itinerario"><label for="itinerario">{iti.nombre}</label></h2>
+			<h2 id="t-itinerario"><label for="itinerario">{grupo(f).name}</label></h2>
 			<select id="itinerario">
 				<option value="">{t.track.unknown}</option>
 				{iti.lista.map((i) => <option value={i.nombre}>{i.nombre}</option>)}
