@@ -1,0 +1,1832 @@
+{
+ "universidad": "Universitat Oberta de Catalunya",
+ "siglas": "UOC",
+ "titulo": "Grado en Ingeniería Informática",
+ "modalidad": "A distancia",
+ "fuente": "https://www.uoc.edu/es/estudios/grados/grado-ingenieria-informatica",
+ "consultado": "2026-12-26",
+ "guias": "segundo semestre del curso 2026-2027",
+ "creditos": {
+  "total": 240,
+  "basica": 60,
+  "obligatoria": 96,
+  "optativa": 72,
+  "tfg": 12
+ },
+ "formato": 1,
+ "publicaRelaciones": true,
+ "optativasPorSemestre": {
+  "6": 24,
+  "7": 30,
+  "8": 18
+ },
+ "itinerarios": {
+  "nombre": "Itinerario",
+  "obligatorio": true,
+  "creditos": 48,
+  "incluyeTrabajoFinal": true,
+  "lista": [
+   {
+    "nombre": "Ingeniería de computadores",
+    "creditosObligatorios": 36,
+    "creditosComplementarias": 0,
+    "asignaturas": [
+     "594",
+     "591",
+     "577",
+     "574",
+     "578",
+     "592"
+    ],
+    "complementarias": []
+   },
+   {
+    "nombre": "Ingeniería del software",
+    "creditosObligatorios": 36,
+    "creditosComplementarias": 0,
+    "asignaturas": [
+     "613",
+     "593",
+     "586",
+     "587",
+     "588"
+    ],
+    "complementarias": []
+   },
+   {
+    "nombre": "Computación",
+    "creditosObligatorios": 36,
+    "creditosComplementarias": 0,
+    "asignaturas": [
+     "579",
+     "580",
+     "583",
+     "581",
+     "584",
+     "613"
+    ],
+    "complementarias": []
+   },
+   {
+    "nombre": "Sistemas de información",
+    "creditosObligatorios": 36,
+    "creditosComplementarias": 0,
+    "asignaturas": [
+     "596",
+     "595",
+     "597",
+     "598",
+     "599",
+     "600"
+    ],
+    "complementarias": []
+   },
+   {
+    "nombre": "Tecnologías de la información",
+    "creditosObligatorios": 36,
+    "creditosComplementarias": 0,
+    "asignaturas": [
+     "576",
+     "596",
+     "604",
+     "597",
+     "574",
+     "607"
+    ],
+    "complementarias": []
+   }
+  ]
+ },
+ "asignaturas": [
+  {
+   "id": "554",
+   "nombre": "Fundamentos de programación",
+   "creditos": 6,
+   "tipo": "basica",
+   "semestre": 1,
+   "anual": false,
+   "curso": 1,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [
+    "fundamentos-programacion"
+   ],
+   "cobertura": "completa",
+   "falta": null,
+   "explicacion": "Aprender a programar desde cero: primero se piensa la solución en pasos y después se escribe en el lenguaje C. Condiciones, bucles, tablas y funciones son las piezas con las que se construye todo lo demás.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.554&Context=3&Locale=es"
+  },
+  {
+   "id": "555",
+   "nombre": "Prácticas de programación",
+   "creditos": 6,
+   "tipo": "basica",
+   "semestre": 2,
+   "anual": false,
+   "curso": 1,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "554"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [
+    "fundamentos-programacion-2"
+   ],
+   "cobertura": "parte",
+   "falta": "La lectura y escritura de archivos y el uso del depurador.",
+   "explicacion": "La continuación de la programación en C, con problemas más grandes que hay que partir en trozos. Se usan listas, pilas y colas, y se aprende a calcular si un programa irá deprisa o se quedará corto.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.555&Context=3&Locale=es"
+  },
+  {
+   "id": "556",
+   "nombre": "Administración y gestión de organizaciones",
+   "creditos": 6,
+   "tipo": "basica",
+   "semestre": 2,
+   "anual": false,
+   "curso": 1,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [
+    "organizaciones"
+   ],
+   "cobertura": "completa",
+   "falta": null,
+   "explicacion": "Qué es una organización, cómo se reparte el trabajo, de dónde sale el dinero y a qué riesgos se enfrenta. Ayuda a entender el lugar en el que acabarás trabajando, sea una empresa, una administración o una asociación.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.556&Context=3&Locale=es"
+  },
+  {
+   "id": "557",
+   "nombre": "Álgebra",
+   "creditos": 6,
+   "tipo": "basica",
+   "semestre": 2,
+   "anual": false,
+   "curso": 1,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [
+    "algebra"
+   ],
+   "cobertura": "completa",
+   "falta": null,
+   "explicacion": "Números complejos, matrices, sistemas de ecuaciones y espacios vectoriales. Termina con una aplicación muy visible: girar, mover y agrandar figuras, que es lo que hace un programa de gráficos en cada imagen.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.557&Context=3&Locale=es"
+  },
+  {
+   "id": "558",
+   "nombre": "Análisis matemático",
+   "creditos": 6,
+   "tipo": "basica",
+   "semestre": 3,
+   "anual": false,
+   "curso": 2,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "557",
+    "614"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [
+    "calculo"
+   ],
+   "cobertura": "completa",
+   "falta": null,
+   "explicacion": "Cómo cambian las cosas y cuánto se acumula: límites, derivadas, integrales y series. Con ello se puede encontrar el mejor valor posible, calcular un área o aproximar una función complicada por otra sencilla.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.558&Context=3&Locale=es"
+  },
+  {
+   "id": "570",
+   "nombre": "Lógica",
+   "creditos": 6,
+   "tipo": "basica",
+   "semestre": 1,
+   "anual": false,
+   "curso": 1,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [
+    "logica"
+   ],
+   "cobertura": "parte",
+   "falta": "Dos módulos de ampliación, que no se evalúan: las aplicaciones del álgebra de Boole y la teoría de conjuntos.",
+   "explicacion": "Pasar una frase a un lenguaje exacto y demostrar, paso a paso, si una conclusión se sigue de lo que ya se sabe. Es la forma de razonar que hay debajo de la programación, las bases de datos y parte de la inteligencia artificial.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.570&Context=3&Locale=es"
+  },
+  {
+   "id": "568",
+   "nombre": "Estadística",
+   "creditos": 6,
+   "tipo": "basica",
+   "semestre": 4,
+   "anual": false,
+   "curso": 2,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "557",
+    "558"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [
+    "estadistica"
+   ],
+   "cobertura": "completa",
+   "falta": null,
+   "explicacion": "Describir datos, medir la incertidumbre y decidir con una muestra lo que no se puede preguntar a todo el mundo. Incluye los contrastes de hipótesis y la recta que mejor resume la relación entre dos variables.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.568&Context=3&Locale=es"
+  },
+  {
+   "id": "561",
+   "nombre": "Trabajo en equipo en la Red",
+   "creditos": 6,
+   "tipo": "basica",
+   "semestre": 1,
+   "anual": false,
+   "curso": 1,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [
+    "554"
+   ],
+   "recomendadas": [],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": "La guía pide haber cursado Fundamentos de programación, aunque el orden recomendado pone las dos en el primer semestre.",
+   "nuestras": [
+    "ingenieria-software"
+   ],
+   "cobertura": "parte",
+   "falta": "El trabajo en equipo, las profesiones del sector y la programación en Python. La nuestra sirve para los métodos ágiles y el ciclo de vida del software.",
+   "explicacion": "Hacer en grupo un pequeño proyecto de software con Python, organizándose con métodos ágiles. Se aprende tanto a repartir el trabajo y a documentarlo como a conocer a qué se dedica la gente de esta profesión.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.561&Context=3&Locale=es"
+  },
+  {
+   "id": "562",
+   "nombre": "Fundamentos de computadores",
+   "creditos": 6,
+   "tipo": "basica",
+   "semestre": 2,
+   "anual": false,
+   "curso": 1,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [
+    "fundamentos-computadores"
+   ],
+   "cobertura": "completa",
+   "falta": null,
+   "explicacion": "De los ceros y unos a un procesador sencillo: cómo se guardan los números, cómo se hacen circuitos que calculan y cómo se consigue que recuerden. No hace falta saber nada antes.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.562&Context=3&Locale=es"
+  },
+  {
+   "id": "611",
+   "nombre": "Fundamentos físicos de la informática",
+   "creditos": 6,
+   "tipo": "basica",
+   "semestre": 4,
+   "anual": false,
+   "curso": 2,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "557",
+    "558"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [],
+   "cobertura": "ninguna",
+   "falta": null,
+   "explicacion": "La física que hace posible la informática: circuitos eléctricos, campos eléctricos y magnéticos, y materiales semiconductores. También mira a la luz, con el láser y la holografía, por su papel en los ordenadores del futuro.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.611&Context=3&Locale=es"
+  },
+  {
+   "id": "564",
+   "nombre": "Diseño y programación orientada a objetos",
+   "creditos": 6,
+   "tipo": "obligatoria",
+   "semestre": 3,
+   "anual": false,
+   "curso": 2,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [
+    "554",
+    "555"
+   ],
+   "recomendadas": [
+    "565"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [
+    "programacion-orientada-objetos"
+   ],
+   "cobertura": "completa",
+   "falta": null,
+   "explicacion": "Organizar un programa en objetos que se piden cosas unos a otros, primero en un diagrama y después en Java. Se ve qué debe esconder cada clase, cómo se relacionan y cuándo una puede heredar de otra.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.564&Context=3&Locale=es"
+  },
+  {
+   "id": "565",
+   "nombre": "Ingeniería del software",
+   "creditos": 6,
+   "tipo": "obligatoria",
+   "semestre": 1,
+   "anual": false,
+   "curso": 1,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [
+    "ingenieria-software"
+   ],
+   "cobertura": "completa",
+   "falta": null,
+   "explicacion": "Lo que hay alrededor de programar cuando el proyecto es grande: averiguar qué necesita el cliente, escribirlo sin ambigüedades y dibujarlo en diagramas UML. También presenta las distintas maneras de organizar el trabajo.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.565&Context=3&Locale=es"
+  },
+  {
+   "id": "590",
+   "nombre": "Interacción persona ordenador",
+   "creditos": 6,
+   "tipo": "obligatoria",
+   "semestre": 3,
+   "anual": false,
+   "curso": 2,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "565"
+   ],
+   "deducidas": [],
+   "aLaVez": [
+    "565"
+   ],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [],
+   "cobertura": "ninguna",
+   "falta": null,
+   "explicacion": "Cómo diseñar una web o una aplicación que la gente entienda a la primera. Se investiga quién la va a usar, se hace un prototipo sencillo y se prueba con personas, cuidando también la accesibilidad.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.590&Context=3&Locale=es"
+  },
+  {
+   "id": "567",
+   "nombre": "Uso de bases de datos",
+   "creditos": 6,
+   "tipo": "obligatoria",
+   "semestre": 4,
+   "anual": false,
+   "curso": 2,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "564",
+    "570"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [
+    "bases-datos",
+    "diseno-bases-datos"
+   ],
+   "cobertura": "completa",
+   "falta": null,
+   "explicacion": "Consultar y modificar bases de datos con SQL, y programar reglas dentro de ellas. Se ve además qué pasa cuando muchas personas cambian los mismos datos a la vez y cómo se usa una base de datos desde un programa en Java.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.567&Context=3&Locale=es"
+  },
+  {
+   "id": "585",
+   "nombre": "Diseño de bases de datos",
+   "creditos": 6,
+   "tipo": "obligatoria",
+   "semestre": 5,
+   "anual": false,
+   "curso": 3,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [
+    "567"
+   ],
+   "recomendadas": [],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [
+    "diseno-bases-datos"
+   ],
+   "cobertura": "completa",
+   "falta": null,
+   "explicacion": "El camino completo para crear una base de datos: del problema a un diagrama, del diagrama a las tablas y de las tablas al disco. Enseña a evitar datos repetidos y a que las consultas vayan rápidas.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.585&Context=3&Locale=es"
+  },
+  {
+   "id": "575",
+   "nombre": "Administración de redes y sistemas operativos",
+   "creditos": 6,
+   "tipo": "obligatoria",
+   "semestre": 5,
+   "anual": false,
+   "curso": 3,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [],
+   "deducidas": [
+    "566"
+   ],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [
+    "seguridad-redes",
+    "redes-computadores"
+   ],
+   "cobertura": "parte",
+   "falta": "Los servidores, los usuarios, las copias de seguridad, los servicios web y la dirección del departamento. Las nuestras sirven para la parte de red y de seguridad.",
+   "explicacion": "Llevar la informática de una organización: servidores, usuarios, red, datos, servicios web y seguridad. Se mira desde el puesto de quien es responsable de que todo funcione, incluidas las leyes y las decisiones de gestión.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.575&Context=3&Locale=es"
+  },
+  {
+   "id": "563",
+   "nombre": "Competencia comunicativa para profesionales de las TIC",
+   "creditos": 6,
+   "tipo": "obligatoria",
+   "semestre": 1,
+   "anual": false,
+   "curso": 1,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [
+    "comunicacion-profesional"
+   ],
+   "cobertura": "parte",
+   "falta": "La comunicación oral con detalle y la ética profesional.",
+   "explicacion": "Escribir textos técnicos claros y correctos: planificarlos, ordenar las ideas, unir bien las frases y puntuar. Se practica con los documentos que de verdad se escriben en el trabajo, y también se trata la comunicación oral.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.563&Context=3&Locale=es"
+  },
+  {
+   "id": "569",
+   "nombre": "Grafos y complejidad",
+   "creditos": 6,
+   "tipo": "obligatoria",
+   "semestre": 3,
+   "anual": false,
+   "curso": 2,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "555",
+    "570",
+    "557"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [
+    "grafos"
+   ],
+   "cobertura": "completa",
+   "falta": null,
+   "explicacion": "Los grafos sirven para representar redes, mapas o relaciones, y aquí se aprende a recorrerlos y a encontrar el camino más corto. La segunda parte estudia por qué algunos problemas son tan difíciles que ningún ordenador los resuelve en un tiempo razonable.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.569&Context=3&Locale=es"
+  },
+  {
+   "id": "571",
+   "nombre": "Gestión de proyectos",
+   "creditos": 6,
+   "tipo": "obligatoria",
+   "semestre": 5,
+   "anual": false,
+   "curso": 3,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "556"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [
+    "ingenieria-software"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: cómo se planifica, se sigue y se cierra un proyecto, y cómo se dirige a las personas. La nuestra sirve para comparar los métodos clásicos con los ágiles.",
+   "explicacion": "Cómo se planifica un proyecto, se sigue su marcha y se cierra bien, con el método más extendido en las empresas. Incluye la parte humana, como dirigir y negociar, y lo compara con los enfoques ágiles.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.571&Context=3&Locale=es"
+  },
+  {
+   "id": "573",
+   "nombre": "Estructura de computadores",
+   "creditos": 6,
+   "tipo": "obligatoria",
+   "semestre": 3,
+   "anual": false,
+   "curso": 2,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [
+    "562",
+    "554"
+   ],
+   "recomendadas": [
+    "555"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": "Un apartado exige haber cursado programación y otro solo lo recomienda; no dice cuál de las asignaturas.",
+   "nuestras": [
+    "fundamentos-computadores"
+   ],
+   "cobertura": "parte",
+   "falta": "El detalle de las instrucciones, de la memoria caché y de la entrada y salida, la unidad de control y el ensamblador de un procesador real. La nuestra sirve de punto de partida.",
+   "explicacion": "Cómo ejecuta un procesador cada instrucción, cómo se organiza la memoria para que no lo frene y cómo se comunica con los demás aparatos. Se practica mezclando C y ensamblador.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.573&Context=3&Locale=es"
+  },
+  {
+   "id": "572",
+   "nombre": "Redes y aplicaciones Internet",
+   "creditos": 6,
+   "tipo": "obligatoria",
+   "semestre": 5,
+   "anual": false,
+   "curso": 3,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [
+    "564"
+   ],
+   "recomendadas": [
+    "566"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": "Basta con saber Java si no se ha cursado la asignatura de programación. Parte del material está en inglés.",
+   "nuestras": [
+    "redes-computadores"
+   ],
+   "cobertura": "parte",
+   "falta": "Las redes multimedia en tiempo real, como las que hacen posibles las llamadas y las videollamadas.",
+   "explicacion": "Cómo funciona Internet, desde los cables hasta la web, el correo o el vídeo. Se programan aplicaciones que se comunican por la red y se ven las bases de su seguridad.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.572&Context=3&Locale=es"
+  },
+  {
+   "id": "589",
+   "nombre": "Sistemas distribuidos",
+   "creditos": 6,
+   "tipo": "obligatoria",
+   "semestre": 6,
+   "anual": false,
+   "curso": 3,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "572",
+    "566",
+    "564"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": "Se imparte en inglés.",
+   "nuestras": [
+    "redes-computadores",
+    "bases-datos"
+   ],
+   "cobertura": "parte",
+   "falta": "El tiempo, el acuerdo entre equipos, la replicación y las transacciones repartidas. Las nuestras sirven para las transacciones en una sola base de datos, la comunicación indirecta, las redes entre iguales y la seguridad.",
+   "explicacion": "Qué pasa cuando un programa se reparte entre muchos ordenadores que pueden fallar y que no comparten reloj. Se estudia cómo se ponen de acuerdo y cómo guardan copias de los datos, con ejemplos de servicios muy conocidos.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.589&Context=3&Locale=es"
+  },
+  {
+   "id": "566",
+   "nombre": "Sistemas operativos",
+   "creditos": 6,
+   "tipo": "obligatoria",
+   "semestre": 4,
+   "anual": false,
+   "curso": 2,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [],
+   "deducidas": [
+    "555"
+   ],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [],
+   "cobertura": "ninguna",
+   "falta": null,
+   "explicacion": "Qué hace el sistema operativo por los programas: repartir el procesador y la memoria, ordenar los archivos y coordinar lo que ocurre a la vez. Se combina la teoría con prácticas en un sistema de la familia UNIX.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.566&Context=3&Locale=es"
+  },
+  {
+   "id": "582",
+   "nombre": "Inteligencia artificial",
+   "creditos": 6,
+   "tipo": "obligatoria",
+   "semestre": 5,
+   "anual": false,
+   "curso": 3,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "569",
+    "557",
+    "570",
+    "555"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [],
+   "cobertura": "ninguna",
+   "falta": null,
+   "explicacion": "Una visión general de la inteligencia artificial: buscar soluciones, jugar contra un rival, representar lo que se sabe y razonar con datos dudosos. Acaba con una introducción a los programas que aprenden de los ejemplos.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.582&Context=3&Locale=es"
+  },
+  {
+   "id": "559",
+   "nombre": "Idioma moderno I: inglés",
+   "creditos": 6,
+   "tipo": "obligatoria",
+   "semestre": 2,
+   "anual": false,
+   "curso": 1,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": "Pide un nivel B1 de inglés.",
+   "nuestras": [],
+   "cobertura": "ninguna",
+   "falta": null,
+   "explicacion": "Inglés para desenvolverse en los estudios y en el trabajo: leer, escribir, escuchar y hablar. Es la primera mitad del nivel B2, con más práctica que gramática.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.559&Context=3&Locale=es"
+  },
+  {
+   "id": "560",
+   "nombre": "Idioma moderno II: inglés",
+   "creditos": 6,
+   "tipo": "obligatoria",
+   "semestre": 4,
+   "anual": false,
+   "curso": 2,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [
+    "559"
+   ],
+   "recomendadas": [],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [],
+   "cobertura": "ninguna",
+   "falta": null,
+   "explicacion": "La segunda mitad del nivel B2 de inglés, también centrada en comunicarse. Parte de las tareas se hacen en grupo y en directo, así que hay que contar con tiempo para coordinarse.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.560&Context=3&Locale=es"
+  },
+  {
+   "id": "586",
+   "nombre": "Análisis y diseño con patrones",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Ingeniería del software"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [
+    "565"
+   ],
+   "recomendadas": [],
+   "deducidas": [
+    "564",
+    "567"
+   ],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [
+    "diseno-software"
+   ],
+   "cobertura": "completa",
+   "falta": null,
+   "explicacion": "Soluciones ya probadas para problemas que se repiten al diseñar programas: los patrones. Se aprende a reconocer cuándo encaja cada uno y a aplicarlo en un caso práctico, con diagramas y código orientado a objetos.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.586&Context=3&Locale=es"
+  },
+  {
+   "id": "583",
+   "nombre": "Aprendizaje computacional",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Computación"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "582"
+   ],
+   "deducidas": [
+    "557",
+    "568"
+   ],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [],
+   "cobertura": "ninguna",
+   "falta": null,
+   "explicacion": "Hacer que un programa aprenda de los datos: agrupar lo que se parece, clasificar casos nuevos y construir redes neuronales. También trata los agentes, programas que actúan por su cuenta y cooperan entre ellos.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.583&Context=3&Locale=es"
+  },
+  {
+   "id": "607",
+   "nombre": "Arquitectura de bases de datos",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Tecnologías de la información"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [
+    "567",
+    "585"
+   ],
+   "recomendadas": [],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [
+    "bases-datos"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: las bases de datos repartidas y las que se usan para analizar datos. La nuestra da una primera idea de las alternativas a las tablas.",
+   "explicacion": "Qué hacer cuando los datos no caben en un solo ordenador o cuando las tablas no son la mejor forma de guardarlos. Compara maneras de repartirlos y de prepararlos para tomar decisiones, desde el papel de quien diseña el sistema.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.607&Context=3&Locale=es"
+  },
+  {
+   "id": "578",
+   "nombre": "Arquitectura de computadores",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Ingeniería de computadores"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [
+    "562",
+    "573"
+   ],
+   "recomendadas": [
+    "566"
+   ],
+   "deducidas": [
+    "554"
+   ],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [],
+   "cobertura": "ninguna",
+   "falta": null,
+   "explicacion": "Por qué unos procesadores rinden más que otros y cómo medirlo sin engañarse. Estudia cómo se trabaja en varias instrucciones a la vez y qué cambia cuando hay varios procesadores que comparten la memoria.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.578&Context=3&Locale=es"
+  },
+  {
+   "id": "592",
+   "nombre": "Arquitecturas de computadores avanzadas",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Ingeniería de computadores"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [
+    "562",
+    "573",
+    "578"
+   ],
+   "recomendadas": [],
+   "deducidas": [
+    "566"
+   ],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": "Un apartado da Arquitectura de computadores por necesaria y otro solo la recomienda.",
+   "nuestras": [],
+   "cobertura": "ninguna",
+   "falta": null,
+   "explicacion": "Los ordenadores que hacen muchas cosas al mismo tiempo: procesadores de varios núcleos y tarjetas gráficas usadas para calcular. Se aprende a escribir programas que aprovechan esa potencia y a medir si de verdad van más rápido.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.592&Context=3&Locale=es"
+  },
+  {
+   "id": "579",
+   "nombre": "Autómatas y gramáticas",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Computación"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "557",
+    "569",
+    "570"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [],
+   "cobertura": "ninguna",
+   "falta": null,
+   "explicacion": "Cómo describir con reglas exactas un lenguaje, sea un patrón de búsqueda o un lenguaje de programación, y cómo comprobar que un texto las cumple. Los autómatas y las gramáticas son las herramientas para hacerlo.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.579&Context=3&Locale=es"
+  },
+  {
+   "id": "604",
+   "nombre": "Comercio electrónico",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Tecnologías de la información"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [
+    "567"
+   ],
+   "recomendadas": [],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [
+    "seguridad-redes"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: los pagos, la base de datos de una tienda, las leyes y la protección de los contenidos. La nuestra sirve para la parte de criptografía.",
+   "explicacion": "Lo que hay detrás de una tienda en Internet: su base de datos, los pagos, la seguridad y las leyes que le afectan. Incluye cómo proteger los contenidos digitales y la creación de una tienda sencilla.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.604&Context=3&Locale=es"
+  },
+  {
+   "id": "580",
+   "nombre": "Compiladores",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Computación"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "564",
+    "579",
+    "573",
+    "613"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [],
+   "cobertura": "ninguna",
+   "falta": null,
+   "explicacion": "Cómo se convierte el código que escribe una persona en algo que el ordenador puede ejecutar. Se construye un traductor por fases: reconocer las palabras, comprobar la estructura, entender el significado y generar el resultado.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.580&Context=3&Locale=es"
+  },
+  {
+   "id": "601",
+   "nombre": "Criptografía",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [],
+   "deducidas": [
+    "557",
+    "555",
+    "564"
+   ],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [
+    "seguridad-redes",
+    "redes-computadores"
+   ],
+   "cobertura": "parte",
+   "falta": "La base matemática con detalle, las funciones resumen por dentro y los protocolos avanzados, como repartir un secreto o demostrar algo sin revelarlo. Las nuestras sirven para saber qué hace cada técnica y cuándo se usa.",
+   "explicacion": "Las técnicas para guardar secretos y para demostrar quién eres por la red: cifrado, firmas digitales y certificados. Se ve la matemática que las sostiene y se programan algunas en Python.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.601&Context=3&Locale=es"
+  },
+  {
+   "id": "576",
+   "nombre": "Diseño de redes de computadores",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Tecnologías de la información"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "572",
+    "591",
+    "575",
+    "574"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": "Las dos primeras recomendadas las llama \"prácticamente imprescindibles\".",
+   "nuestras": [
+    "redes-computadores",
+    "seguridad-redes"
+   ],
+   "cobertura": "parte",
+   "falta": "La redundancia y el diseño de redes locales, el protocolo OSPF, las redes de área extensa, la calidad de servicio y la gestión de la red. Las nuestras sirven para las direcciones, los filtros y las redes privadas virtuales.",
+   "explicacion": "Diseñar la red de una organización con varias sedes para que siga funcionando aunque algo falle. Trata el camino que siguen los datos, las conexiones a larga distancia y la seguridad, y sigue parte del temario de una certificación de Cisco.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.576&Context=3&Locale=es"
+  },
+  {
+   "id": "600",
+   "nombre": "Planificación y uso estratégico de servicios de SI/TI",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Sistemas de información"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "596",
+    "598",
+    "599",
+    "571"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [],
+   "cobertura": "ninguna",
+   "falta": null,
+   "explicacion": "Decidir para qué quiere la tecnología una organización y en qué debe gastar, en lugar de comprar por comprar. Se pone en la piel de quien dirige la informática y tiene que unirla con la estrategia del negocio.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.600&Context=3&Locale=es"
+  },
+  {
+   "id": "613",
+   "nombre": "Diseño de estructuras de datos",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Ingeniería del software",
+    "Computación"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "554",
+    "555",
+    "564",
+    "569"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [
+    "fundamentos-programacion-2",
+    "grafos"
+   ],
+   "cobertura": "parte",
+   "falta": "Los árboles de búsqueda, las colas con prioridad, las tablas de dispersión y las colecciones de Java. Las nuestras sirven para el coste, las pilas, las colas, las listas y los árboles básicos.",
+   "explicacion": "Elegir la mejor forma de guardar muchos datos según lo que se vaya a hacer con ellos: listas, árboles, tablas de dispersión o colas con prioridad. La diferencia entre acertar o no puede ser de segundos a horas.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.613&Context=3&Locale=es"
+  },
+  {
+   "id": "577",
+   "nombre": "Diseño de sistemas operativos",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Ingeniería de computadores"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "566"
+   ],
+   "deducidas": [
+    "573",
+    "555"
+   ],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [],
+   "cobertura": "ninguna",
+   "falta": null,
+   "explicacion": "El sistema operativo por dentro: cómo está organizado su núcleo y con qué criterios reparte el procesador, la memoria y los discos. En las prácticas se modifica el propio código de Linux.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.577&Context=3&Locale=es"
+  },
+  {
+   "id": "591",
+   "nombre": "Estructura de redes de computadores",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Ingeniería de computadores"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "572"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [
+    "redes-computadores"
+   ],
+   "cobertura": "parte",
+   "falta": "El nivel físico y el de enlace con detalle, las redes locales virtuales y la configuración de equipos de red. La nuestra sirve para las direcciones IP y el transporte.",
+   "explicacion": "Los niveles más bajos de una red: cables, redes locales, conexiones sin hilos y direcciones IP. Se practica configurando equipos de red y se sigue parte del temario de una certificación de Cisco.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.591&Context=3&Locale=es"
+  },
+  {
+   "id": "596",
+   "nombre": "Fundamentos de sistemas de información",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Sistemas de información",
+    "Tecnologías de la información"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "571",
+    "556"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [],
+   "cobertura": "ninguna",
+   "falta": null,
+   "explicacion": "Los programas con los que una empresa lleva sus compras, ventas, clientes y proveedores, y para qué sirve cada uno. También explica por qué ponerlos en marcha es un proyecto difícil y qué fases tiene.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.596&Context=3&Locale=es"
+  },
+  {
+   "id": "599",
+   "nombre": "Gestión funcional de servicios de SI/TI",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Sistemas de información"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "596"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [],
+   "cobertura": "ninguna",
+   "falta": null,
+   "explicacion": "Cómo organiza su trabajo un departamento de informática: qué servicios ofrece, cómo atiende las averías y cómo introduce cambios sin parar a los demás. Usa guías de buenas prácticas muy extendidas, como ITIL.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.599&Context=3&Locale=es"
+  },
+  {
+   "id": "593",
+   "nombre": "Ingeniería de requisitos",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Ingeniería del software"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [
+    "565"
+   ],
+   "recomendadas": [],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": "Un apartado exige la asignatura y otro solo la recomienda.",
+   "nuestras": [
+    "ingenieria-software"
+   ],
+   "cobertura": "parte",
+   "falta": "La gestión de los cambios, la comprobación de los requisitos y las pruebas de aceptación automáticas.",
+   "explicacion": "Averiguar qué necesita de verdad quien pide un programa, que casi nunca es lo primero que dice. Se profundiza en cómo obtener los requisitos, elegir los importantes, escribirlos y comprobar que el resultado los cumple.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.593&Context=3&Locale=es"
+  },
+  {
+   "id": "587",
+   "nombre": "Ingeniería del software de componentes y sistemas distribuidos",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Ingeniería del software"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [
+    "565",
+    "586"
+   ],
+   "recomendadas": [],
+   "deducidas": [
+    "564"
+   ],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": "Un apartado exige las dos asignaturas (o saber lo equivalente) y otro solo las recomienda.",
+   "nuestras": [
+    "diseno-software",
+    "redes-computadores"
+   ],
+   "cobertura": "parte",
+   "falta": "Los microservicios, las pruebas entre servicios, los contenedores y la entrega continua. Las nuestras sirven para la arquitectura en capas y los servicios REST.",
+   "explicacion": "Construir una aplicación grande con muchos servicios pequeños que se comunican por la red. Se trabaja en Java y se aprende también a probarlos, empaquetarlos y publicar cambios a menudo sin romper nada.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.587&Context=3&Locale=es"
+  },
+  {
+   "id": "614",
+   "nombre": "Iniciación a las matemáticas para la ingeniería",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [
+    "557",
+    "558",
+    "568"
+   ],
+   "bloques": [],
+   "nota": "No se puede cursar a la vez que Álgebra, Análisis matemático o Estadística, ni después de superar alguna de ellas.",
+   "nuestras": [
+    "matematicas"
+   ],
+   "cobertura": "completa",
+   "falta": null,
+   "explicacion": "Un repaso de las matemáticas de bachillerato: ecuaciones, matrices, funciones, derivadas e integrales. Está pensada para llegar con buena base a las asignaturas de matemáticas del grado.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.614&Context=3&Locale=es"
+  },
+  {
+   "id": "595",
+   "nombre": "Iniciativa emprendedora y dirección de organizaciones",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Sistemas de información"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "556",
+    "571"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [
+    "creacion-empresas"
+   ],
+   "cobertura": "parte",
+   "falta": "El emprendimiento en otras culturas y cómo presentar el proyecto en público.",
+   "explicacion": "De un problema que tiene la gente a un negocio que lo resuelve: entrevistar, hacer prototipos y calcular si salen las cuentas. Sirve igual para montar algo propio que para proponer proyectos dentro de una empresa.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.595&Context=3&Locale=es"
+  },
+  {
+   "id": "597",
+   "nombre": "Integración de sistemas de información",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Sistemas de información",
+    "Tecnologías de la información"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "596"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [],
+   "cobertura": "ninguna",
+   "falta": null,
+   "explicacion": "Qué pasa cuando cada departamento de una empresa usa un programa distinto y ninguno se entiende con los demás. Con un caso práctico se ve cómo unirlos y cómo cambia la forma de trabajar.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.597&Context=3&Locale=es"
+  },
+  {
+   "id": "584",
+   "nombre": "Minería de datos",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Computación"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "568",
+    "554",
+    "567"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [],
+   "cobertura": "ninguna",
+   "falta": null,
+   "explicacion": "Sacar conocimiento útil de muchos datos: limpiarlos, encontrar grupos, predecir y comprobar si la predicción vale. Continúa la estadística con métodos propios de la inteligencia artificial y termina con un caso completo.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.584&Context=3&Locale=es"
+  },
+  {
+   "id": "588",
+   "nombre": "Proyecto de desarrollo del software",
+   "creditos": 12,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Ingeniería del software"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [
+    "587",
+    "593",
+    "586",
+    "613"
+   ],
+   "recomendadas": [
+    "554",
+    "565",
+    "567",
+    "571"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": "De las recomendadas pide tener los conocimientos, no haberlas superado.",
+   "nuestras": [],
+   "cobertura": "ninguna",
+   "falta": null,
+   "explicacion": "Desarrollar un proyecto de software de principio a fin, por etapas cortas y con entregas, como en una empresa. Reúne lo aprendido en su itinerario: requisitos, diseño, programación en Java, pruebas y puesta en marcha.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.588&Context=3&Locale=es"
+  },
+  {
+   "id": "581",
+   "nombre": "Representación del conocimiento",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Computación"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "582",
+    "570"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [],
+   "cobertura": "ninguna",
+   "falta": null,
+   "explicacion": "Cómo guardar lo que se sabe de un tema para que un programa pueda relacionarlo y sacar conclusiones. Se centra en las ontologías y en la web semántica, donde los datos llevan escrito su significado.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.581&Context=3&Locale=es"
+  },
+  {
+   "id": "574",
+   "nombre": "Seguridad en redes de computadores",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Ingeniería de computadores",
+    "Tecnologías de la información"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [
+    "572"
+   ],
+   "recomendadas": [
+    "591",
+    "566",
+    "601",
+    "604"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": "Las recomendadas son solo para quien tenga pensado cursarlas en algún momento.",
+   "nuestras": [
+    "seguridad-redes"
+   ],
+   "cobertura": "parte",
+   "falta": "Las prácticas con Nmap, Wireshark, OpenSSL y Nessus. Para detectar intrusos usamos Suricata, y no Snort.",
+   "explicacion": "Cómo se ataca una red y cómo se defiende: cortafuegos, detección de intrusos y comunicaciones cifradas. Es muy práctica y se trabaja en Linux con herramientas que usan los profesionales.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.574&Context=3&Locale=es"
+  },
+  {
+   "id": "594",
+   "nombre": "Sistemas empotrados",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Ingeniería de computadores"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [],
+   "deducidas": [
+    "566",
+    "555",
+    "562",
+    "611"
+   ],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [],
+   "cobertura": "ninguna",
+   "falta": null,
+   "explicacion": "Programar los ordenadores diminutos que hay dentro de un electrodoméstico, un coche o una pulsera de actividad. Se conectan sensores, se cuida el consumo y se aprende a responder siempre a tiempo.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.594&Context=3&Locale=es"
+  },
+  {
+   "id": "598",
+   "nombre": "Uso de sistemas de información en las organizaciones",
+   "creditos": 6,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [
+    "Sistemas de información"
+   ],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [
+    "556",
+    "596"
+   ],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": null,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": null,
+   "nuestras": [],
+   "cobertura": "ninguna",
+   "falta": null,
+   "explicacion": "Un caso práctico en grupo, junto a estudiantes de administración de empresas, en el que hacéis de consultores. Hay que analizar una empresa y proponerle qué tecnologías nuevas adoptar y por qué.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.598&Context=3&Locale=es"
+  },
+  {
+   "id": "615",
+   "nombre": "Prácticas en empresa",
+   "creditos": 12,
+   "tipo": "optativa",
+   "semestre": null,
+   "anual": false,
+   "curso": null,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [],
+   "recomendadas": [],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": 120,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": "Hace falta haber superado la mitad de la titulación.",
+   "nuestras": [],
+   "cobertura": "ninguna",
+   "falta": null,
+   "explicacion": "Unas trescientas horas de trabajo en una empresa, casi siempre a distancia, con una persona de allí que te orienta. Permite probar la profesión antes de terminar y aplicar lo aprendido.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.615&Context=3&Locale=es"
+  },
+  {
+   "id": "616",
+   "nombre": "Trabajo de fin de grado",
+   "creditos": 12,
+   "tipo": "tfg",
+   "semestre": 8,
+   "anual": false,
+   "curso": 4,
+   "itinerarios": [],
+   "complementariaDe": [],
+   "bastaCursada": [],
+   "bastaUna": [],
+   "requisitos": [
+    "571"
+   ],
+   "recomendadas": [],
+   "deducidas": [],
+   "aLaVez": [],
+   "creditosMinimos": 180,
+   "incompatibles": [],
+   "bloques": [],
+   "nota": "Tiene que ser de un área del itinerario elegido. Es preferible haber terminado las asignaturas del itinerario; como mucho, dos a la vez.",
+   "nuestras": [],
+   "cobertura": "ninguna",
+   "falta": null,
+   "explicacion": "El proyecto que cierra la carrera, sobre un tema del itinerario elegido. Se desarrolla con la ayuda de un profesor o profesora, se cuenta en una memoria y se defiende con una presentación en vídeo.",
+   "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.616&Context=3&Locale=es"
+  }
+ ]
+}
