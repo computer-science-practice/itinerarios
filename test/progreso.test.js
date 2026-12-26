@@ -100,7 +100,8 @@ test('las fichas publicadas están completas', () => {
 		const ids = new Set(ficha.asignaturas.map((a) => a.id));
 		for (const a of ficha.asignaturas) {
 			assert.ok(a.explicacion, `${archivo} ${a.nombre}`);
-			assert.notEqual(a.cobertura, 'por-comprobar');
+			assert.ok(['parte', 'completa', 'ninguna'].includes(a.cobertura), a.nombre);
+			assert.equal('enPreparacion' in a, false);
 			for (const x of [...a.requisitos, ...a.recomendadas, ...a.deducidas]) assert.ok(ids.has(x));
 			for (const x of a.nuestras) assert.ok(materias[x], x);
 		}

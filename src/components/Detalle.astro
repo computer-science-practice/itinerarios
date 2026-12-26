@@ -58,13 +58,12 @@ const despues = f.asignaturas.filter((x) => [...x.requisitos, ...x.recomendadas,
 		</ul>
 	</>}
 
-	{(a.nuestras.length > 0 || a.enPreparacion) && <h3>{d.practice}</h3>}
 	{a.nuestras.length > 0 && <>
+		<h3>{d.practice}</h3>
 		<ul>{a.nuestras.map((m) => <li><a href={`/${m}/`}>{materias[m].es}</a></li>)}</ul>
 		<p>{a.falta ? <><strong>{d.partial}</strong> {a.falta[0].toLowerCase() + a.falta.slice(1)}</> : d.whole}</p>
 		<p class="muted">{d.complement}</p>
 	</>}
-	{a.enPreparacion && <p class="muted">{a.nuestras.length > 0 ? d.soonMore : d.soon}</p>}
 	{a.nota && <p class="muted">{a.nota}</p>}
 	{a.fuente && <p><a href={a.fuente}>{d.guide}</a></p>}
 </dialog>

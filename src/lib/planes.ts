@@ -10,7 +10,7 @@ export interface Asignatura {
 	id: string; nombre: string; creditos: number; tipo: 'basica' | 'obligatoria' | 'optativa' | 'tfg';
 	semestre: number | null; anual: boolean; curso: number | null;
 	requisitos: string[]; recomendadas: string[]; deducidas: string[]; aLaVez: string[]; bastaCursada: string[]; bastaUna: string[];
-	creditosMinimos: number | null; bloques: ('basica' | 'obligatoria')[]; itinerarios: string[]; nota: string | null; nuestras: string[]; enPreparacion: boolean;
+	creditosMinimos: number | null; bloques: ('basica' | 'obligatoria')[]; itinerarios: string[]; nota: string | null; nuestras: string[];
 	cobertura: string; falta: string | null; explicacion: string; fuente: string | null;
 }
 export interface Ficha {
