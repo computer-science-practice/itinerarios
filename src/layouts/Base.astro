@@ -7,10 +7,10 @@ import '../styles/global.css';
 interface Props {
 	title?: string;
 	description?: string;
-	/** Enlace para volver a la lista de universidades. */
-	change?: boolean;
+	/** La página de un plan: lleva el enlace para cambiar de universidad y no lleva pie. */
+	plan?: boolean;
 }
-const { title = t.meta.title, description = t.meta.description, change = false } = Astro.props;
+const { title = t.meta.title, description = t.meta.description, plan = false } = Astro.props;
 ---
 
 <!doctype html>
@@ -44,7 +44,7 @@ const { title = t.meta.title, description = t.meta.description, change = false }
 					<a class="section" href={`${base}?elegir`}>{t.site}</a>
 				</div>
 				<nav aria-label={t.nav.label}>
-					{change && <a href={`${base}?elegir`}>{t.nav.change}</a>}
+					{plan && <a href={`${base}?elegir`}>{t.nav.change}</a>}
 					<a href="/#asignaturas">{t.nav.subjects}</a>
 					<label class="theme-select">
 						<select aria-label={t.nav.themeLabel}>
@@ -57,16 +57,18 @@ const { title = t.meta.title, description = t.meta.description, change = false }
 			</div>
 		</header>
 		<main id="contenido" class="container"><slot /></main>
-		<footer class="site-footer">
-			<div class="container bar">
-				<span translate="no">{PROJECT_NAME}</span>
-				<nav>
-					<a href={`/#${TEAM_ANCHOR}`}>{t.footer.team}</a>
-					<a href="/aviso-legal/">{t.footer.legal}</a>
-					<a href={`https://github.com/${GITHUB_ORG}`}>{t.footer.github}</a>
-				</nav>
-			</div>
-		</footer>
+		{!plan && (
+			<footer class="site-footer">
+				<div class="container bar">
+					<span translate="no">{PROJECT_NAME}</span>
+					<nav>
+						<a href={`/#${TEAM_ANCHOR}`}>{t.footer.team}</a>
+						<a href="/aviso-legal/">{t.footer.legal}</a>
+						<a href={`https://github.com/${GITHUB_ORG}`}>{t.footer.github}</a>
+					</nav>
+				</div>
+			</footer>
+		)}
 		<script>
 			import '@computer-science-practice/toolkit/scripts/analytics.js';
 			import '../scripts/tema.js';

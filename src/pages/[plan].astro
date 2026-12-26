@@ -27,7 +27,7 @@ const iti = f.itinerarios;
 const titulo = `${f.universidad}: ${f.titulo}`;
 ---
 
-<Base title={`${titulo} — ${t.site}`} description={`Plan de estudios por cursos de ${f.titulo} (${f.universidad}): qué se estudia en cada asignatura, cuáles van antes y créditos que te quedan.`} change>
+<Base title={`${titulo} — ${t.site}`} description={`Plan de estudios por cursos de ${f.titulo} (${f.universidad}): qué se estudia en cada asignatura, cuáles van antes y créditos que te quedan.`} plan>
 	<h1><span class="uni">{f.universidad}</span> {f.titulo}</h1>
 	<p class="aviso">
 		<strong>{t.unofficial.title}</strong> {t.unofficial.text} <a href={f.fuente}>{t.unofficial.link}</a>. {t.unofficial.checked} {fecha(f.consultado)}.
@@ -100,7 +100,7 @@ const titulo = `${f.universidad}: ${f.titulo}`;
 
 	<section class="progreso" aria-labelledby="t-progreso">
 		<h2 id="t-progreso">{t.data.title}</h2>
-		<p>{t.data.text} {t.data.downloadNote} {t.data.loadWhere} <a href={`${base}?elegir`}>{t.data.loadLink}</a>.</p>
+		<p>{t.data.downloadNote} {t.data.loadWhere} <a href={`${base}?elegir`}>{t.data.loadLink}</a>.</p>
 		<p class="botones">
 			<button type="button" id="descargar">{t.data.download}</button>
 			<button type="button" id="vaciar">{t.data.clear}</button>
