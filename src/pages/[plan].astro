@@ -1,0 +1,106 @@
+---
+import Base from '../layouts/Base.astro';
+import Detalle from '../components/Detalle.astro';
+import Tarjeta from '../components/Tarjeta.astro';
+import { fecha, fichas, numero, t, type Ficha } from '../lib/planes';
+
+export const getStaticPaths = () => fichas.map((f) => ({ params: { plan: f.siglas.toLowerCase() }, props: { f } }));
+const { f } = Astro.props as { f: Ficha };
+const tipos = (['basica', 'obligatoria', 'optativa', 'tfg'] as const).filter((x) => f.creditos[x] > 0);
+const fijas = f.asignaturas.filter((a) => a.tipo !== 'optativa');
+const optativas = f.asignaturas.filter((a) => a.tipo === 'optativa');
+// Lo que necesita el programa de la página; el resto ya está escrito en el HTML.
+const datos = {
+	siglas: f.siglas.toLowerCase(),
+	plan: f.consultado,
+	creditos: f.creditos,
+	porSemestre: f.optativasPorSemestre,
+	nombres: Object.fromEntries(fichas.map((x) => [x.siglas.toLowerCase(), x.universidad])),
+	asignaturas: f.asignaturas.map(({ id, nombre, creditos, tipo, semestre, requisitos, recomendadas, deducidas, aLaVez, bastaCursada, bastaUna, creditosMinimos }) => ({
+		id, nombre, creditos, tipo, semestre, requisitos, recomendadas, deducidas, aLaVez, bastaCursada, bastaUna, creditosMinimos,
+	})),
+	t: { credits: t.credits, detail: t.detail, data: t.data, plan: t.plan },
+};
+const titulo = `${f.universidad}: ${f.titulo}`;
+---
+
+<Base title={`${titulo} — ${t.site}`} description={`Plan de estudios por cursos de ${f.titulo} (${f.universidad}): qué se estudia en cada asignatura, cuáles van antes y créditos que te quedan.`} change>
+	<h1><span class="uni">{f.universidad}</span> {f.titulo}</h1>
+	<p class="aviso">
+		<strong>{t.unofficial.title}</strong> {t.unofficial.text} <a href={f.fuente}>{t.unofficial.link}</a>. {t.unofficial.checked} {fecha(f.consultado)}.
+	</p>
+	<noscript><p class="aviso">{t.plan.noscript}</p></noscript>
+
+	<section class="creditos" aria-labelledby="t-creditos">
+		<h2 id="t-creditos">{t.credits.title}</h2>
+		<p class="total"><strong id="hechos">0</strong> {t.credits.of} {f.creditos.total} {t.credits.done}</p>
+		<progress id="barra" max={f.creditos.total} value="0" aria-labelledby="t-creditos"></progress>
+		<p class="resumen" id="resumen">{t.credits.left} {f.creditos.total} {t.credits.credits}.</p>
+		<dl>
+			{tipos.map((x) => (
+				<div><dt>{t.types[x].many}</dt><dd><span data-tipo={x}>0</span> / {numero(f.creditos[x])}</dd></div>
+			))}
+		</dl>
+		<p class="muted media" id="media-nota" hidden>{t.credits.averageNote}</p>
+	</section>
+
+	<h2>{t.plan.title}</h2>
+	<p>{t.plan.help}</p>
+	<p id="desaparecidas" class="aviso" hidden></p>
+	{t.plan.years.map((curso, i) => (
+		<section class="curso" aria-labelledby={`curso-${i + 1}`}>
+			<h3 id={`curso-${i + 1}`}>{curso}</h3>
+			<div class="semestres">
+				{[2 * i + 1, 2 * i + 2].map((s) => (
+					<div>
+						<h4>{t.plan.semester} {s}</h4>
+						<ul class="tarjetas" data-semestre={s}>
+							{fijas.filter((a) => a.semestre === s).map((a) => <Tarjeta a={a} />)}
+							{(f.optativasPorSemestre[s] ?? 0) > 0 && (
+								<li class="hueco" data-hueco={s}><a href="#optativas">{t.plan.slot}</a> <span class="cr"><span data-n>{numero(f.optativasPorSemestre[s])}</span> {t.plan.short}</span></li>
+							)}
+						</ul>
+					</div>
+				))}
+			</div>
+		</section>
+	))}
+
+	{optativas.length > 0 && (
+		<section class="curso" aria-labelledby="optativas">
+			<h3 id="optativas">{t.plan.electives}</h3>
+			<p id="ayuda-optativas">{t.plan.electivesHelp.replace('{n}', numero(f.creditos.optativa))}</p>
+			<ul class="tarjetas ancho" id="lista-optativas">
+				{optativas.map((a) => <Tarjeta a={a} />)}
+			</ul>
+		</section>
+	)}
+
+	<section class="progreso" aria-labelledby="t-progreso">
+		<h2 id="t-progreso">{t.data.title}</h2>
+		<p>{t.data.text} {t.data.downloadNote}</p>
+		<p class="botones">
+			<button type="button" id="descargar">{t.data.download}</button>
+			<button type="button" id="cargar">{t.data.load}</button>
+			<button type="button" id="vaciar">{t.data.clear}</button>
+			<input type="file" id="archivo" accept=".json,application/json" hidden aria-label={t.data.load} />
+		</p>
+		<p id="mensaje" role="status"></p>
+	</section>
+
+	{f.asignaturas.map((a) => <Detalle a={a} f={f} />)}
+
+	<dialog id="confirmar" class="confirmar" aria-labelledby="pregunta">
+		<p id="pregunta"></p>
+		<ul id="contenido-archivo"></ul>
+		<form method="dialog" class="botones">
+			<button value="no">{t.data.cancel}</button>
+			<button value="si" id="aceptar" class="principal"></button>
+		</form>
+	</dialog>
+
+	<script type="application/json" id="datos" set:html={JSON.stringify(datos).replace(/</g, '\\u003c')} />
+	<script>
+		import '../scripts/plan.js';
+	</script>
+</Base>

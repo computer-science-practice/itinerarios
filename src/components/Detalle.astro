@@ -1,0 +1,67 @@
+---
+// Lo que se ve al pulsar una asignatura. El HTML va completo; el programa solo pone el estado de cada una.
+import { materias, numero, t, type Asignatura, type Ficha } from '../lib/planes';
+const { a, f } = Astro.props as { a: Asignatura; f: Ficha };
+const d = t.detail;
+const de = (id: string) => f.asignaturas.find((x) => x.id === id)!;
+const antes = [
+	...a.requisitos.map((id) => ({ id, tipo: d.required })),
+	...a.recomendadas.map((id) => ({ id, tipo: d.recommended })),
+	...a.deducidas.map((id) => ({ id, tipo: d.deduced })),
+].map((x) => ({
+	...x,
+	extra: [a.aLaVez.includes(x.id) && d.together, a.bastaCursada.includes(x.id) && d.attended, a.bastaUna.includes(x.id) && d.oneOf].filter(Boolean),
+}));
+const despues = f.asignaturas.filter((x) => [...x.requisitos, ...x.recomendadas, ...x.deducidas].includes(a.id));
+---
+
+<dialog class="detalle" id={`d-${a.id}`} aria-labelledby={`n-${a.id}`}>
+	<div class="cabeza">
+		<h2 id={`n-${a.id}`}>{a.nombre}</h2>
+		<button type="button" class="cerrar" data-cierra aria-label={d.close}>×</button>
+	</div>
+	<p class="cr">
+		{numero(a.creditos)} {t.plan.credits} · {t.types[a.tipo].one}{a.semestre && <> · {t.plan.semester} {a.semestre}{a.anual && ` y ${a.semestre + 1}`}</>}
+	</p>
+	<p>{a.explicacion}</p>
+
+	<fieldset>
+		<legend>{d.status}</legend>
+		{([['', d.pending], ['cursando', d.studying], ['aprobada', d.approved]] as const).map(([valor, texto]) => (
+			<label><input type="radio" name={`e-${a.id}`} value={valor} checked={valor === ''} data-estado /> {texto}</label>
+		))}
+		<div class="nota" data-caja-nota hidden>
+			<label for={`nota-${a.id}`}>{d.grade}</label>
+			<input id={`nota-${a.id}`} type="text" inputmode="decimal" size="5" autocomplete="off" aria-describedby={`ayuda-${a.id}`} data-nota />
+			<small id={`ayuda-${a.id}`} data-ayuda-nota>{d.gradeHelp}</small>
+		</div>
+		{a.tipo === 'optativa' && <label><input type="checkbox" data-elegida /> {d.chosen}</label>}
+	</fieldset>
+	<p class="falta" data-falta role="status" hidden></p>
+
+	<h3>{d.before}</h3>
+	{antes.length > 0 ? (
+		<ul class="relaciones">
+			{antes.map((x) => (
+				<li data-rel={x.id}><button type="button" class="nombre" data-abre={x.id}>{de(x.id).nombre}</button> <small>{[x.tipo, ...x.extra].join(', ')}</small> <span class="marca" data-marca></span></li>
+			))}
+		</ul>
+	) : <p>{f.publicaRelaciones ? d.beforeNone : d.beforeUnknown}</p>}
+	{a.deducidas.length > 0 && <p class="muted">{d.deduced[0].toUpperCase() + d.deduced.slice(1)}: {d.deducedHelp[0].toLowerCase() + d.deducedHelp.slice(1)}</p>}
+	{a.creditosMinimos && <p>{d.minimum} {a.creditosMinimos}.</p>}
+	{despues.length > 0 && <>
+		<h3>{d.after}</h3>
+		<ul class="relaciones">
+			{despues.map((x) => <li data-rel={x.id}><button type="button" class="nombre" data-abre={x.id}>{x.nombre}</button> <span class="marca" data-marca></span></li>)}
+		</ul>
+	</>}
+
+	{(a.nuestras.length > 0 || a.enPreparacion) && <h3>{d.practice}</h3>}
+	{a.nuestras.length > 0 && <>
+		<ul>{a.nuestras.map((m) => <li><a href={`/${m}/`}>{materias[m].es}</a></li>)}</ul>
+		<p>{a.falta ? <><strong>{d.partial}</strong> {a.falta[0].toLowerCase() + a.falta.slice(1)}</> : d.whole}</p>
+	</>}
+	{a.enPreparacion && <p class="muted">{a.nuestras.length > 0 ? d.soonMore : d.soon}</p>}
+	{a.nota && <p class="muted">{a.nota}</p>}
+	{a.fuente && <p><a href={a.fuente}>{d.guide}</a></p>}
+</dialog>

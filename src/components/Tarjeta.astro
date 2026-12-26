@@ -1,0 +1,15 @@
+---
+// Una asignatura en el plan: casilla para darla por aprobada y nombre, que abre el detalle.
+import { numero, t, type Asignatura } from '../lib/planes';
+const { a } = Astro.props as { a: Asignatura };
+---
+
+<li class="tarjeta" data-id={a.id}>
+	<input type="checkbox" data-casilla aria-label={`${t.plan.approvedLabel} ${a.nombre}`} />
+	<div>
+		<button type="button" class="nombre" data-abre={a.id} aria-haspopup="dialog">{a.nombre}</button>
+		<span class="cr">{numero(a.creditos)} {t.plan.short} · {t.types[a.tipo].one}{a.nuestras.length > 0 && <> · {t.plan.ours}</>}</span>
+		<span class="marca" data-marca></span>
+	</div>
+	{a.tipo === 'optativa' && <button type="button" class="elegir" data-elige aria-label={`${t.plan.choose}: ${a.nombre}`}>{t.plan.choose}</button>}
+</li>
