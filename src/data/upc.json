@@ -442,7 +442,8 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "bases-datos"
+    "bases-datos",
+    "diseno-bases-datos"
    ],
    "cobertura": "completa",
    "falta": null,
@@ -515,11 +516,11 @@
     "grafos"
    ],
    "cobertura": "parte",
-   "falta": "Las tablas de dispersión, los árboles AVL, los montículos y la búsqueda exhaustiva.",
+   "falta": "Las tablas de dispersión, los árboles de búsqueda y los AVL, los montículos, la ordenación topológica y la búsqueda exhaustiva.",
    "explicacion": "Elegir bien cómo guardar los datos y cómo recorrerlos para que un programa sea rápido. Se calcula lo que tarda cada método y se estudian los árboles, las tablas de búsqueda y los grafos.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/EDA",
    "explicacionEn": "Choosing well how to store data and how to go through it so that a program is fast. You work out how long each method takes and study trees, lookup tables and graphs.",
-   "faltaEn": "Hash tables, AVL trees, heaps and exhaustive search.",
+   "faltaEn": "Hash tables, search trees and AVL trees, heaps, topological sorting and exhaustive search.",
    "notaEn": null
   },
   {
@@ -548,12 +549,12 @@
    "nuestras": [
     "estadistica"
    ],
-   "cobertura": "completa",
-   "falta": null,
+   "cobertura": "parte",
+   "falta": "Las distribuciones conjuntas de dos variables.",
    "explicacion": "Sacar conclusiones cuando hay azar de por medio. Se calcula lo probable, se generaliza a partir de una muestra y se comprueba con datos si un cambio en un programa es de verdad una mejora.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/PE",
    "explicacionEn": "Drawing conclusions when chance is involved. You work out what is likely, generalise from a sample and use data to check whether a change to a program is really an improvement.",
-   "faltaEn": null,
+   "faltaEn": "Joint distributions of two variables.",
    "notaEn": null
   },
   {
@@ -647,11 +648,11 @@
     "organizaciones"
    ],
    "cobertura": "parte",
-   "falta": "La primera mitad, que es de economía general: PIB, impuestos, política fiscal y monetaria.",
+   "falta": "De la primera mitad, que es de economía general, el origen del dinero, el sistema financiero y la política fiscal y monetaria.",
    "explicacion": "Primero, cómo funciona la economía de un país: los precios, el paro, el dinero y los impuestos. Después, cómo es una empresa por dentro y cómo se lee si gana o pierde dinero.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/EEE",
    "explicacionEn": "First, how a country's economy works: prices, unemployment, money and taxes. Then, what a company is like on the inside and how to read whether it is making or losing money.",
-   "faltaEn": "The first half, which is general economics: GDP, taxes, fiscal and monetary policy.",
+   "faltaEn": "From the first half, which is general economics: the origin of money, the financial system, and fiscal and monetary policy.",
    "notaEn": null
   },
   {
@@ -714,7 +715,8 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "ingenieria-software"
+    "ingenieria-software",
+    "diseno-software"
    ],
    "cobertura": "completa",
    "falta": null,
@@ -752,11 +754,11 @@
     "redes-computadores"
    ],
    "cobertura": "parte",
-   "falta": "Las redes locales virtuales (VLAN).",
+   "falta": "El control de errores y de la congestión con detalle, el acceso al medio, Ethernet por dentro, las redes locales virtuales (VLAN) y los algoritmos de encaminamiento.",
    "explicacion": "Cómo llega un mensaje de un ordenador a otro a través de Internet. Se estudian las direcciones, el camino que sigue cada paquete, qué pasa cuando se pierde uno y cómo funcionan la web y el correo.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/XC",
    "explicacionEn": "How a message gets from one computer to another across the Internet. You study addresses, the path each packet follows, what happens when one is lost and how the web and email work.",
-   "faltaEn": "Virtual local area networks (VLANs).",
+   "faltaEn": "Error and congestion control in detail, medium access, the inner workings of Ethernet, virtual local area networks (VLANs) and routing algorithms.",
    "notaEn": null
   },
   {
@@ -1004,11 +1006,11 @@
     "seguridad-redes"
    ],
    "cobertura": "parte",
-   "falta": "La seguridad de los programas, el análisis de riesgos, la búsqueda en fuentes abiertas y la investigación de un ataque.",
+   "falta": "La seguridad de los programas, la búsqueda en fuentes abiertas y la investigación de un ataque.",
    "explicacion": "Lo que cualquier informático debería saber para no poner en peligro los sistemas que maneja. Se ven las amenazas más comunes, el cifrado, los certificados y cómo se protegen una red y una web.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/SI",
    "explicacionEn": "What anyone working in computing should know so as not to put the systems they handle at risk. It covers the most common threats, encryption, certificates and how to protect a network and a website.",
-   "faltaEn": "Program security, risk analysis, searching open sources and investigating an attack.",
+   "faltaEn": "Program security, searching open sources and investigating an attack.",
    "notaEn": null
   },
   {
@@ -1099,7 +1101,8 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "seguridad-redes"
+    "seguridad-redes",
+    "redes-computadores"
    ],
    "cobertura": "parte",
    "falta": "Los algoritmos por dentro, su base matemática y las formas de atacarlos.",
@@ -1245,11 +1248,11 @@
     "seguridad-redes"
    ],
    "cobertura": "parte",
-   "falta": "El análisis de riesgos, la respuesta a incidentes, la cadena de bloques y las tecnologías emergentes.",
+   "falta": "La legislación con detalle, la cadena de bloques, la inteligencia artificial y otras tecnologías emergentes.",
    "explicacion": "Organizar la seguridad informática de una empresa. Se estudian los tipos de ataque, se decide qué riesgos son más graves y qué hacer si algo pasa, y se mira hacia lo que viene con la inteligencia artificial.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/GCS",
    "explicacionEn": "Organising the computer security of a company. You study the types of attack, decide which risks are most serious and what to do if something happens, and look at what is coming with artificial intelligence.",
-   "faltaEn": "Risk analysis, incident response, blockchain and emerging technologies.",
+   "faltaEn": "Legislation in detail, blockchain, artificial intelligence and other emerging technologies.",
    "notaEn": null
   },
   {
@@ -1592,11 +1595,11 @@
     "grafos"
    ],
    "cobertura": "parte",
-   "falta": "Las clases PSPACE y EXP, los algoritmos aleatorios y la teoría de juegos.",
+   "falta": "Las clases PSPACE y EXP, los algoritmos aleatorios, los de aproximación, los de parámetro fijo y los de flujos de datos, y la teoría de juegos.",
    "explicacion": "Problemas tan difíciles que ni el ordenador más rápido los resuelve en un tiempo razonable, y qué hacer con ellos. También se ve cómo ayuda el azar y qué pasa cuando cada participante mira solo por sí mismo.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/AA",
    "explicacionEn": "Problems so hard that not even the fastest computer solves them in a reasonable time, and what to do about them. You also see how chance helps and what happens when each participant looks out only for themselves.",
-   "faltaEn": "The PSPACE and EXP classes, randomised algorithms and game theory.",
+   "faltaEn": "The PSPACE and EXP classes; randomised, approximation, fixed-parameter and data-stream algorithms; and game theory.",
    "notaEn": null
   },
   {
@@ -1739,11 +1742,11 @@
     "algebra"
    ],
    "cobertura": "parte",
-   "falta": "La interpolación, la transformada de Fourier y las ecuaciones diferenciales.",
+   "falta": "La interpolación, los métodos numéricos para sistemas y valores propios, la transformada de Fourier y las ecuaciones diferenciales.",
    "explicacion": "Resolver con el ordenador problemas de matemáticas que a mano serían imposibles. Se obtienen soluciones aproximadas y, sobre todo, se aprende a saber cuánto error llevan.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/CN",
    "explicacionEn": "Using the computer to solve mathematical problems that would be impossible by hand. You obtain approximate solutions and, above all, learn to know how much error they carry.",
-   "faltaEn": "Interpolation, the Fourier transform and differential equations.",
+   "faltaEn": "Interpolation, numerical methods for systems and eigenvalues, the Fourier transform and differential equations.",
    "notaEn": null
   },
   {
@@ -2412,11 +2415,11 @@
     "ingenieria-software"
    ],
    "cobertura": "parte",
-   "falta": "La planificación con detalle, los riesgos y el seguimiento del proyecto.",
+   "falta": "La planificación y el seguimiento con detalle, y casos como el código abierto, los concursos públicos y la externalización.",
    "explicacion": "Llevar un proyecto de software a buen puerto. Se calcula el tiempo y el dinero, se reparten las tareas y se compara el plan cerrado desde el principio con el que se revisa cada pocas semanas.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/GPS",
    "explicacionEn": "Bringing a software project to a successful end. You work out the time and money, share out the tasks and compare a plan fixed from the start with one that is reviewed every few weeks.",
-   "faltaEn": "Detailed planning, risks and project monitoring.",
+   "faltaEn": "Planning and monitoring in detail, and cases such as open source, public tenders and outsourcing.",
    "notaEn": null
   },
   {
@@ -2866,7 +2869,8 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "diseno-bases-datos"
+    "diseno-bases-datos",
+    "bases-datos"
    ],
    "cobertura": "parte",
    "falta": "Las bases de datos distribuidas, los almacenes de datos y el ajuste del rendimiento.",
@@ -2971,7 +2975,8 @@
    "bloques": [],
    "nota": "Su guía aconseja dejarla para el final de la carrera.",
    "nuestras": [
-    "creacion-empresas"
+    "creacion-empresas",
+    "organizaciones"
    ],
    "cobertura": "completa",
    "falta": null,
@@ -3044,13 +3049,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "redes-computadores"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: los portales web, las aplicaciones para móviles y los formatos multimedia. La nuestra sirve para la comunicación entre programas y los servicios web.",
    "explicacion": "Aplicaciones cuyas partes están en máquinas distintas y se hablan por Internet. Se crean páginas y servicios web, se ve cómo se envía un vídeo por la red y cómo se protege todo ello.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/AD",
    "explicacionEn": "Applications whose parts are on different machines and talk over the Internet. You create websites and web services, see how a video is sent over the network and how all of it is protected.",
-   "faltaEn": null,
+   "faltaEn": "Almost everything: web portals, mobile applications and multimedia formats. Ours is useful for communication between programs and web services.",
    "notaEn": null
   },
   {
