@@ -20,7 +20,7 @@ cada una, con enlace a la guía y fecha de consulta, y la página oficial siempr
 - Está en español y en inglés; los nombres de las asignaturas se quedan en su idioma oficial.
 - Guarda el progreso solo en el navegador, y deja descargarlo y cargarlo en un archivo JSON.
 
-Universidades: Europea de Madrid, Granada, Internacional de Valencia (VIU), Málaga, Nacional de Educación a Distancia (UNED), Oberta de Catalunya (UOC), Politécnica de Madrid (UPM), Salamanca, Sevilla (tres grados) y Zaragoza.
+Universidades: Europea de Madrid, Granada, Internacional de Valencia (VIU), Málaga, Nacional de Educación a Distancia (UNED), Oberta de Catalunya (UOC), Politécnica de Madrid (UPM), Politècnica de València (UPV), Salamanca, Sevilla (tres grados) y Zaragoza.
 
 ## Estructura
 
