@@ -399,11 +399,11 @@
     "calculo"
    ],
    "cobertura": "parte",
-   "falta": "La teoría de números: divisibilidad, congruencias y su uso en RSA.",
+   "falta": "El principio de inclusión y exclusión, y la teoría de números: divisibilidad, congruencias y su uso en RSA.",
    "explicacion": "Aprender a demostrar con rigor, desde la lógica hasta los grafos. Entre medias se estudian los números enteros y se entiende por qué funciona RSA, el cifrado que se usa en Internet.",
    "fuente": "https://sia.unizar.es/documentos/doa/guiadocente/2026/30208_es.pdf",
    "explicacionEn": "Learning to prove things rigorously, from logic to graphs. In between, whole numbers are studied, and you come to understand why RSA, the encryption used on the Internet, works.",
-   "faltaEn": "Number theory: divisibility, congruences and their use in RSA.",
+   "faltaEn": "The inclusion-exclusion principle, and number theory: divisibility, congruences and their use in RSA.",
    "notaEn": null
   },
   {
