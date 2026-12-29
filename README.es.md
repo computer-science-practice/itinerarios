@@ -20,7 +20,7 @@ cada una, con enlace a la guía y fecha de consulta, y la página oficial siempr
 - Está en español y en inglés; los nombres de las asignaturas se quedan en su idioma oficial.
 - Guarda el progreso solo en el navegador, y deja descargarlo y cargarlo en un archivo JSON.
 
-Universidades: Málaga, Nacional de Educación a Distancia (UNED), Oberta de Catalunya (UOC) y Salamanca.
+Universidades: Internacional de Valencia (VIU), Málaga, Nacional de Educación a Distancia (UNED), Oberta de Catalunya (UOC) y Salamanca.
 
 ## Estructura
 

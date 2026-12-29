@@ -20,7 +20,7 @@ publishes, with a link to the course guide and the date we checked it. The offic
 - Is available in Spanish and English; subject names stay in their official language.
 - Keeps your progress only in the browser, and lets you download it and load it as a JSON file.
 
-Universities: Málaga, Nacional de Educación a Distancia (UNED), Oberta de Catalunya (UOC) and Salamanca.
+Universities: Internacional de Valencia (VIU), Málaga, Nacional de Educación a Distancia (UNED), Oberta de Catalunya (UOC) and Salamanca.
 
 ## Structure
 
