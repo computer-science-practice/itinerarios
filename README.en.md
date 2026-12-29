@@ -20,7 +20,7 @@ publishes, with a link to the course guide and the date we checked it. The offic
 - Is available in Spanish and English; subject names stay in their official language.
 - Keeps your progress only in the browser, and lets you download it and load it as a JSON file.
 
-Universities: Complutense de Madrid, Europea de Madrid, Granada, Internacional de Valencia (VIU), Málaga, Nacional de Educación a Distancia (UNED), Oberta de Catalunya (UOC), Politécnica de Madrid (UPM), Politècnica de Catalunya (UPC), Politècnica de València (UPV), Salamanca, Sevilla (three degrees) and Zaragoza.
+Universities: Complutense de Madrid, Europea de Madrid, Granada, Internacional de La Rioja (UNIR), Internacional de Valencia (VIU), Málaga, Nacional de Educación a Distancia (UNED), Oberta de Catalunya (UOC), Politécnica de Madrid (UPM), Politècnica de Catalunya (UPC), Politècnica de València (UPV), Salamanca, Sevilla (three degrees) and Zaragoza.
 
 ## Structure
 
