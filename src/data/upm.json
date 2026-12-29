@@ -107,14 +107,16 @@
    "nota": null,
    "nuestras": [
     "algebra",
-    "fundamentos-computadores"
+    "fundamentos-computadores",
+    "grafos",
+    "calculo"
    ],
    "cobertura": "parte",
-   "falta": "Casi toda: las relaciones, la divisibilidad y la aritmética modular. Las nuestras solo tienen la inducción y el álgebra de Boole.",
+   "falta": "Casi toda: las relaciones, la divisibilidad, la aritmética modular y las funciones generatrices. Las nuestras solo tienen la inducción, el álgebra de Boole, las técnicas de contar y las recurrencias más sencillas.",
    "explicacion": "Las matemáticas de lo que se puede contar: los conjuntos, las relaciones y los números enteros. Se trabaja con divisores, primos y restos, que son la base de muchos sistemas de cifrado.",
    "fuente": "https://www.upm.es/comun_gauss/publico/guias/2025-26/1S/GA_10II_105000003_1S_2025-26.pdf",
    "explicacionEn": "The mathematics of what can be counted: sets, relations and whole numbers. You work with divisors, primes and remainders, which are the basis of many encryption systems.",
-   "faltaEn": "Almost all of it: relations, divisibility and modular arithmetic. Ours only have induction and Boolean algebra.",
+   "faltaEn": "Almost all of it: relations, divisibility, modular arithmetic and generating functions. Ours only have induction, Boolean algebra, counting techniques and the simplest recurrences.",
    "notaEn": null
   },
   {
@@ -535,13 +537,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "calculo",
+    "fundamentos-computadores"
+   ],
+   "cobertura": "parte",
+   "falta": "El programa Matlab, la interpolación, los mínimos cuadrados y la resolución numérica de sistemas de ecuaciones.",
    "explicacion": "Resolver con el ordenador problemas matemáticos que a mano serían imposibles o eternos. Se programan métodos que se acercan a la solución y se vigila cuánto error se comete.",
    "fuente": "https://www.upm.es/comun_gauss/publico/guias/2025-26/1S/GA_10II_105000033_1S_2025-26.pdf",
    "explicacionEn": "Using the computer to solve mathematical problems that would be impossible or endless by hand. You program methods that get close to the solution and keep an eye on how much error is made.",
-   "faltaEn": null,
+   "faltaEn": "The Matlab program, interpolation, least squares and solving systems of equations numerically.",
    "notaEn": null
   },
   {
@@ -708,11 +713,11 @@
     "redes-computadores"
    ],
    "cobertura": "parte",
-   "falta": "La transmisión de señales, las redes locales virtuales y las redes WAN.",
+   "falta": "La transmisión de señales, las redes locales por dentro (Ethernet, virtuales e inalámbricas) y las redes WAN.",
    "explicacion": "Lo que ocurre desde que una señal sale por un cable hasta que se abre una página. Se ven las redes de una oficina, con hilos y sin ellos, y la organización de Internet.",
    "fuente": "https://www.upm.es/comun_gauss/publico/guias/2025-26/2S/GA_10II_105000029_2S_2025-26.pdf",
    "explicacionEn": "What happens from the moment a signal goes out along a cable until a page opens. It covers office networks, wired and wireless, and how Internet is organised.",
-   "faltaEn": "Signal transmission, virtual local area networks and WANs.",
+   "faltaEn": "Signal transmission, the inner workings of local area networks (Ethernet, virtual and wireless) and WANs.",
    "notaEn": null
   },
   {
@@ -739,11 +744,11 @@
     "organizaciones"
    ],
    "cobertura": "parte",
-   "falta": "La economía: los mercados, los precios, la oferta y la demanda.",
+   "falta": "Los sistemas económicos.",
    "explicacion": "Unas nociones de economía y de cómo se dirige una empresa. Se explica cómo se forman los precios, de dónde sale el dinero para empezar y cómo se planifica y se organiza el trabajo.",
    "fuente": "https://www.upm.es/comun_gauss/publico/guias/2025-26/2S/GA_10II_105000154_2S_2025-26.pdf",
    "explicacionEn": "Some notions of economics and of how a company is run. It explains how prices are formed, where the money to start comes from and how work is planned and organised.",
-   "faltaEn": "Economics: markets, prices, supply and demand.",
+   "faltaEn": "Economic systems.",
    "notaEn": null
   },
   {
@@ -1991,13 +1996,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "diseno-bases-datos",
+    "bases-datos"
+   ],
+   "cobertura": "parte",
+   "falta": "Las bases de datos NoSQL con detalle, los almacenes de datos, la carga de datos (ETL) y los datos masivos.",
    "explicacion": "Qué cambia cuando los datos son demasiados para una base de datos corriente. Se estudia cómo se guardan y se consultan, y cómo se reúnen en un almacén para analizarlos.",
    "fuente": "https://www.upm.es/comun_gauss/publico/guias/2025-26/2S/GA_10II_105000167_2S_2025-26.pdf",
    "explicacionEn": "What changes when there is too much data for an ordinary database. It studies how it is stored and queried, and how it is gathered in a warehouse for analysis.",
-   "faltaEn": null,
+   "faltaEn": "NoSQL databases in detail, data warehouses, data loading (ETL) and big data.",
    "notaEn": null
   },
   {
@@ -2152,13 +2160,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "redes-computadores"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: los servicios de Amazon, su seguridad y su escalado. La nuestra sirve para los modelos de servicio de la nube.",
    "explicacion": "Alquilar ordenadores por Internet en lugar de comprarlos. Se conocen los servicios principales de la nube, con Amazon como ejemplo, y se ponen en marcha aplicaciones que aguantan fallos.",
    "fuente": "https://www.upm.es/comun_gauss/publico/guias/2025-26/1S/GA_10II_105001045_1S_2025-26.pdf",
    "explicacionEn": "Renting computers over the Internet instead of buying them. You get to know the main cloud services, with Amazon as the example, and launch applications that withstand failures.",
-   "faltaEn": null,
+   "faltaEn": "Almost everything: Amazon's services, their security and their scaling. Ours is useful for cloud service models.",
    "notaEn": null
   },
   {
