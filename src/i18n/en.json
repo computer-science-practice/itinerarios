@@ -99,6 +99,7 @@
     "beforeRequired": "required",
     "beforeMore": "and {n} more",
     "beforeOneMore": "and one more",
+    "placements": "Company placements are not listed as a subject in this curriculum, but they count as elective credits: up to {n}, with at least {m} credits passed. They cannot be marked here.",
     "electivesDone": "You have chosen all the elective credits.",
     "choose": "Choose",
     "noscript": "Without JavaScript you can view the plan, but not mark subjects or open their details.",

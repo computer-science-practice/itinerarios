@@ -99,6 +99,7 @@
     "beforeRequired": "necesaria",
     "beforeMore": "y {n} más",
     "beforeOneMore": "y otra más",
+    "placements": "Las prácticas en una empresa no figuran como asignatura en este plan, pero cuentan como créditos optativos: hasta {n}, con al menos {m} créditos superados. Aquí no se pueden marcar.",
     "electivesDone": "Has elegido todos los créditos optativos.",
     "choose": "Elegir",
     "noscript": "Sin JavaScript se puede consultar el plan, pero no marcar asignaturas ni abrir sus detalles.",

@@ -96,6 +96,7 @@ const titulo = `${nombre(f)}: ${f.titulo}`;
 		<section class="curso" aria-labelledby="optativas">
 			<h3 id="optativas">{t.plan.electives}</h3>
 			<p id="ayuda-optativas">{(conSemestre ? t.plan.electivesHelp : t.plan.electivesFree).replace('{n}', numero(f.creditos.optativa))}</p>
+			{f.practicasExternas && <p>{t.plan.placements.replace('{n}', numero(f.practicasExternas.maximo)).replace('{m}', numero(f.practicasExternas.creditosMinimos))}</p>}
 			<h4 id="t-elegidas" hidden>{t.plan.electivesChosen}</h4>
 			<ul class="tarjetas ancho" id="optativas-elegidas" aria-labelledby="t-elegidas"></ul>
 			<h4 id="t-elegibles" hidden></h4>
