@@ -346,13 +346,13 @@
     "grafos",
     "algebra"
    ],
-   "cobertura": "completa",
-   "falta": null,
+   "cobertura": "parte",
+   "falta": "El teorema de Cayley, que cuenta los árboles posibles.",
    "explicacion": "Dos herramientas muy usadas en informática. Los grafos dibujan conexiones con puntos y líneas, como un mapa de metro; el álgebra lineal trabaja con matrices, vectores y sistemas de ecuaciones.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/M1",
    "explicacionEn": "Two tools that computing uses a great deal. Graphs draw connections with points and lines, like an underground map; linear algebra works with matrices, vectors and systems of equations.",
-   "notaEn": "It covers graphs and linear algebra, not calculus. Calculus is in Matemáticas II.",
-   "faltaEn": null
+   "faltaEn": "Cayley's theorem, which counts the possible trees.",
+   "notaEn": "It covers graphs and linear algebra, not calculus. Calculus is in Matemáticas II."
   },
   {
    "id": "M2",
