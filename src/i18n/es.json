@@ -112,20 +112,43 @@
     "sum": "Consta de {n} créditos.",
     "sumFinal": "Consta de {n} créditos, incluidos los {f} del trabajo final.",
     "free": "Sus asignaturas suman {a} créditos. Los {b} créditos optativos restantes son de libre elección.",
+    "freeChoose": "Sus asignaturas suman {a} créditos, de los que {c} se eligen. Los {b} créditos optativos restantes son de libre elección.",
     "names": {
       "Itinerario": {
         "name": "Itinerario",
         "credits": "Del itinerario",
         "tag": "De tu itinerario",
         "of": "Es del itinerario de",
-        "outside": "Otras optativas, fuera de tu itinerario ({n})"
+        "outside": "Otras optativas, fuera de tu itinerario ({n})",
+        "eligible": "Para tu itinerario: elige {n} créditos entre estas",
+        "eligibleOf": "Se puede elegir para el itinerario de"
       },
       "Mención": {
         "name": "Mención",
         "credits": "De la mención",
         "tag": "De tu mención",
         "of": "Es de la mención de",
-        "outside": "Otras optativas, fuera de tu mención ({n})"
+        "outside": "Otras optativas, fuera de tu mención ({n})",
+        "eligible": "Para tu mención: elige {n} créditos entre estas",
+        "eligibleOf": "Se puede elegir para la mención de"
+      },
+      "Especialidad": {
+        "name": "Especialidad",
+        "credits": "De la especialidad",
+        "tag": "De tu especialidad",
+        "of": "Es de la especialidad de",
+        "outside": "Otras optativas, fuera de tu especialidad ({n})",
+        "eligible": "Para tu especialidad: elige {n} créditos entre estas",
+        "eligibleOf": "Se puede elegir para la especialidad de"
+      },
+      "Rama": {
+        "name": "Rama",
+        "credits": "De la rama",
+        "tag": "De tu rama",
+        "of": "Es de la rama de",
+        "outside": "Otras optativas, fuera de tu rama ({n})",
+        "eligible": "Para tu rama: elige {n} créditos entre estas",
+        "eligibleOf": "Se puede elegir para la rama de"
       }
     }
   },

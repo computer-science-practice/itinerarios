@@ -12,13 +12,13 @@ export interface Asignatura {
 	id: string; nombre: string; creditos: number; tipo: 'basica' | 'obligatoria' | 'optativa' | 'tfg';
 	semestre: number | null; anual: boolean; curso: number | null;
 	requisitos: string[]; recomendadas: string[]; deducidas: string[]; aLaVez: string[]; bastaCursada: string[]; bastaUna: string[];
-	creditosMinimos: number | null; bloques: ('basica' | 'obligatoria')[]; itinerarios: string[]; nota: string | null; nuestras: string[];
+	creditosMinimos: number | null; bloques: ('basica' | 'obligatoria')[]; itinerarios: string[]; complementariaDe: string[]; nota: string | null; nuestras: string[];
 	cobertura: string; falta: string | null; explicacion: string; explicacionEn: string; faltaEn: string | null; notaEn: string | null; fuente: string | null;
 }
 export interface Ficha {
 	universidad: string; siglas: string; conSiglas: boolean; titulo: string; modalidad: string; fuente: string; consultado: string;
 	creditos: Record<'total' | Asignatura['tipo'], number>; publicaRelaciones: boolean; optativasPorSemestre: Record<string, number>;
-	itinerarios: null | { nombre: string; obligatorio: boolean; creditos: number; incluyeTrabajoFinal: boolean; lista: { nombre: string; creditosObligatorios: number; asignaturas: string[] }[] };
+	itinerarios: null | { nombre: string; obligatorio: boolean; creditos: number; incluyeTrabajoFinal: boolean; lista: { nombre: string; creditosObligatorios: number; asignaturas: string[]; complementarias: string[]; creditosComplementarias: number }[] };
 	asignaturas: Asignatura[];
 }
 
@@ -37,7 +37,7 @@ export const rutaDe = (lang: Lang, pagina = '') => `${base}${lang === 'es' ? '' 
 /** Lo que depende del idioma: los textos y la forma de escribir fechas, números y relaciones. */
 export function para(lang: Lang) {
 	const t = textos[lang];
-	/** Cómo llama la universidad a sus grupos de optativas: itinerario o mención. */
+	/** Cómo llama la universidad a sus grupos de optativas: itinerario, mención, especialidad o rama. */
 	const grupo = (f: Ficha) => t.track.names[(f.itinerarios?.nombre ?? 'Itinerario') as keyof typeof t.track.names];
 	const ruta = (f: Ficha) => rutaDe(lang, `${f.siglas.toLowerCase()}/`);
 	/** Fecha escrita como en el resto de la web: "26 dic. 2026" y "26 Dec 2026". */

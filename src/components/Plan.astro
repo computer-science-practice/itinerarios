@@ -22,7 +22,8 @@ const datos = {
 		id, nombre, creditos, tipo, semestre, requisitos, recomendadas, deducidas, aLaVez, bastaCursada, bastaUna, creditosMinimos,
 	})),
 	itinerarios: Object.fromEntries((f.itinerarios?.lista ?? []).map((i) => [i.nombre, i.asignaturas])),
-	t: { track: { free: t.track.free, ...grupo(f) }, types: t.types, credits: t.credits, detail: t.detail, data: t.data, plan: t.plan },
+	aElegir: Object.fromEntries((f.itinerarios?.lista ?? []).map((i) => [i.nombre, { ids: i.complementarias, creditos: i.creditosComplementarias }])),
+	t: { track: { free: t.track.free, freeChoose: t.track.freeChoose, ...grupo(f) }, types: t.types, credits: t.credits, detail: t.detail, data: t.data, plan: t.plan },
 };
 // Las que tienen curso pero la universidad no deja claro en qué semestre van.
 const sinSemestre = (curso: number) => fijas.filter((a) => !a.semestre && a.curso === curso);
@@ -97,6 +98,8 @@ const titulo = `${nombre(f)}: ${f.titulo}`;
 			<p id="ayuda-optativas">{(conSemestre ? t.plan.electivesHelp : t.plan.electivesFree).replace('{n}', numero(f.creditos.optativa))}</p>
 			<h4 id="t-elegidas" hidden>{t.plan.electivesChosen}</h4>
 			<ul class="tarjetas ancho" id="optativas-elegidas" aria-labelledby="t-elegidas"></ul>
+			<h4 id="t-elegibles" hidden></h4>
+			<ul class="tarjetas ancho" id="optativas-elegibles" aria-labelledby="t-elegibles"></ul>
 			<details id="otras" open>
 				<summary>{t.plan.electivesOthers.replace('{n}', String(optativas.length))}</summary>
 				<ul class="tarjetas ancho" id="lista-optativas">

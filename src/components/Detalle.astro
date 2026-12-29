@@ -29,6 +29,7 @@ const despues = f.asignaturas.filter((x) => [...x.requisitos, ...x.recomendadas,
 	</p>
 	<p>{explicacion}</p>
 	{a.itinerarios.length > 0 && <p class="muted">{grupo(f).of} <span lang={oficial}>{a.itinerarios.join(' / ')}</span>.</p>}
+	{a.complementariaDe.length > 0 && <p class="muted">{grupo(f).eligibleOf} <span lang={oficial}>{a.complementariaDe.join(' / ')}</span>.</p>}
 
 	<fieldset>
 		<legend>{d.status}</legend>

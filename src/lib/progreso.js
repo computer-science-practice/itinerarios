@@ -6,6 +6,7 @@
  * @typedef {'aprobada' | 'cursando'} Estado   Lo que no está marcado está pendiente y no se guarda.
  * @typedef {{ estado: Estado, nombre: string, nota?: number }} Marca
  * @typedef {{ plan: string, asignaturas: Record<string, Marca>, elegidas: string[], itinerario?: string }} Grado   `itinerario`: el nombre de la mención o itinerario; sin él, aún no se sabe.
+ * @typedef {{ ids: string[], creditos: number }} AElegir   Las asignaturas entre las que un itinerario deja elegir y cuántos créditos.
  * @typedef {{ formato: number, ultimo: string | null, grados: Record<string, Grado> }} Progreso
  * @typedef {{ id: string, nombre: string, creditos: number, tipo: string, semestre?: number | null, requisitos: string[], recomendadas: string[],
  *   deducidas: string[], aLaVez: string[], bastaCursada: string[], bastaUna: string[], creditosMinimos: number | null }} Asignatura
@@ -82,21 +83,26 @@ export function leeNota(texto) {
  * libres: las que pasen de ahí van en `sobran`.
  * @param {Asignatura[]} asignaturas @param {Record<string, number>} plan créditos de cada tipo @param {Grado} grado
  * @param {string[]} [delItinerario] las obligatorias del itinerario elegido
+ * @param {AElegir} [aElegir] las que el itinerario deja elegir: llenan primero sus créditos y el resto cuenta como optativas libres
  */
-export function creditos(asignaturas, plan, grado, delItinerario = []) {
+export function creditos(asignaturas, plan, grado, delItinerario = [], aElegir = { ids: [], creditos: 0 }) {
 	/** @type {Record<string, { hechos: number, cursando: number, plan: number }>} */
 	const tipos = {};
 	for (const [tipo, n] of Object.entries(plan)) if (tipo !== 'total') tipos[tipo] = { hechos: 0, cursando: 0, plan: n };
 	if (delItinerario.length > 0) {
-		const suyos = asignaturas.filter((a) => delItinerario.includes(a.id)).reduce((s, a) => s + a.creditos, 0);
+		const suyos = asignaturas.filter((a) => delItinerario.includes(a.id)).reduce((s, a) => s + a.creditos, 0) + aElegir.creditos;
 		tipos.itinerario = { hechos: 0, cursando: 0, plan: suyos };
 		tipos.optativa.plan -= suyos;
 	}
-	for (const a of asignaturas) {
-		const estado = grado.asignaturas[a.id]?.estado;
-		const tipo = delItinerario.includes(a.id) ? 'itinerario' : a.tipo;
-		if (estado === 'aprobada') tipos[tipo].hechos += a.creditos;
-		if (estado === 'cursando') tipos[tipo].cursando += a.creditos;
+	let porElegir = delItinerario.length > 0 ? aElegir.creditos : 0;
+	for (const [estado, cuenta] of /** @type {const} */ ([['aprobada', 'hechos'], ['cursando', 'cursando']])) {
+		for (const a of asignaturas) {
+			if (grado.asignaturas[a.id]?.estado !== estado) continue;
+			const suyos = aElegir.ids.includes(a.id) ? Math.min(porElegir, a.creditos) : 0;
+			porElegir -= suyos;
+			if (suyos > 0) tipos.itinerario[cuenta] += suyos;
+			tipos[delItinerario.includes(a.id) ? 'itinerario' : a.tipo][cuenta] += a.creditos - suyos;
+		}
 	}
 	const suma = (/** @type {(t: { hechos: number, cursando: number, plan: number }) => number} */ f) => Object.values(tipos).reduce((s, t) => s + f(t), 0);
 	return { tipos, hechos: suma((t) => Math.min(t.hechos, t.plan)), cursando: suma((t) => t.cursando), plan: suma((t) => t.plan), sobran: suma((t) => Math.max(0, t.hechos - t.plan)) };

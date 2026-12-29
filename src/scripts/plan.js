@@ -42,6 +42,8 @@ function pliega() {
 }
 /** Las asignaturas obligatorias del itinerario elegido. */
 const delItinerario = () => (Object.hasOwn(datos.itinerarios, grado().itinerario ?? '') ? datos.itinerarios[grado().itinerario] : []);
+/** Las que el itinerario deja elegir y cuántos créditos; vacío si no hay itinerario. */
+const aElegir = () => (delItinerario().length ? datos.aElegir[grado().itinerario] : { ids: [], creditos: 0 });
 const elegida = (id) => grado().elegidas.includes(id) || !!grado().asignaturas[id] || delItinerario().includes(id);
 
 function ponEstado(id, estado) {
@@ -73,7 +75,7 @@ function marca(id) {
 }
 
 function pintaCreditos() {
-	const c = creditos(asignaturas, datos.creditos, grado(), delItinerario());
+	const c = creditos(asignaturas, datos.creditos, grado(), delItinerario(), aElegir());
 	$('#hechos').textContent = num(c.hechos);
 	$('#barra').value = c.hechos;
 	const m = media(asignaturas, grado());
@@ -101,10 +103,14 @@ function pintaOptativas() {
 	if (!lista) return;
 	const foco = document.activeElement;
 	const optativas = asignaturas.filter((a) => a.tipo === 'optativa');
+	// Mientras falten créditos por elegir en el itinerario, las que valen para eso van en su propia lista.
+	const { ids, creditos: porElegir } = aElegir();
+	const faltanElegir = Math.max(0, porElegir - ids.filter(elegida).reduce((c, id) => c + porId[id].creditos, 0));
+	const elegibles = $('#optativas-elegibles');
 	for (const a of optativas) {
 		const li = $(`.tarjeta[data-id="${a.id}"]`);
 		const semestre = elegida(a.id) && a.semestre ? $(`.tarjetas[data-semestre="${a.semestre}"]`) : null;
-		const destino = semestre ?? (elegida(a.id) ? $('#optativas-elegidas') : lista);
+		const destino = semestre ?? (elegida(a.id) ? $('#optativas-elegidas') : faltanElegir > 0 && ids.includes(a.id) ? elegibles : lista);
 		if (li.parentElement !== destino) {
 			// En el semestre, delante del hueco; en las listas, en el orden del plan.
 			const siguiente = semestre ? $('.hueco', semestre) : $$('.tarjeta', destino).find((x) => optativas.findIndex((o) => o.id === x.dataset.id) > optativas.indexOf(a));
@@ -118,6 +124,8 @@ function pintaOptativas() {
 	}
 	const sueltas = $('#optativas-elegidas').children.length > 0;
 	$('#t-elegidas').hidden = !sueltas;
+	$('#t-elegibles').hidden = elegibles.children.length === 0;
+	$('#t-elegibles').textContent = t.track.eligible.replace('{n}', num(faltanElegir));
 	$('#otras').hidden = lista.children.length === 0;
 	const titulo = delItinerario().length ? t.track.outside : t.plan.electivesOthers;
 	$('#otras summary').textContent = titulo.replace('{n}', String(lista.children.length));
@@ -138,11 +146,12 @@ function pintaItinerario() {
 	select.value = suyas.length ? grado().itinerario : '';
 	for (const li of $$('.tarjeta')) {
 		const suya = $('[data-suya]', li);
-		if (suya) suya.hidden = !suyas.includes(li.dataset.id);
+		if (suya) suya.hidden = !suyas.includes(li.dataset.id) && !(aElegir().ids.includes(li.dataset.id) && elegida(li.dataset.id));
 	}
-	const suman = suyas.reduce((c, id) => c + porId[id].creditos, 0);
+	const elige = aElegir().creditos;
+	const suman = suyas.reduce((c, id) => c + porId[id].creditos, 0) + elige;
 	const libres = datos.creditos.optativa - suman;
-	$('#libres-itinerario').textContent = suyas.length && libres > 0 ? t.track.free.replace('{a}', num(suman)).replace('{b}', num(libres)) : '';
+	$('#libres-itinerario').textContent = suyas.length && libres > 0 ? (elige > 0 ? t.track.freeChoose : t.track.free).replace('{a}', num(suman)).replace('{c}', num(elige)).replace('{b}', num(libres)) : '';
 }
 
 function pintaDetalle(id) {

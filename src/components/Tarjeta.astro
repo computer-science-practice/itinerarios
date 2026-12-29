@@ -12,7 +12,7 @@ const antes = lineaAntes(a, f);
 		<button type="button" class="nombre" data-abre={a.id} aria-haspopup="dialog" lang={oficial}>{a.nombre}</button>
 		<span class="cr">{numero(a.creditos)} {t.plan.short} · {t.types[a.tipo].one}{a.nuestras.length > 0 && <> · {t.plan.ours}</>}</span>
 		{antes && <span class="cr">{antes}</span>}
-		{a.itinerarios.length > 0 && <span class="suya" data-suya hidden>{grupo(f).tag}</span>}
+		{(a.itinerarios.length > 0 || a.complementariaDe.length > 0) && <span class="suya" data-suya hidden>{grupo(f).tag}</span>}
 		<span class="marca" data-marca></span>
 	</div>
 	{a.tipo === 'optativa' && <button type="button" class="elegir" data-elige aria-label={`${t.plan.choose}: ${a.nombre}`}>{t.plan.choose}</button>}

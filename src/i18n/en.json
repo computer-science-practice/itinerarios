@@ -112,20 +112,43 @@
     "sum": "It consists of {n} credits.",
     "sumFinal": "It consists of {n} credits, including the {f} of the final project.",
     "free": "Its subjects add up to {a} credits. The remaining {b} elective credits are your free choice.",
+    "freeChoose": "Its subjects add up to {a} credits, of which you choose {c}. The remaining {b} elective credits are your free choice.",
     "names": {
       "Itinerario": {
         "name": "Track",
         "credits": "From the track",
         "tag": "In your track",
         "of": "Part of the track:",
-        "outside": "Other electives, outside your track ({n})"
+        "outside": "Other electives, outside your track ({n})",
+        "eligible": "For your track: choose {n} credits from these",
+        "eligibleOf": "Can be chosen for the track:"
       },
       "Mención": {
         "name": "Specialisation",
         "credits": "From the specialisation",
         "tag": "In your specialisation",
         "of": "Part of the specialisation:",
-        "outside": "Other electives, outside your specialisation ({n})"
+        "outside": "Other electives, outside your specialisation ({n})",
+        "eligible": "For your specialisation: choose {n} credits from these",
+        "eligibleOf": "Can be chosen for the specialisation:"
+      },
+      "Especialidad": {
+        "name": "Specialisation",
+        "credits": "From the specialisation",
+        "tag": "In your specialisation",
+        "of": "Part of the specialisation:",
+        "outside": "Other electives, outside your specialisation ({n})",
+        "eligible": "For your specialisation: choose {n} credits from these",
+        "eligibleOf": "Can be chosen for the specialisation:"
+      },
+      "Rama": {
+        "name": "Branch",
+        "credits": "From the branch",
+        "tag": "In your branch",
+        "of": "Part of the branch:",
+        "outside": "Other electives, outside your branch ({n})",
+        "eligible": "For your branch: choose {n} credits from these",
+        "eligibleOf": "Can be chosen for the branch:"
       }
     }
   },
