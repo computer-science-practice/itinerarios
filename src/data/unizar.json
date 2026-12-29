@@ -1256,11 +1256,11 @@
     "diseno-software"
    ],
    "cobertura": "parte",
-   "falta": "El diseño dirigido por el dominio, las arquitecturas por eventos y la documentación de una arquitectura.",
+   "falta": "El diseño dirigido por el dominio, los microservicios, las arquitecturas por eventos, y cómo se evalúa y se documenta una arquitectura.",
    "explicacion": "Decidir la forma general de un programa grande y dejar claro por qué. Se comparan estilos, se documentan las decisiones y se piensa en que aguante si crece mucho.",
    "fuente": "https://sia.unizar.es/documentos/doa/guiadocente/2026/30245_es.pdf",
    "explicacionEn": "Deciding on the overall shape of a large program and making clear why. Styles are compared, decisions are documented and thought is given to coping with strong growth.",
-   "faltaEn": "Domain-driven design, event-driven architectures and architecture documentation.",
+   "faltaEn": "Domain-driven design, microservices, event-driven architectures, and how an architecture is evaluated and documented.",
    "notaEn": null
   },
   {
@@ -1957,11 +1957,11 @@
     "ingenieria-software"
    ],
    "cobertura": "parte",
-   "falta": "La evaluación de la calidad y las técnicas dirigidas por modelos.",
+   "falta": "La programación extrema, Kanban, la calidad del software y sus métricas, y las técnicas dirigidas por modelos.",
    "explicacion": "Trabajar en ciclos cortos sin descuidar la calidad. Se ponen en práctica los métodos ágiles y se aprende a medir y evaluar un programa mediante modelos.",
    "fuente": "https://sia.unizar.es/documentos/doa/guiadocente/2026/30259_es.pdf",
    "explicacionEn": "Working in short cycles without neglecting quality. Agile methods are put into practice, and you learn to measure and evaluate a program by means of models.",
-   "faltaEn": "Quality evaluation and model-driven techniques.",
+   "faltaEn": "Extreme programming, Kanban, software quality and its metrics, and model-driven techniques.",
    "notaEn": null
   },
   {
