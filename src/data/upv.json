@@ -405,11 +405,11 @@
     "fundamentos-programacion-2"
    ],
    "cobertura": "parte",
-   "falta": "El análisis de la eficiencia y las estructuras enlazadas en Java: las nuestras los ven en C.",
+   "falta": "El análisis de la eficiencia y las estructuras enlazadas en Java, que las nuestras ven en C, y los ficheros.",
    "explicacion": "Seguir avanzando en Java: funciones que se llaman a sí mismas, clases que heredan de otras y archivos. También se mide cuánto tarda un programa y se construyen pilas y colas.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11543&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
    "explicacionEn": "Making further progress in Java: functions that call themselves, classes that inherit from others and files. You also measure how long a program takes and build stacks and queues.",
-   "faltaEn": "Efficiency analysis and linked structures in Java: ours cover them in C.",
+   "faltaEn": "Efficiency analysis and linked structures in Java, which ours cover in C, and files.",
    "notaEn": null
   },
   {
@@ -1580,11 +1580,11 @@
     "seguridad-redes"
    ],
    "cobertura": "parte",
-   "falta": "Casi todo: las redes de almacenamiento, las VLAN, el árbol de expansión y las redes definidas por software. Las nuestras sirven para la base de Ethernet y los cortafuegos.",
+   "falta": "Casi todo: Ethernet y las VLAN con detalle, el árbol de expansión, las redes de almacenamiento, los contenedores y las redes definidas por software. Las nuestras sirven para la seguridad.",
    "explicacion": "Las redes de las grandes empresas y de los centros de datos. Se separan y se protegen, se conectan los discos por la red y se controla todo mediante programas.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11580&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
    "explicacionEn": "The networks of large companies and data centres. They are separated and protected, disks are connected over the network and everything is controlled by means of programs.",
-   "faltaEn": "Almost everything: storage networks, VLANs, the spanning tree and software-defined networks. Ours are useful for the basics of Ethernet and firewalls.",
+   "faltaEn": "Almost everything: Ethernet and VLANs in detail, the spanning tree, storage networks, containers and software-defined networks. Ours are useful for security.",
    "notaEn": null
   },
   {
@@ -1815,11 +1815,11 @@
     "grafos"
    ],
    "cobertura": "parte",
-   "falta": "Casi toda: los modelos de computación y las funciones recursivas. Las nuestras solo tienen los problemas indecidibles y la NP-completitud.",
+   "falta": "Casi toda: los modelos de computación y las funciones recursivas. La nuestra solo tiene los problemas indecidibles y la NP-completitud.",
    "explicacion": "Dónde está el límite de lo que se puede calcular. Se define con la máquina de Turing, se demuestra que ciertos problemas no tienen solución y se clasifican los demás por su coste.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11586&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
    "explicacionEn": "Where the limit of what can be computed lies. It is defined with the Turing machine, certain problems are proved to have no solution and the rest are classified by their cost.",
-   "faltaEn": "Almost all of it: models of computation and recursive functions. Ours only have undecidable problems and NP-completeness.",
+   "faltaEn": "Almost all of it: models of computation and recursive functions. Ours only has undecidable problems and NP-completeness.",
    "notaEn": null
   },
   {
@@ -2300,11 +2300,11 @@
     "diseno-bases-datos"
    ],
    "cobertura": "parte",
-   "falta": "La optimización de consultas.",
+   "falta": "La administración del sistema gestor con detalle.",
    "explicacion": "El trabajo de quien administra una base de datos y la diseña hasta el último detalle. Se estudian los fallos, los accesos simultáneos y la forma de guardar las tablas en el disco.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11596&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
    "explicacionEn": "The work of someone who administers a database and designs it down to the last detail. It studies failures, simultaneous access and how tables are stored on disk.",
-   "faltaEn": "Query optimisation.",
+   "faltaEn": "Administration of the database system in detail.",
    "notaEn": "Its guide warns that it is very hard without Bases de datos y sistemas de información."
   },
   {
@@ -2477,14 +2477,15 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "redes-computadores"
+    "redes-computadores",
+    "seguridad-redes"
    ],
    "cobertura": "parte",
-   "falta": "Las VLAN, el árbol de expansión y las redes definidas por software.",
+   "falta": "Las VLAN, el árbol de expansión, Ethernet y la red wifi por dentro, y las redes definidas por software.",
    "explicacion": "La red de un edificio, con cables y sin ellos. Se separa en partes, se evitan los bucles, se protege la conexión inalámbrica y se conocen las redes que se manejan por programa.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11607&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
    "explicacionEn": "The network of a building, with and without cables. It is separated into parts, loops are avoided, the wireless connection is protected and you get to know networks managed by software.",
-   "faltaEn": "VLANs, the spanning tree and software-defined networks.",
+   "faltaEn": "VLANs, the spanning tree, the inner workings of Ethernet and Wi-Fi, and software-defined networks.",
    "notaEn": null
   },
   {
@@ -2586,11 +2587,11 @@
     "diseno-bases-datos"
    ],
    "cobertura": "parte",
-   "falta": "La optimización de consultas.",
+   "falta": "La administración de Oracle.",
    "explicacion": "El motor que hay debajo de una base de datos. Se estudia cómo atiende a muchos usuarios a la vez sin errores y cómo se recupera de una avería, y se practica con Oracle.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11612&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
    "explicacionEn": "The engine underneath a database. It studies how it serves many users at once without errors and how it recovers from a breakdown, with practice on Oracle.",
-   "faltaEn": "Query optimisation.",
+   "faltaEn": "Oracle administration.",
    "notaEn": null
   },
   {
@@ -2627,11 +2628,11 @@
     "seguridad-redes"
    ],
    "cobertura": "parte",
-   "falta": "La monitorización, las auditorías y el análisis forense.",
+   "falta": "Las auditorías y el análisis forense.",
    "explicacion": "Proteger una red por capas, como una cebolla. Se refuerzan desde el ordenador de cada persona hasta la salida a Internet, y se vigila y se investiga lo que ocurre.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11606&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
    "explicacionEn": "Protecting a network in layers, like an onion. Everything from each person's computer to the Internet connection is strengthened, and what happens is monitored and investigated.",
-   "faltaEn": "Monitoring, audits and forensic analysis.",
+   "faltaEn": "Audits and forensic analysis.",
    "notaEn": "Its guide mentions as previous subjects one from another branch (Tecnologías avanzadas para redes corporativas y Datacenters) and one that is not in the curriculum (Tecnología de redes)."
   },
   {
@@ -2892,14 +2893,15 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "seguridad-redes"
+    "seguridad-redes",
+    "redes-computadores"
    ],
    "cobertura": "parte",
-   "falta": "La teoría de números, los cifrados clásicos, el criptoanálisis y las pruebas de conocimiento cero.",
+   "falta": "La teoría de números con detalle, las máquinas de cifrar, el criptoanálisis y las pruebas de conocimiento cero.",
    "explicacion": "La historia de los mensajes secretos y de quienes los descifraron. Se va de los códigos antiguos y las máquinas de la guerra a los cifrados actuales, incluso los cuánticos.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11649&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
    "explicacionEn": "The history of secret messages and of those who deciphered them. It goes from ancient codes and wartime machines to present-day encryption, even quantum encryption.",
-   "faltaEn": "Number theory, classical ciphers, cryptanalysis and zero-knowledge proofs.",
+   "faltaEn": "Number theory in detail, cipher machines, cryptanalysis and zero-knowledge proofs.",
    "notaEn": null
   },
   {
