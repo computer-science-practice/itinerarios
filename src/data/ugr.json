@@ -136,11 +136,11 @@
     "calculo"
    ],
    "cobertura": "parte",
-   "falta": "La aritmética de ordenador y los errores.",
+   "falta": "La aritmética de ordenador y los errores, la interpolación y la resolución numérica de sistemas de ecuaciones.",
    "explicacion": "Derivar e integrar funciones y entender qué significa. Se estudian también las sucesiones y las series, y se programan métodos que dan una solución aproximada cuando la exacta no se puede hallar.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/calculo/guia-docente",
    "explicacionEn": "Differentiating and integrating functions and understanding what it means. Sequences and series are studied too, and you program methods that give an approximate solution when the exact one cannot be found.",
-   "faltaEn": "Computer arithmetic and errors.",
+   "faltaEn": "Computer arithmetic and errors, interpolation and solving systems of equations numerically.",
    "notaEn": "It relies on the mathematics of the last year of secondary school."
   },
   {
@@ -295,11 +295,11 @@
     "estadistica"
    ],
    "cobertura": "parte",
-   "falta": "La optimización y la regresión no lineal y múltiple.",
+   "falta": "La optimización y la regresión no lineal.",
    "explicacion": "Resumir datos con números y gráficas, medir el azar y decidir con pruebas. Al final se estudia cómo encontrar el valor que hace máximo un beneficio o mínimo un coste.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/estadistica/guia-docente",
    "explicacionEn": "Summarising data with numbers and charts, measuring chance and deciding with evidence. At the end you study how to find the value that gives the greatest profit or the lowest cost.",
-   "faltaEn": "Optimisation, and non-linear and multiple regression.",
+   "faltaEn": "Optimisation and non-linear regression.",
    "notaEn": null
   },
   {
@@ -358,14 +358,15 @@
     "logica",
     "grafos",
     "fundamentos-computadores",
-    "algebra"
+    "algebra",
+    "calculo"
    ],
    "cobertura": "parte",
-   "falta": "El algoritmo de Davis-Putnam, las recurrencias y los grafos planos. La coloración solo la citamos.",
+   "falta": "El algoritmo de Davis-Putnam, las recurrencias no homogéneas y los grafos planos. La coloración solo la citamos.",
    "explicacion": "Razonar con reglas exactas y demostrar que algo es cierto. Se trabaja con el sí y el no de los circuitos, con la lógica y con los grafos, que son puntos unidos por líneas.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/logica-metodos-discretos/guia-docente",
    "explicacionEn": "Reasoning with exact rules and proving that something is true. You work with the yes and no of circuits, with logic and with graphs, which are points joined by lines.",
-   "faltaEn": "The Davis-Putnam algorithm, recurrences and planar graphs. We only mention colouring.",
+   "faltaEn": "The Davis-Putnam algorithm, non-homogeneous recurrences and planar graphs. We only mention colouring.",
    "notaEn": "It advises the preparatory mathematics course."
   },
   {
@@ -463,11 +464,11 @@
     "fundamentos-computadores"
    ],
    "cobertura": "parte",
-   "falta": "La unidad de control microprogramada, los riesgos de la segmentación y las subrutinas.",
+   "falta": "La unidad de control microprogramada, los riesgos de la segmentación, las subrutinas, y la memoria caché y la entrada y salida con detalle.",
    "explicacion": "Qué hace el procesador con un programa ya traducido a su idioma. Se lee y se escribe ensamblador, y se estudian la memoria, los aparatos conectados y las instrucciones que se solapan.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/estructuras-computadores/guia-docente",
    "explicacionEn": "What the processor does with a program already translated into its language. You read and write assembly, and study memory, connected devices and overlapping instructions.",
-   "faltaEn": "The microprogrammed control unit, pipelining hazards and subroutines.",
+   "faltaEn": "The microprogrammed control unit, pipelining hazards, subroutines, and cache memory and input/output in detail.",
    "notaEn": null
   },
   {
@@ -852,11 +853,11 @@
     "seguridad-redes"
    ],
    "cobertura": "parte",
-   "falta": "El encaminamiento dinámico y las aplicaciones multimedia.",
+   "falta": "El encaminamiento dinámico, la fragmentación, el control de errores y de la congestión con detalle, y las aplicaciones multimedia.",
    "explicacion": "El camino de un mensaje por Internet, capa por capa. Se estudian las direcciones, el control de la entrega y los servicios de siempre, como la web y el correo, y cómo protegerlos.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/fundamentos-redes/guia-docente",
    "explicacionEn": "The path of a message through the Internet, layer by layer. It studies addresses, delivery control and the usual services, such as the web and email, and how to protect them.",
-   "faltaEn": "Dynamic routing and multimedia applications.",
+   "faltaEn": "Dynamic routing, fragmentation, error and congestion control in detail, and multimedia applications.",
    "notaEn": null
   },
   {
@@ -996,11 +997,11 @@
     "diseno-bases-datos"
    ],
    "cobertura": "parte",
-   "falta": "La optimización de consultas, las bases de datos distribuidas y la administración de Oracle.",
+   "falta": "Las bases de datos distribuidas, la organización de los ficheros con detalle y la administración de Oracle.",
    "explicacion": "Cuidar una base de datos grande para que sea rápida y segura. Se estudia cómo guarda la información en el disco, cómo planea cada consulta y cómo se recupera de un fallo, con Oracle.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/administracion-bases-datos-esistinformac/guia-docente",
    "explicacionEn": "Looking after a large database so that it is fast and secure. It studies how it stores information on disk, how it plans each query and how it recovers from a failure, using Oracle.",
-   "faltaEn": "Query optimisation, distributed databases and Oracle administration.",
+   "faltaEn": "Distributed databases, file organisation in detail and Oracle administration.",
    "notaEn": null
   },
   {
@@ -1460,11 +1461,11 @@
     "grafos"
    ],
    "cobertura": "parte",
-   "falta": "Casi toda: los modelos de computación. Las nuestras solo tienen los problemas indecidibles y la NP-completitud.",
+   "falta": "Casi toda: los modelos de computación. La nuestra solo tiene los problemas indecidibles y la NP-completitud.",
    "explicacion": "Qué problemas no puede resolver ningún ordenador y cuáles costarían demasiado. Se define qué es calcular con una máquina teórica y se ordenan los problemas por su dificultad.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/modelos-avanzados-computacionecompsist/guia-docente",
    "explicacionEn": "Which problems no computer can solve and which would cost too much. Computing is defined by means of a theoretical machine and problems are ordered by difficulty.",
-   "faltaEn": "Almost all of it: models of computation. Ours only have undecidable problems and NP-completeness.",
+   "faltaEn": "Almost all of it: models of computation. Ours only has undecidable problems and NP-completeness.",
    "notaEn": "Its guide calls Lógica y Métodos Discretos essential."
   },
   {
@@ -2307,14 +2308,15 @@
    ],
    "nota": null,
    "nuestras": [
-    "seguridad-redes"
+    "seguridad-redes",
+    "redes-computadores"
    ],
    "cobertura": "parte",
-   "falta": "Los cifrados clásicos con detalle, las pruebas de conocimiento mínimo y la compartición de secretos.",
+   "falta": "Las marcas de agua, la esteganografía, las pruebas de conocimiento mínimo y la compartición de secretos.",
    "explicacion": "Proteger la información cuando se guarda y cuando viaja. La mayor parte trata del cifrado, de los métodos históricos a los certificados digitales, y se aplica a la web y a los sistemas.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/seguridad-proteccde-sistinformaticosetecnol/guia-docente",
    "explicacionEn": "Protecting information when it is stored and when it travels. Most of it is about encryption, from historical methods to digital certificates, and it is applied to the web and to systems.",
-   "faltaEn": "Classical ciphers in detail, zero-knowledge proofs and secret sharing.",
+   "faltaEn": "Watermarks, steganography, zero-knowledge proofs and secret sharing.",
    "notaEn": null
   },
   {
@@ -2899,14 +2901,15 @@
    ],
    "nota": null,
    "nuestras": [
-    "seguridad-redes"
+    "seguridad-redes",
+    "redes-computadores"
    ],
    "cobertura": "parte",
-   "falta": "La aritmética modular, la primalidad y la programación de los cifrados.",
+   "falta": "La aritmética con números enormes, la primalidad y la programación de los cifrados.",
    "explicacion": "Las matemáticas que mantienen un secreto, llevadas a un programa. Se manejan números enormes, se buscan primos y se programan los cifrados y las firmas desde cero.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/criptografia-computacion-ecomput-sist-intel/guia-docente",
    "explicacionEn": "The mathematics that keeps a secret, turned into a program. You handle enormous numbers, look for primes and program ciphers and signatures from scratch.",
-   "faltaEn": "Modular arithmetic, primality and programming the ciphers.",
+   "faltaEn": "Arithmetic with huge numbers, primality and programming the ciphers.",
    "notaEn": null
   },
   {
