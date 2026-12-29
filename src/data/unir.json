@@ -268,7 +268,8 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "fundamentos-programacion"
+    "fundamentos-programacion",
+    "fundamentos-programacion-2"
    ],
    "cobertura": "parte",
    "falta": "Los ficheros en C.",
@@ -303,11 +304,11 @@
     "fundamentos-programacion-2"
    ],
    "cobertura": "parte",
-   "falta": "La programación dinámica, la vuelta atrás, los árboles de búsqueda, los montículos y las tablas de dispersión.",
+   "falta": "La programación dinámica, la vuelta atrás, los árboles de búsqueda, los montículos, las tablas de dispersión y la ordenación topológica.",
    "explicacion": "Encontrar maneras rápidas de resolver un problema y demostrar que lo son. Se comparan formas de ordenar y de guardar datos, y se descubre que hay problemas que nadie sabe resolver deprisa.",
    "fuente": "https://static.unir.net/guias_espana/gii09_algoritmia_complejidad.htm",
    "explicacionEn": "Finding fast ways of solving a problem and proving that they are fast. You compare ways of sorting and storing data, and discover that there are problems nobody knows how to solve quickly.",
-   "faltaEn": "Dynamic programming, backtracking, search trees, heaps and hash tables.",
+   "faltaEn": "Dynamic programming, backtracking, search trees, heaps, hash tables and topological sorting.",
    "notaEn": null
   },
   {
@@ -548,12 +549,12 @@
     "bases-datos",
     "diseno-bases-datos"
    ],
-   "cobertura": "completa",
-   "falta": null,
+   "cobertura": "parte",
+   "falta": "El programa MongoDB y los datos que cambian con el tiempo. De las bases de datos NoSQL solo damos una primera idea.",
    "explicacion": "Organizar información en tablas y preguntarle lo que haga falta. Se dibuja el diseño, se convierte en tablas sin datos repetidos y se escriben consultas y pequeños programas en SQL.",
    "fuente": "https://static.unir.net/guias_espana/gii21_bases_datos.htm",
    "explicacionEn": "Organising information in tables and asking it whatever is needed. You draw the design, turn it into tables without repeated data and write queries and small programs in SQL.",
-   "faltaEn": null,
+   "faltaEn": "The MongoDB program and data that change over time. We only give a first idea of NoSQL databases.",
    "notaEn": null
   },
   {
@@ -1183,11 +1184,11 @@
     "bases-datos"
    ],
    "cobertura": "parte",
-   "falta": "Las bases de datos paralelas y distribuidas, XML y la minería de datos.",
+   "falta": "Las bases de datos paralelas y distribuidas, XML, la minería de datos y los buscadores.",
    "explicacion": "Qué hay más allá de una base de datos corriente. Se reparten los datos entre varias máquinas, se ve cómo se recuperan tras un fallo y se preparan para analizarlos a lo grande.",
    "fuente": "https://static.unir.net/guias_espana/gii35_bases_datos_avanzadas.htm",
    "explicacionEn": "What lies beyond an ordinary database. You spread data across several machines, see how it is recovered after a failure and prepare it for large-scale analysis.",
-   "faltaEn": "Parallel and distributed databases, XML and data mining.",
+   "faltaEn": "Parallel and distributed databases, XML, data mining and search engines.",
    "notaEn": null
   },
   {
@@ -1213,14 +1214,15 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "organizaciones"
+    "organizaciones",
+    "seguridad-redes"
    ],
    "cobertura": "parte",
-   "falta": "Casi todo: los sistemas de gestión de la seguridad y la auditoría. La nuestra sirve para el análisis de riesgos y el plan de continuidad.",
+   "falta": "Casi todo: los sistemas de gestión de la seguridad y la auditoría. Las nuestras sirven para el análisis de riesgos, el cifrado y la protección de la red.",
    "explicacion": "Comprobar que una organización protege bien su información. Se valoran los riesgos, se eligen las medidas, se hace la auditoría y se prepara un plan para seguir funcionando tras un desastre.",
    "fuente": "https://static.unir.net/guias_espana/gii40_calidad_auditoria_sistemas_informacion.htm",
    "explicacionEn": "Checking that an organisation protects its information well. You assess the risks, choose the measures, carry out the audit and prepare a plan to keep working after a disaster.",
-   "faltaEn": "Almost everything: security management systems and auditing. Ours is useful for risk analysis and the continuity plan.",
+   "faltaEn": "Almost everything: security management systems and auditing. Ours are useful for risk analysis, encryption and protecting the network.",
    "notaEn": null
   },
   {
