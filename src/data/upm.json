@@ -112,11 +112,11 @@
     "calculo"
    ],
    "cobertura": "parte",
-   "falta": "Casi toda: las relaciones, la divisibilidad, la aritmética modular y las funciones generatrices. Las nuestras solo tienen la inducción, el álgebra de Boole, las técnicas de contar y las recurrencias más sencillas.",
+   "falta": "Casi toda: las relaciones, la divisibilidad, la aritmética modular, el principio de inclusión y exclusión y las funciones generatrices. Las nuestras solo tienen la inducción, el álgebra de Boole, las técnicas de contar y las recurrencias más sencillas.",
    "explicacion": "Las matemáticas de lo que se puede contar: los conjuntos, las relaciones y los números enteros. Se trabaja con divisores, primos y restos, que son la base de muchos sistemas de cifrado.",
    "fuente": "https://www.upm.es/comun_gauss/publico/guias/2025-26/1S/GA_10II_105000003_1S_2025-26.pdf",
    "explicacionEn": "The mathematics of what can be counted: sets, relations and whole numbers. You work with divisors, primes and remainders, which are the basis of many encryption systems.",
-   "faltaEn": "Almost all of it: relations, divisibility, modular arithmetic and generating functions. Ours only have induction, Boolean algebra, counting techniques and the simplest recurrences.",
+   "faltaEn": "Almost all of it: relations, divisibility, modular arithmetic, the inclusion-exclusion principle and generating functions. Ours only have induction, Boolean algebra, counting techniques and the simplest recurrences.",
    "notaEn": null
   },
   {
