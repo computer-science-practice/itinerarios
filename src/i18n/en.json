@@ -99,6 +99,7 @@
     "beforeRequired": "required",
     "beforeMore": "and {n} more",
     "beforeOneMore": "and one more",
+    "newPlan": "This is the {n} degree plan, which is being introduced one year at a time. For now only the first year is taught. Students who started earlier follow the previous plan, which is not on this page.",
     "placements": "Company placements are not listed as a subject in this curriculum, but they count as elective credits: up to {n}, with at least {m} credits passed. They cannot be marked here.",
     "electivesDone": "You have chosen all the elective credits.",
     "choose": "Choose",

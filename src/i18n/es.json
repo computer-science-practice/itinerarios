@@ -99,6 +99,7 @@
     "beforeRequired": "necesaria",
     "beforeMore": "y {n} más",
     "beforeOneMore": "y otra más",
+    "newPlan": "Este es el plan de {n}, que se implanta curso a curso. De momento solo se imparte primero. Quien empezó antes sigue el plan anterior, que no está en esta página.",
     "placements": "Las prácticas en una empresa no figuran como asignatura en este plan, pero cuentan como créditos optativos: hasta {n}, con al menos {m} créditos superados. Aquí no se pueden marcar.",
     "electivesDone": "Has elegido todos los créditos optativos.",
     "choose": "Elegir",

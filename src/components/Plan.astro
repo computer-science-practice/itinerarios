@@ -27,6 +27,8 @@ const datos = {
 };
 // Las que tienen curso pero la universidad no deja claro en qué semestre van.
 const sinSemestre = (curso: number) => fijas.filter((a) => !a.semestre && a.curso === curso);
+// Un curso del que no se sabe nada por semestres no enseña dos semestres vacíos.
+const conReparto = (curso: number) => [2 * curso - 1, 2 * curso].some((s) => fijas.some((a) => a.semestre === s) || (f.optativasPorSemestre[s] ?? 0) > 0);
 const conSemestre = optativas.some((a) => a.semestre);
 const iti = f.itinerarios;
 const titulo = `${nombre(f)}: ${f.titulo}`;
@@ -37,6 +39,7 @@ const titulo = `${nombre(f)}: ${f.titulo}`;
 	<p class="aviso">
 		<strong>{t.unofficial.title}</strong> {t.unofficial.text} <a href={f.fuente}>{t.unofficial.link}</a>{t.unofficial.tail} {t.unofficial.checked} {fecha(f.consultado)}. {t.unofficial.language}
 	</p>
+	{f.plan && f.cursosImplantados?.length === 1 && <p class="aviso">{t.plan.newPlan.replace('{n}', String(f.plan))}</p>}
 	<noscript><p class="aviso">{t.plan.noscript}</p></noscript>
 
 	<section class="creditos" aria-labelledby="t-creditos">
@@ -72,7 +75,7 @@ const titulo = `${nombre(f)}: ${f.titulo}`;
 	{t.plan.years.map((curso, i) => (
 		<section class="curso" aria-labelledby={`curso-${i + 1}`}>
 			<h3 id={`curso-${i + 1}`}>{curso}</h3>
-			<div class="semestres">
+			{conReparto(i + 1) && <div class="semestres">
 				{[2 * i + 1, 2 * i + 2].map((s) => (
 					<div>
 						<h4>{t.plan.semester} {s}</h4>
@@ -84,7 +87,7 @@ const titulo = `${nombre(f)}: ${f.titulo}`;
 						</ul>
 					</div>
 				))}
-			</div>
+			</div>}
 			{sinSemestre(i + 1).length > 0 && <>
 				<h4>{t.plan.semesterUnknown}</h4>
 				<ul class="tarjetas ancho">{sinSemestre(i + 1).map((a) => <Tarjeta a={a} f={f} lang={lang} />)}</ul>

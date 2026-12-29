@@ -20,6 +20,7 @@ export interface Ficha {
 	creditos: Record<'total' | Asignatura['tipo'], number>; publicaRelaciones: boolean; optativasPorSemestre: Record<string, number>;
 	itinerarios: null | { nombre: string; obligatorio: boolean; creditos: number; incluyeTrabajoFinal: boolean; lista: { nombre: string; creditosObligatorios: number; asignaturas: string[]; complementarias: string[]; creditosComplementarias: number }[] };
 	/** Prácticas que valen como optativas sin ser una asignatura del plan. */
+	plan?: number; cursosImplantados?: number[];
 	practicasExternas?: { maximo: number; creditosMinimos: number };
 	asignaturas: Asignatura[];
 }
