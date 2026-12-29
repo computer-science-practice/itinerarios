@@ -116,11 +116,11 @@
     "estadistica"
    ],
    "cobertura": "parte",
-   "falta": "Las relaciones de equivalencia y de orden, y la divisibilidad.",
+   "falta": "Las relaciones de equivalencia y de orden, la divisibilidad y el principio de inclusión y exclusión.",
    "explicacion": "Las matemáticas de lo que se puede contar de uno en uno. Se demuestra que algo se cumple siempre, se cuentan combinaciones y se dibujan relaciones con puntos y líneas.",
    "fuente": "https://fichas.fdi.ucm.es/fichas/4?cod=081W&asignatura=40",
    "explicacionEn": "The mathematics of things that can be counted one by one. You prove that something always holds, count combinations and draw relationships with points and lines.",
-   "faltaEn": "Equivalence and order relations, and divisibility.",
+   "faltaEn": "Equivalence and order relations, divisibility and the inclusion-exclusion principle.",
    "notaEn": null
   },
   {
@@ -759,11 +759,11 @@
     "redes-computadores"
    ],
    "cobertura": "parte",
-   "falta": "Las redes locales virtuales (VLAN).",
+   "falta": "La transmisión de las señales con detalle y las redes locales virtuales (VLAN).",
    "explicacion": "El viaje de los datos desde un ordenador hasta otro. Se empieza por los cables y las ondas, se sigue con las redes de una casa o una oficina y se llega a las reglas que hacen funcionar Internet.",
    "fuente": null,
    "explicacionEn": "The journey of data from one computer to another. You start with cables and waves, continue with the networks of a home or office and arrive at the rules that make the Internet work.",
-   "faltaEn": "Virtual local area networks (VLANs).",
+   "faltaEn": "Signal transmission in detail and virtual local area networks (VLANs).",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
   },
   {
@@ -1216,7 +1216,8 @@
    "bloques": [],
    "nota": "El plan nuevo aún no publica su guía: la explicación se basa en la de una asignatura igual o parecida del plan anterior.",
    "nuestras": [
-    "diseno-bases-datos"
+    "diseno-bases-datos",
+    "bases-datos"
    ],
    "cobertura": "parte",
    "falta": "La configuración avanzada del gestor y los modelos alternativos con detalle.",
@@ -1362,14 +1363,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "El plan nuevo aún no publica su guía: la explicación se basa en la de una asignatura igual o parecida del plan anterior.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "organizaciones"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: el proceso de auditoría y las normas internacionales. La nuestra sirve para el análisis de riesgos.",
    "explicacion": "Revisar si una empresa cuida bien su información. Se aprende a hacer una auditoría paso a paso, a medir los riesgos y a comprobar que se cumplen las normas internacionales de seguridad.",
    "fuente": null,
    "explicacionEn": "Checking whether a company takes good care of its information. You learn to carry out an audit step by step, to measure risks and to check that international security standards are met.",
-   "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
-   "faltaEn": null
+   "faltaEn": "Almost everything: the audit process and the international standards. Ours is useful for risk analysis.",
+   "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
   },
   {
    "id": "X7",
@@ -1391,14 +1394,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "El plan nuevo aún no publica su guía: la explicación se basa en la de una asignatura igual o parecida del plan anterior.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "bases-datos"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: las consultas, el diseño, los índices y el reparto entre varias máquinas. La nuestra da una primera idea de estas bases de datos.",
    "explicacion": "Bases de datos que no guardan la información en tablas, pensadas para cantidades enormes. Se aprende a diseñarlas y consultarlas, y a repartirlas y copiarlas entre varias máquinas.",
    "fuente": null,
    "explicacionEn": "Databases that do not store information in tables, designed for enormous amounts of data. You learn to design and query them, and to split and copy them across several machines.",
-   "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
-   "faltaEn": null
+   "faltaEn": "Almost everything: queries, design, indexes and sharing the data among several machines. Ours gives a first idea of these databases.",
+   "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
   },
   {
    "id": "X8",
@@ -1571,7 +1576,8 @@
    "bloques": [],
    "nota": "El plan nuevo aún no publica su guía: la explicación se basa en la de una asignatura igual o parecida del plan anterior.",
    "nuestras": [
-    "seguridad-redes"
+    "seguridad-redes",
+    "redes-computadores"
    ],
    "cobertura": "parte",
    "falta": "Los cuerpos finitos, los códigos correctores y los ataques a los cifrados.",
