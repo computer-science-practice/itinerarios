@@ -364,11 +364,11 @@
     "creacion-empresas"
    ],
    "cobertura": "parte",
-   "falta": "La oferta y la demanda, y los sistemas de retribución.",
+   "falta": "Las elasticidades, los sistemas económicos y los de retribución.",
    "explicacion": "Cómo funciona una empresa y cómo se toman sus decisiones. Se ven los tipos de sociedades, la forma de organizar a las personas, los costes y cómo saber si conviene una inversión.",
    "fuente": "https://static.unir.net/guias_espana/gii05_fundamentos_empresa.htm",
    "explicacionEn": "How a company works and how its decisions are made. You look at types of companies, ways of organising people, costs and how to know whether an investment is worthwhile.",
-   "faltaEn": "Supply and demand, and pay systems.",
+   "faltaEn": "Elasticities, economic systems and pay systems.",
    "notaEn": null
   },
   {
@@ -763,11 +763,11 @@
     "seguridad-redes"
    ],
    "cobertura": "parte",
-   "falta": "Las redes móviles 2G, 3G y 4G con detalle.",
+   "falta": "Los algoritmos de encaminamiento, el acceso múltiple al medio y las redes móviles 2G, 3G y 4G con detalle.",
    "explicacion": "Todo lo que ocurre al abrir una página web. Se sigue el mensaje capa por capa, desde el programa hasta el cable o la antena, y se termina con la forma de protegerlo.",
    "fuente": "https://static.unir.net/guias_espana/gii18_redes_ordenadores.htm",
    "explicacionEn": "Everything that happens when you open a web page. You follow the message layer by layer, from the program to the cable or antenna, and end with how to protect it.",
-   "faltaEn": "2G, 3G and 4G mobile networks in detail.",
+   "faltaEn": "Routing algorithms, multiple access to the medium, and 2G, 3G and 4G mobile networks in detail.",
    "notaEn": null
   },
   {
@@ -792,14 +792,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "No tiene guía pública con este nombre: la explicación se basa en las de dos asignaturas anteriores del mismo tema, Informática Teórica y Teoría de Autómatas y Lenguajes Formales.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "grafos"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: los autómatas, los lenguajes formales y las máquinas de Turing. La nuestra sirve para los problemas indecidibles y la NP-completitud.",
    "explicacion": "Los límites de la informática, estudiados con máquinas de papel. Se definen modelos muy sencillos, se ve qué lenguajes reconoce cada uno y qué problemas no puede resolver ninguno.",
    "fuente": null,
    "explicacionEn": "The limits of computing, studied with machines on paper. You define very simple models, see which languages each one recognises and which problems none of them can solve.",
-   "notaEn": "It has no public guide with this name: the explanation is based on those of two earlier subjects on the same topic, Informática Teórica and Teoría de Autómatas y Lenguajes Formales.",
-   "faltaEn": null
+   "faltaEn": "Almost everything: automata, formal languages and Turing machines. Ours is useful for undecidable problems and NP-completeness.",
+   "notaEn": "It has no public guide with this name: the explanation is based on those of two earlier subjects on the same topic, Informática Teórica and Teoría de Autómatas y Lenguajes Formales."
   },
   {
    "id": "C2",
@@ -885,13 +887,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "algebra"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: el color, el dibujo de líneas, el recorte, la proyección y las curvas. La nuestra sirve para girar, mover y agrandar figuras con matrices.",
    "explicacion": "Dibujar con el ordenador, desde una simple línea hasta un objeto en tres dimensiones. Se aprende a mover, girar y proyectar figuras, a trabajar con el color y a crear curvas suaves.",
    "fuente": "https://static.unir.net/guias_espana/gii31_informatica_grafica_visualizacion.htm",
    "explicacionEn": "Drawing with the computer, from a simple line to a three-dimensional object. You learn to move, rotate and project shapes, to work with colour and to create smooth curves.",
-   "faltaEn": null,
+   "faltaEn": "Almost everything: colour, line drawing, clipping, projection and curves. Ours is useful for rotating, moving and scaling figures with matrices.",
    "notaEn": null
   },
   {
@@ -1208,13 +1212,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "organizaciones"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: los sistemas de gestión de la seguridad y la auditoría. La nuestra sirve para el análisis de riesgos y el plan de continuidad.",
    "explicacion": "Comprobar que una organización protege bien su información. Se valoran los riesgos, se eligen las medidas, se hace la auditoría y se prepara un plan para seguir funcionando tras un desastre.",
    "fuente": "https://static.unir.net/guias_espana/gii40_calidad_auditoria_sistemas_informacion.htm",
    "explicacionEn": "Checking that an organisation protects its information well. You assess the risks, choose the measures, carry out the audit and prepare a plan to keep working after a disaster.",
-   "faltaEn": null,
+   "faltaEn": "Almost everything: security management systems and auditing. Ours is useful for risk analysis and the continuity plan.",
    "notaEn": null
   },
   {
@@ -1239,13 +1245,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "redes-computadores"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: HTML, CSS, JavaScript y la programación con componentes. La nuestra sirve para HTTP y los servicios web.",
    "explicacion": "Hacer aplicaciones que se usan desde el navegador. Se aprende a dar forma a una página, a que responda al usuario y a conectarla con servicios que están en otras máquinas.",
    "fuente": "https://static.unir.net/guias_espana/gii37_desarrollo_aplicaciones_red.htm",
    "explicacionEn": "Making applications that are used from the browser. You learn to shape a page, to make it respond to the user and to connect it to services on other machines.",
-   "faltaEn": null,
+   "faltaEn": "Almost everything: HTML, CSS, JavaScript and component-based programming. Ours is useful for HTTP and web services.",
    "notaEn": null
   },
   {
