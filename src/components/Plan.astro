@@ -24,6 +24,8 @@ const datos = {
 	itinerarios: Object.fromEntries((f.itinerarios?.lista ?? []).map((i) => [i.nombre, i.asignaturas])),
 	t: { track: { free: t.track.free, ...grupo(f) }, types: t.types, credits: t.credits, detail: t.detail, data: t.data, plan: t.plan },
 };
+// Las que tienen curso pero la universidad no deja claro en qué semestre van.
+const sinSemestre = (curso: number) => fijas.filter((a) => !a.semestre && a.curso === curso);
 const conSemestre = optativas.some((a) => a.semestre);
 const iti = f.itinerarios;
 const titulo = `${nombre(f)}: ${f.titulo}`;
@@ -82,6 +84,10 @@ const titulo = `${nombre(f)}: ${f.titulo}`;
 					</div>
 				))}
 			</div>
+			{sinSemestre(i + 1).length > 0 && <>
+				<h4>{t.plan.semesterUnknown}</h4>
+				<ul class="tarjetas ancho">{sinSemestre(i + 1).map((a) => <Tarjeta a={a} f={f} lang={lang} />)}</ul>
+			</>}
 		</section>
 	))}
 

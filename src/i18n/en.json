@@ -84,6 +84,7 @@
       "Fourth year"
     ],
     "semester": "Semester",
+    "semesterUnknown": "Semester not confirmed",
     "credits": "credits",
     "short": "cr.",
     "approvedLabel": "Passed:",

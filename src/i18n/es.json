@@ -84,6 +84,7 @@
       "Cuarto"
     ],
     "semester": "Semestre",
+    "semesterUnknown": "Semestre sin confirmar",
     "credits": "créditos",
     "short": "cr.",
     "approvedLabel": "Aprobada:",

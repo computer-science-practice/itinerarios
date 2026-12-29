@@ -104,6 +104,8 @@ test('las fichas publicadas están completas', () => {
 			assert.equal('enPreparacion' in a, false);
 			for (const x of [...a.requisitos, ...a.recomendadas, ...a.deducidas]) assert.ok(ids.has(x));
 			for (const x of a.nuestras) assert.ok(materias[x], x);
+			// Una obligatoria sin semestre ni curso no saldría en el plan.
+			assert.ok(a.tipo === 'optativa' || a.semestre || a.curso, `${archivo} ${a.nombre}`);
 		}
 	}
 });
