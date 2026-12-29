@@ -1127,13 +1127,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "ingenieria-software"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: los sistemas de información, su integración y la programación web. La nuestra sirve para los diagramas UML.",
    "explicacion": "Páginas web que son, en realidad, el sistema de información de una empresa. Une el estudio del negocio, las bases de datos, los buscadores y los programas de los dos lados: el servidor y la pantalla.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/45GIIN%20Guia%20Didactica_Sistemas%20de%20Informaci%C3%B3n%20WEB.pdf",
    "explicacionEn": "Websites that are really a company's information system. It brings together the study of the business, databases, search engines and the programs on both sides: the server and the screen.",
-   "faltaEn": null,
+   "faltaEn": "Almost everything: information systems, their integration and web programming. Ours is useful for UML diagrams.",
    "notaEn": null
   },
   {
@@ -2082,14 +2084,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "Su guía está hecha para otra titulación y no trae código. El semestre no se puede saber.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "seguridad-redes"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: la programación segura en Java, en los móviles y en los sistemas, y las auditorías del código. La nuestra sirve para los ataques web más conocidos.",
    "explicacion": "Escribir programas que no dejen puertas abiertas a los atacantes. Se repasan los fallos más habituales en la web, los móviles y los sistemas, y se aprende a revisar el código para encontrarlos.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/Programaci%C3%B3n%20segura%201.pdf",
    "explicacionEn": "Writing programs that leave no doors open to attackers. It reviews the most common faults in web, mobile and system software, and teaches how to examine code to find them.",
-   "notaEn": "Its guide was written for another degree and has no code. The semester cannot be known.",
-   "faltaEn": null
+   "faltaEn": "Almost everything: secure programming in Java, on mobiles and in systems, and code audits. Ours is useful for the best-known web attacks.",
+   "notaEn": "Its guide was written for another degree and has no code. The semester cannot be known."
   },
   {
    "id": "PLN",
