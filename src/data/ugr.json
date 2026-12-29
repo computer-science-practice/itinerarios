@@ -2312,11 +2312,11 @@
     "redes-computadores"
    ],
    "cobertura": "parte",
-   "falta": "Las marcas de agua, la esteganografía, las pruebas de conocimiento mínimo y la compartición de secretos.",
+   "falta": "Las marcas de agua, la esteganografía, la identificación biométrica, los pagos por Internet, las pruebas de conocimiento mínimo y la compartición de secretos.",
    "explicacion": "Proteger la información cuando se guarda y cuando viaja. La mayor parte trata del cifrado, de los métodos históricos a los certificados digitales, y se aplica a la web y a los sistemas.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/seguridad-proteccde-sistinformaticosetecnol/guia-docente",
    "explicacionEn": "Protecting information when it is stored and when it travels. Most of it is about encryption, from historical methods to digital certificates, and it is applied to the web and to systems.",
-   "faltaEn": "Watermarks, steganography, zero-knowledge proofs and secret sharing.",
+   "faltaEn": "Watermarks, steganography, biometric identification, Internet payments, zero-knowledge proofs and secret sharing.",
    "notaEn": null
   },
   {
