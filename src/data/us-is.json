@@ -296,11 +296,11 @@
     "fundamentos-computadores"
    ],
    "cobertura": "parte",
-   "falta": "La programación en ensamblador de un procesador real, como RISC-V, y el diseño de su microarquitectura.",
+   "falta": "La programación en ensamblador de un procesador real, como RISC-V, el diseño de su microarquitectura, y la memoria y la entrada y salida con detalle.",
    "explicacion": "Diseñar un procesador sencillo y programarlo en su propio lenguaje, el ensamblador. Se ve cada instrucción por dentro y cómo se comunica el procesador con la memoria y el exterior.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-ingenieria-del-software/2050009",
    "explicacionEn": "Designing a simple processor and programming it in its own language, assembly. It looks inside each instruction and at how the processor communicates with the memory and the outside.",
-   "faltaEn": "Assembly programming for a real processor, such as RISC-V, and the design of its microarchitecture.",
+   "faltaEn": "Assembly programming of a real processor, such as RISC-V, the design of its microarchitecture, and memory and input/output in detail.",
    "notaEn": null
   },
   {
@@ -423,11 +423,11 @@
     "redes-computadores"
    ],
    "cobertura": "parte",
-   "falta": "La capa de enlace con detalle.",
+   "falta": "Los algoritmos de encaminamiento, el control de la congestión y la capa de enlace con detalle.",
    "explicacion": "Internet explicada desde lo que se ve hacia lo que no se ve. Empieza por la web y el correo, y baja por el transporte y las direcciones hasta los enlaces entre equipos.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-ingenieria-del-software/2050013",
    "explicacionEn": "The Internet explained from what can be seen to what cannot. It starts with the web and email, and goes down through transport and addresses to the links between devices.",
-   "faltaEn": "The link layer in detail.",
+   "faltaEn": "Routing algorithms, congestion control and the link layer in detail.",
    "notaEn": null
   },
   {
@@ -723,13 +723,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "ingenieria-software"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: las compras a terceros y la gestión de la calidad. La nuestra sirve para los modelos de proceso.",
    "explicacion": "Cómo se organiza una empresa que hace programas para que el trabajo salga bien siempre, no por suerte. Compara modelos de proceso y trata las compras a terceros y la calidad.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-ingenieria-del-software/2050050",
    "explicacionEn": "How a company that makes software organises itself so that the work always turns out well, not by luck. It compares process models and covers purchases from third parties and quality.",
-   "faltaEn": null,
+   "faltaEn": "Almost everything: purchasing from third parties and quality management. Ours is useful for process models.",
    "notaEn": null
   },
   {
@@ -1290,13 +1292,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "creacion-empresas",
+    "comunicacion-profesional"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: el desarrollo del producto en un grupo grande. Las nuestras sirven para el plan de negocio y para presentarlo en público.",
    "explicacion": "Un grupo grande crea un producto como si fuera una empresa. Hay que definir la idea, construir una versión de prueba, preparar un plan de negocio y presentarlo en público.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-ingenieria-del-software/2050039",
    "explicacionEn": "A large group creates a product as if it were a company. You have to define the idea, build a trial version, prepare a business plan and present it in public.",
-   "faltaEn": null,
+   "faltaEn": "Almost everything: developing the product in a large group. Ours are useful for the business plan and for presenting it in public.",
    "notaEn": null
   },
   {

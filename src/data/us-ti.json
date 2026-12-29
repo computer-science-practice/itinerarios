@@ -370,11 +370,11 @@
     "fundamentos-computadores"
    ],
    "cobertura": "parte",
-   "falta": "La programación en ensamblador de un procesador real, como RISC-V, y el diseño de su microarquitectura.",
+   "falta": "La programación en ensamblador de un procesador real, como RISC-V, el diseño de su microarquitectura, y la memoria y la entrada y salida con detalle.",
    "explicacion": "Diseñar un procesador sencillo y programarlo en su propio lenguaje, el ensamblador. Se ve cada instrucción por dentro y cómo se comunica el procesador con la memoria y el exterior.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-tecnologias-informaticas/2060008",
    "explicacionEn": "Designing a simple processor and programming it in its own language, assembly. It looks inside each instruction and at how the processor communicates with the memory and the outside.",
-   "faltaEn": "Assembly programming for a real processor, such as RISC-V, and the design of its microarchitecture.",
+   "faltaEn": "Assembly programming of a real processor, such as RISC-V, the design of its microarchitecture, and memory and input/output in detail.",
    "notaEn": null
   },
   {
@@ -532,11 +532,11 @@
     "redes-computadores"
    ],
    "cobertura": "parte",
-   "falta": "La capa de enlace con detalle.",
+   "falta": "Los algoritmos de encaminamiento, el control de la congestión y la capa de enlace con detalle.",
    "explicacion": "Internet explicada desde lo que se ve hacia lo que no se ve. Empieza por la web y el correo, y baja por el transporte y las direcciones hasta los enlaces entre equipos.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-tecnologias-informaticas/2060014",
    "explicacionEn": "The Internet explained from what can be seen to what cannot. It starts with the web and email, and goes down through transport and addresses to the links between devices.",
-   "faltaEn": "The link layer in detail.",
+   "faltaEn": "Routing algorithms, congestion control and the link layer in detail.",
    "notaEn": null
   },
   {
@@ -751,13 +751,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "organizaciones"
+   ],
+   "cobertura": "parte",
+   "falta": "Las técnicas de gestión con detalle y cómo se lleva a la práctica un plan estratégico.",
    "explicacion": "Herramientas para dirigir una empresa y pensar en su futuro. Primero las técnicas básicas de gestión y después cómo preparar un plan estratégico y llevarlo a la práctica.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-tecnologias-informaticas/2060020",
    "explicacionEn": "Tools for running a company and thinking about its future. First the basic management techniques and then how to prepare a strategic plan and put it into practice.",
-   "faltaEn": null,
+   "faltaEn": "Management techniques in detail and how a strategic plan is put into practice.",
    "notaEn": null
   },
   {
@@ -1162,13 +1164,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "redes-computadores",
+    "seguridad-redes"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: el diseño de la red a partir del negocio, los equipos, la virtualización y la gestión. Las nuestras sirven para las direcciones y la seguridad.",
    "explicacion": "Diseñar la red y los equipos de una empresa a partir de lo que necesita el negocio. Se mide el tráfico, se elige la forma de la red y se planifica su seguridad.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-tecnologias-informaticas/2060035",
    "explicacionEn": "Designing a company's network and equipment on the basis of what the business needs. Traffic is measured, the shape of the network is chosen and its security is planned.",
-   "faltaEn": null,
+   "faltaEn": "Almost everything: designing the network from the business, the equipment, virtualisation and management. Ours are useful for addressing and security.",
    "notaEn": null
   },
   {
@@ -1224,13 +1229,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "grafos"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: las redes sociales, la epidemiología, la clasificación y los códigos. La nuestra sirve para el repaso de grafos.",
    "explicacion": "Estudiar con grafos las redes sociales: quién es más influyente, qué grupos se forman y cómo se extiende algo. Añade la clasificación y los códigos.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-tecnologias-informaticas/2060038",
    "explicacionEn": "Using graphs to study social networks: who is most influential, what groups form and how something spreads. It adds classification and codes.",
-   "faltaEn": null,
+   "faltaEn": "Almost everything: social networks, epidemiology, classification and codes. Ours is useful for the review of graphs.",
    "notaEn": null
   },
   {

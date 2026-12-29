@@ -267,11 +267,11 @@
     "fundamentos-computadores"
    ],
    "cobertura": "parte",
-   "falta": "La programación en ensamblador de un procesador real, como RISC-V, y el diseño de su microarquitectura.",
+   "falta": "La programación en ensamblador de un procesador real, como RISC-V, el diseño de su microarquitectura, y la memoria y la entrada y salida con detalle.",
    "explicacion": "Diseñar un procesador sencillo y programarlo en su propio lenguaje, el ensamblador. Se ve cada instrucción por dentro y cómo se comunica el procesador con la memoria y el exterior.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-ingenieria-de-computadores/2040009",
    "explicacionEn": "Designing a simple processor and programming it in its own language, assembly. It looks inside each instruction and at how the processor communicates with the memory and the outside.",
-   "faltaEn": "Assembly programming for a real processor, such as RISC-V, and the design of its microarchitecture.",
+   "faltaEn": "Assembly programming of a real processor, such as RISC-V, the design of its microarchitecture, and memory and input/output in detail.",
    "notaEn": null
   },
   {
@@ -571,11 +571,11 @@
     "redes-computadores"
    ],
    "cobertura": "parte",
-   "falta": "La capa de enlace con detalle.",
+   "falta": "Los algoritmos de encaminamiento, el control de la congestión y la capa de enlace con detalle.",
    "explicacion": "Internet explicada desde lo que se ve hacia lo que no se ve. Empieza por la web y el correo, y baja por el transporte y las direcciones hasta los enlaces entre equipos.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-ingenieria-de-computadores/2040017",
    "explicacionEn": "The Internet explained from what can be seen to what cannot. It starts with the web and email, and goes down through transport and addresses to the links between devices.",
-   "faltaEn": "The link layer in detail.",
+   "faltaEn": "Routing algorithms, congestion control and the link layer in detail.",
    "notaEn": null
   },
   {
