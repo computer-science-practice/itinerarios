@@ -211,8 +211,10 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
+   "nuestras": [
+    "fundamentos-fisicos"
+   ],
+   "cobertura": "completa",
    "falta": null,
    "explicacion": "La física que hay detrás de los aparatos: campos eléctricos y magnéticos, circuitos y ondas. Termina con los semiconductores, el material del que están hechos los chips.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-tecnologias-informaticas/2060009",
@@ -470,11 +472,11 @@
     "logica"
    ],
    "cobertura": "parte",
-   "falta": "Los tableros semánticos, los algoritmos de búsqueda de modelos y los modelos de Herbrand.",
+   "falta": "Los algoritmos de búsqueda de modelos y los modelos de Herbrand.",
    "explicacion": "Representar conocimientos con fórmulas y conseguir que una máquina saque conclusiones de ellas. Se estudian varios métodos para decidir si un razonamiento es correcto.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-tecnologias-informaticas/2060012",
    "explicacionEn": "Representing knowledge with formulas and getting a machine to draw conclusions from them. It studies several methods for deciding whether an argument is correct.",
-   "faltaEn": "Semantic tableaux, model search algorithms and Herbrand models.",
+   "faltaEn": "Model search algorithms and Herbrand models.",
    "notaEn": null
   },
   {
@@ -782,13 +784,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "El tratamiento de textos con detalle.",
    "explicacion": "Las técnicas que hacen que un programa aprenda, planifique o entienda un texto. Dedica bastante espacio a las redes neuronales y al aprendizaje a base de premios.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-tecnologias-informaticas/2060021",
    "explicacionEn": "The techniques that make a program learn, plan or understand a text. It devotes considerable space to neural networks and to learning through rewards.",
-   "faltaEn": null,
+   "faltaEn": "Text processing in detail.",
    "notaEn": null
   },
   {
@@ -911,13 +915,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "La preparación de los datos con detalle y las redes que ven imágenes.",
    "explicacion": "Un paso más en los programas que aprenden de los datos. Llega hasta las redes que ven imágenes y los grandes modelos de lenguaje, como los que usan los asistentes actuales.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-tecnologias-informaticas/2060025",
    "explicacionEn": "A step further in programs that learn from data. It goes as far as networks that see images and large language models, like those used by today's assistants.",
-   "faltaEn": null,
+   "faltaEn": "Data preparation in detail and networks that see images.",
    "notaEn": null
   },
   {
@@ -1040,13 +1046,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "El análisis de conceptos y el razonamiento con datos que se contradicen.",
    "explicacion": "Programas que razonan con lo que saben, aunque los datos se contradigan o sean imprecisos. Se usan reglas, se ordenan los conceptos y se trabaja con ideas vagas como \"alto\" o \"caro\".",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-tecnologias-informaticas/2060029",
    "explicacionEn": "Programs that reason with what they know, even if the data is contradictory or imprecise. Rules are used, concepts are organised and vague ideas such as \"tall\" or \"expensive\" are handled.",
-   "faltaEn": null,
+   "faltaEn": "Concept analysis and reasoning with contradictory data.",
    "notaEn": null
   },
   {
@@ -1071,13 +1079,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "arquitectura-software"
+   ],
+   "cobertura": "parte",
+   "falta": "Las buenas prácticas para gestionar los servicios informáticos. La nuestra sirve para las arquitecturas de servicios.",
    "explicacion": "Construir programas a partir de servicios pequeños que se llaman por la red. Se siguen las buenas prácticas del sector para que se puedan reutilizar y cambiar por separado.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-tecnologias-informaticas/2060030",
    "explicacionEn": "Building programs from small services that call one another over the network. The sector's good practices are followed so that they can be reused and changed separately.",
-   "faltaEn": null,
+   "faltaEn": "Good practices for managing IT services. Ours is useful for service architectures.",
    "notaEn": null
   },
   {

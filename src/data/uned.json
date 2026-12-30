@@ -42,14 +42,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "Pide derivadas, integrales y física de bachillerato.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "fundamentos-fisicos"
+   ],
+   "cobertura": "parte",
+   "falta": "El teorema de Millman, el transistor bipolar y las familias lógicas que lo usan.",
    "explicacion": "La física que hay debajo de un ordenador: campos eléctricos y magnéticos, circuitos, diodos y transistores. Acaba con las puertas lógicas hechas de verdad y con la luz, que lleva los datos por la fibra.",
    "fuente": "https://www.uned.es/universidad/inicio/estudios/grados/grado-en-ingenieria-informatica/asignaturas.html?codTitulacion=7101&codAsignatura=71011013",
    "explicacionEn": "The physics underneath a computer: electric and magnetic fields, circuits, diodes and transistors. It ends with how logic gates are physically built and with light, which carries data along optical fibre.",
-   "notaEn": "It requires derivatives, integrals and upper secondary school physics.",
-   "faltaEn": null
+   "faltaEn": "Millman's theorem, the bipolar transistor and the logic families that use it.",
+   "notaEn": "It requires derivatives, integrals and upper secondary school physics."
   },
   {
    "id": "7101102-",
@@ -177,11 +179,11 @@
     "grafos"
    ],
    "cobertura": "parte",
-   "falta": "El método de los tableaux, las operaciones con conjuntos y las relaciones de orden.",
+   "falta": "Las operaciones con conjuntos y las relaciones de orden.",
    "explicacion": "Escribir razonamientos de forma exacta y comprobar si son correctos, primero con frases y después con cuantificadores. La otra parte trata conjuntos, relaciones, funciones y maneras de contar sin enumerar.",
    "fuente": "https://www.uned.es/universidad/inicio/estudios/grados/grado-en-ingenieria-informatica/asignaturas.html?codTitulacion=7101&codAsignatura=71901037",
    "explicacionEn": "Writing arguments in an exact form and checking whether they are correct, first with sentences and then with quantifiers. The other part deals with sets, relations, functions and ways of counting without listing.",
-   "faltaEn": "The tableaux method, set operations and order relations.",
+   "faltaEn": "Set operations and order relations.",
    "notaEn": null
   },
   {
@@ -612,14 +614,15 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "logica"
+    "logica",
+    "inteligencia-artificial"
    ],
    "cobertura": "parte",
-   "falta": "Casi todo: las búsquedas, los conjuntos borrosos, las reglas, las redes y los marcos. La nuestra sirve para la parte de lógica.",
+   "falta": "La ramificación y poda, y las lógicas temporales y otras ampliaciones de la lógica.",
    "explicacion": "Los inicios y las ideas principales de la inteligencia artificial. Se centra en dos: buscar una solución entre muchísimas posibles, y guardar conocimiento con lógica, reglas y redes para razonar con él.",
    "fuente": "https://www.uned.es/universidad/inicio/estudios/grados/grado-en-ingenieria-informatica/asignaturas.html?codTitulacion=7101&codAsignatura=71902060",
    "explicacionEn": "The beginnings and the main ideas of artificial intelligence. It focuses on two: searching for a solution among a huge number of possible ones, and storing knowledge with logic, rules and networks in order to reason with it.",
-   "faltaEn": "Almost everything: searches, fuzzy sets, rules, networks and frames. Ours is useful for the logic part.",
+   "faltaEn": "Branch and bound, and temporal logics and other extensions of logic.",
    "notaEn": null
   },
   {
@@ -1163,13 +1166,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "arquitectura-software"
+   ],
+   "cobertura": "parte",
+   "falta": "La combinación de valores de prueba y los criterios para máquinas de estados. La nuestra sirve para los valores límite, la cobertura y los niveles de prueba.",
    "explicacion": "Cómo buscar fallos en un programa cuando es imposible probarlo todo. Enseña a elegir pocos casos que descubran mucho, a combinar valores y a medir cuánto se ha comprobado.",
    "fuente": "https://www.uned.es/universidad/inicio/estudios/grados/grado-en-ingenieria-informatica/asignaturas.html?codTitulacion=7101&codAsignatura=71013147",
    "explicacionEn": "How to look for faults in a program when it is impossible to test everything. It teaches how to choose a few cases that reveal a lot, combine values and measure how much has been checked.",
-   "faltaEn": null,
+   "faltaEn": "Combining test values and the criteria for state machines. Ours is useful for boundary values, coverage and test levels.",
    "notaEn": null
   },
   {
@@ -1293,13 +1298,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "El aprendizaje de conceptos y de reglas, los árboles de regresión y los mapas autoorganizados.",
    "explicacion": "Programas que mejoran con ejemplos en lugar de seguir reglas escritas a mano. Recorre las técnicas más importantes: árboles de decisión, redes neuronales, agrupamiento y aprendizaje por premios.",
    "fuente": "https://www.uned.es/universidad/inicio/estudios/grados/grado-en-ingenieria-informatica/asignaturas.html?codTitulacion=7101&codAsignatura=71014023",
    "explicacionEn": "Programs that improve with examples instead of following rules written by hand. It goes through the most important techniques: decision trees, neural networks, clustering and learning through rewards.",
-   "faltaEn": null,
+   "faltaEn": "Learning concepts and rules, regression trees and self-organising maps.",
    "notaEn": null
   },
   {
@@ -1327,13 +1334,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "Los sistemas de varios agentes que cooperan.",
    "explicacion": "Continúa la introducción a la inteligencia artificial con técnicas más avanzadas. Entre ellas, algoritmos que imitan la evolución, planes de acción y grupos de programas que cooperan.",
    "fuente": "https://www.uned.es/universidad/inicio/estudios/grados/grado-en-ingenieria-informatica/asignaturas.html?codTitulacion=7101&codAsignatura=71014069",
    "explicacionEn": "It continues the introduction to artificial intelligence with more advanced techniques. These include algorithms that imitate evolution, action plans and groups of programs that cooperate.",
-   "faltaEn": null,
+   "faltaEn": "Systems of several cooperating agents.",
    "notaEn": null
   },
   {
@@ -1579,13 +1588,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: los algoritmos rápidos para consultar una red, cómo construirla a partir de datos y el análisis de decisiones. La nuestra sirve para la probabilidad y las redes sencillas.",
    "explicacion": "Tomar decisiones cuando no hay certeza, como en un diagnóstico médico. Se dibujan las causas y los efectos en una red, se les pone probabilidad y el programa calcula qué conviene hacer.",
    "fuente": "https://www.uned.es/universidad/inicio/estudios/grados/grado-en-ingenieria-informatica/asignaturas.html?codTitulacion=7101&codAsignatura=71024079",
    "explicacionEn": "Making decisions when there is no certainty, as in a medical diagnosis. Causes and effects are drawn in a network, given probabilities, and the program calculates the best thing to do.",
-   "faltaEn": null,
+   "faltaEn": "Almost everything: fast algorithms for querying a network, how to build one from data, and decision analysis. Ours is useful for probability and simple networks.",
    "notaEn": null
   },
   {

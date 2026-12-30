@@ -163,14 +163,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "Pide derivar e integrar, trigonometría y cálculo vectorial.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "fundamentos-fisicos"
+   ],
+   "cobertura": "parte",
+   "falta": "El amplificador operacional y el detalle de las familias lógicas.",
    "explicacion": "Las leyes de la electricidad y los componentes que las aprovechan. Se montan circuitos en el laboratorio, de corriente continua y alterna, hasta llegar a los que trabajan con ceros y unos.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/fundamentos-fisicos-tecnologicos/guia-docente",
    "explicacionEn": "The laws of electricity and the components that make use of them. Circuits are built in the laboratory, with direct and alternating current, until reaching those that work with zeros and ones.",
-   "notaEn": "It requires differentiation and integration, trigonometry and vector calculus.",
-   "faltaEn": null
+   "faltaEn": "The operational amplifier and the details of logic families.",
+   "notaEn": "It requires differentiation and integration, trigonometry and vector calculus."
   },
   {
    "id": "115",
@@ -781,8 +783,11 @@
     "basica"
    ],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
+   "nuestras": [
+    "inteligencia-artificial",
+    "logica"
+   ],
+   "cobertura": "completa",
    "falta": null,
    "explicacion": "Programar personajes que perciben, deciden y actúan. Se busca el mejor camino a una meta, se juega contra un rival, se deduce con lógica y se empieza a aprender de los datos.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/inteligencia-artificial/guia-docente",
@@ -1029,13 +1034,15 @@
     "obligatoria"
    ],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "La preparación de los datos, los modelos profundos para cada tipo de datos y las bibliotecas de Python.",
    "explicacion": "Programas que mejoran con la experiencia. Se preparan los datos, se entrenan modelos que predicen o agrupan, se comprueba si aciertan y se llega a las redes neuronales profundas.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/aprendizaje-automaticoecomputacy-sistintelig/guia-docente",
    "explicacionEn": "Programs that improve with experience. You prepare the data, train models that predict or group, check whether they are right and reach deep neural networks.",
-   "faltaEn": null,
+   "faltaEn": "Data preparation, deep models for each type of data and the Python libraries.",
    "notaEn": null
   },
   {
@@ -1211,13 +1218,15 @@
     "basica"
    ],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "arquitectura-software"
+   ],
+   "cobertura": "parte",
+   "falta": "Los relojes lógicos, los algoritmos de coordinación, las redes entre iguales y la programación de llamadas remotas.",
    "explicacion": "Construir aplicaciones cuyas partes viven en ordenadores distintos. Se decide cómo se llaman entre sí, cómo se coordinan sin un reloj común y qué plataforma las sostiene.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/desarrollo-sistemas-distribuidos-eing-soft/guia-docente",
    "explicacionEn": "Building applications whose parts live on different computers. You decide how they call each other, how they coordinate without a common clock and which platform supports them.",
-   "faltaEn": null,
+   "faltaEn": "Logical clocks, coordination algorithms, peer-to-peer networks and programming remote calls.",
    "notaEn": null
   },
   {
@@ -1247,14 +1256,15 @@
    "nota": null,
    "nuestras": [
     "diseno-software",
-    "ingenieria-software"
+    "ingenieria-software",
+    "arquitectura-software"
    ],
    "cobertura": "parte",
-   "falta": "La arquitectura del software con detalle, los marcos de pruebas y el desarrollo dirigido por modelos.",
+   "falta": "Los marcos de pruebas y el desarrollo dirigido por modelos.",
    "explicacion": "Aprovechar soluciones que otros ya han probado para diseñar programas. Se estudia el catálogo clásico de patrones, la arquitectura, las pruebas y cómo generar código a partir de modelos.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/desarrollo-software-eingenieria-software/guia-docente",
    "explicacionEn": "Making use of solutions that others have already tested to design programs. It studies the classic catalogue of patterns, architecture, testing and how to generate code from models.",
-   "faltaEn": "Software architecture in detail, testing frameworks and model-driven development.",
+   "faltaEn": "Testing frameworks and model-driven development.",
    "notaEn": null
   },
   {
@@ -1387,13 +1397,15 @@
     "obligatoria"
    ],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "Cómo se saca el conocimiento de un experto y cómo se comprueba el sistema terminado.",
    "explicacion": "Pasar lo que sabe una persona experta a un programa que aconseja como ella. Se le hacen las preguntas adecuadas, se escriben sus reglas y se maneja lo que no es seguro.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/ingenieria-conocimientoecomputy-sistint/guia-docente",
    "explicacionEn": "Transferring what an expert knows to a program that gives advice as they would. You ask them the right questions, write down their rules and handle what is not certain.",
-   "faltaEn": null,
+   "faltaEn": "How to draw out an expert's knowledge and how to check the finished system.",
    "notaEn": null
   },
   {
@@ -1421,13 +1433,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "Los algoritmos meméticos, la evolución diferencial, las colonias de hormigas y las nubes de partículas. La nuestra sirve para la búsqueda local, el enfriamiento simulado y los algoritmos genéticos.",
    "explicacion": "Buscar soluciones muy buenas a problemas donde encontrar la mejor llevaría siglos. Los métodos se inspiran a menudo en la naturaleza, como la evolución o las colonias de hormigas.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/metaheuristicas-ecomputacy-sistinteligentes/guia-docente",
    "explicacionEn": "Looking for very good solutions to problems where finding the best one would take centuries. The methods are often inspired by nature, such as evolution or ant colonies.",
-   "faltaEn": null,
+   "faltaEn": "Memetic algorithms, differential evolution, ant colonies and particle swarms. Ours is useful for local search, simulated annealing and genetic algorithms.",
    "notaEn": null
   },
   {
@@ -1857,13 +1871,15 @@
     "obligatoria"
    ],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "Los lenguajes para describir problemas, como PDDL y MiniZinc.",
    "explicacion": "Que una máquina haga planes. Se describe un problema con sus condiciones y sus acciones posibles, y el programa encuentra los pasos, incluso cuando no está claro qué ocurrirá.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/tecnicas-sistemas-inteligentesecompsist/guia-docente",
    "explicacionEn": "Getting a machine to make plans. You describe a problem with its conditions and possible actions, and the program finds the steps, even when it is not clear what will happen.",
-   "faltaEn": null,
+   "faltaEn": "Languages for describing problems, such as PDDL and MiniZinc.",
    "notaEn": null
   },
   {
@@ -2010,14 +2026,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "Basta con haber cursado una de las tres asignaturas de web. Pide HTML, CSS y bases de datos.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "arquitectura-software"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: la programación de la web, por el lado del servidor y por el del navegador. La nuestra sirve para REST, los usuarios y sus permisos, y los contenedores.",
    "explicacion": "Aplicaciones web modernas con JavaScript a ambos lados. Se usan herramientas profesionales, se gestiona quién puede entrar, se ofrecen los datos a otros programas y se pone todo en marcha.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/desarrollo-aplicaciones-internetetecin/guia-docente",
    "explicacionEn": "Modern web applications with JavaScript on both sides. You use professional tools, manage who can get in, offer the data to other programs and put everything into operation.",
-   "notaEn": "Having taken one of the three web subjects is enough. It requires HTML, CSS and databases.",
-   "faltaEn": null
+   "faltaEn": "Almost everything: web programming, on both the server and the browser side. Ours is useful for REST, users and their permissions, and containers.",
+   "notaEn": "Having taken one of the three web subjects is enough. It requires HTML, CSS and databases."
   },
   {
    "id": "13G",

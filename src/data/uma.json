@@ -102,14 +102,15 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "fundamentos-computadores"
+    "fundamentos-computadores",
+    "fundamentos-fisicos"
    ],
    "cobertura": "parte",
-   "falta": "Los circuitos eléctricos, los diodos, los transistores y las familias lógicas, que son su primera parte.",
+   "falta": "El transistor bipolar y las familias lógicas que lo usan, el simulador LTspice y los aparatos de medida.",
    "explicacion": "Del transistor a los circuitos que recuerdan. Primero se mide y se simula cómo se comporta la electricidad en las piezas básicas, y después se diseñan circuitos con ceros y unos.",
    "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55364.pdf",
    "explicacionEn": "From the transistor to circuits that remember. First you measure and simulate how electricity behaves in the basic components, and then you design circuits with zeros and ones.",
-   "faltaEn": "Electrical circuits, diodes, transistors and logic families, which are its first part.",
+   "faltaEn": "The bipolar transistor and the logic families that use it, the LTspice simulator and measuring instruments.",
    "notaEn": null
   },
   {
@@ -132,13 +133,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "fundamentos-fisicos"
+   ],
+   "cobertura": "parte",
+   "falta": "La física cuántica con detalle: el principio de incertidumbre y la ecuación de Schrödinger.",
    "explicacion": "La física que explica por qué funciona un chip: electricidad, magnetismo, ondas y materiales semiconductores. Incluye una introducción a la física cuántica.",
    "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55365.pdf",
    "explicacionEn": "The physics that explains why a chip works: electricity, magnetism, waves and semiconductor materials. It includes an introduction to quantum physics.",
-   "faltaEn": null,
+   "faltaEn": "Quantum physics in detail: the uncertainty principle and the Schrödinger equation.",
    "notaEn": null
   },
   {
@@ -594,13 +597,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "La regresión lineal y la logística.",
    "explicacion": "Una visión de conjunto de la inteligencia artificial en sus dos caras. Por un lado, programas que aprenden de los datos; por otro, programas que buscan soluciones y razonan con lo que saben.",
    "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55488.pdf",
    "explicacionEn": "An overview of artificial intelligence and its two sides. On the one hand, programs that learn from data; on the other, programs that search for solutions and reason with what they know.",
-   "faltaEn": null,
+   "faltaEn": "Linear and logistic regression.",
    "notaEn": null
   },
   {
@@ -758,14 +763,15 @@
    "nota": null,
    "nuestras": [
     "ingenieria-software",
-    "diseno-software"
+    "diseno-software",
+    "arquitectura-software"
    ],
    "cobertura": "parte",
-   "falta": "El plan de pruebas y la integración continua.",
+   "falta": "El desarrollo dirigido por pruebas.",
    "explicacion": "Pasar de lo que necesita una organización al diseño de su aplicación, antes de escribir el código. Se usan diagramas, bocetos de pantallas y patrones, y se prepara cómo se va a probar.",
    "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55492.pdf",
    "explicacionEn": "Going from what an organisation needs to the design of its application, before writing the code. Diagrams, screen sketches and patterns are used, and you prepare how it will be tested.",
-   "faltaEn": "The test plan and continuous integration.",
+   "faltaEn": "Test-driven development.",
    "notaEn": null
   },
   {
@@ -869,14 +875,15 @@
    "nota": null,
    "nuestras": [
     "redes-computadores",
-    "diseno-software"
+    "diseno-software",
+    "arquitectura-software"
    ],
    "cobertura": "parte",
-   "falta": "Los mensajes entre servicios, su seguridad, los microservicios y los contenedores. Las nuestras sirven para los servicios REST, la arquitectura en capas y el guardado de los datos.",
+   "falta": "Los lenguajes para intercambiar datos, como XML, y la programación de los servicios con un marco de trabajo concreto.",
    "explicacion": "Crear la parte de una aplicación web que no se ve, la que atiende las peticiones. Se divide en servicios pequeños que se comunican, y se aprende a empaquetarlos y a ponerlos en marcha.",
    "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55699.pdf",
    "explicacionEn": "Creating the part of a web application that is not seen, the one that handles requests. It is divided into small services that communicate, and you learn to package them and put them into operation.",
-   "faltaEn": "Messaging between services, their security, microservices and containers. Ours are useful for REST services, layered architecture and data storage.",
+   "faltaEn": "Languages for exchanging data, such as XML, and programming the services with a specific framework.",
    "notaEn": null
   },
   {
@@ -1129,11 +1136,11 @@
     "logica"
    ],
    "cobertura": "parte",
-   "falta": "Las tablas semánticas, los modelos de Herbrand, los resolutores automáticos y las alternativas a la lógica clásica.",
+   "falta": "Los modelos de Herbrand, los resolutores automáticos y las alternativas a la lógica clásica.",
    "explicacion": "Escribir lo que se sabe en el lenguaje de la lógica para que un programa saque conclusiones por su cuenta. Se estudian métodos automáticos de demostración y el lenguaje Prolog.",
    "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55497.pdf",
    "explicacionEn": "Writing what is known in the language of logic so that a program can draw conclusions on its own. You study automatic proof methods and the Prolog language.",
-   "faltaEn": "Semantic tableaux, Herbrand models, automatic solvers and alternatives to classical logic.",
+   "faltaEn": "Herbrand models, automatic solvers and alternatives to classical logic.",
    "notaEn": null
   },
   {
@@ -1199,13 +1206,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "Los personajes que no lleva el jugador y cómo ven su entorno.",
    "explicacion": "Enseñar a jugar a un programa: resolver un rompecabezas, ganar a un rival o mover personajes con sentido. También se prueba a que aprenda solo, a base de premios y castigos.",
    "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55697.pdf",
    "explicacionEn": "Teaching a program to play: solving a puzzle, beating an opponent or moving characters sensibly. You also try getting it to learn by itself, through rewards and punishments.",
-   "faltaEn": null,
+   "faltaEn": "Characters not controlled by the player and how they see their surroundings.",
    "notaEn": null
   },
   {
@@ -1233,13 +1242,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "La preparación de los datos, las reglas de asociación y los componentes principales.",
    "explicacion": "Los métodos clásicos con los que un programa aprende de ejemplos. Dedica atención a preparar los datos y a comprobar si lo aprendido funciona con casos nuevos.",
    "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55503.pdf",
    "explicacionEn": "The classic methods by which a program learns from examples. It pays attention to preparing the data and checking whether what was learned works with new cases.",
-   "faltaEn": null,
+   "faltaEn": "Data preparation, association rules and principal components.",
    "notaEn": null
   },
   {
@@ -1717,13 +1728,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "La propagación en las redes bayesianas, el aprendizaje bayesiano y sus herramientas.",
    "explicacion": "Razonar cuando la información es dudosa, incompleta o imprecisa. Se usan probabilidades, reglas y lógica difusa, que admite respuestas intermedias entre el sí y el no.",
    "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55701.pdf",
    "explicacionEn": "Reasoning when information is doubtful, incomplete or imprecise. Probabilities, rules and fuzzy logic are used; the latter allows answers in between yes and no.",
-   "faltaEn": null,
+   "faltaEn": "Propagation in Bayesian networks, Bayesian learning and its tools.",
    "notaEn": null
   },
   {
@@ -1793,13 +1806,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: las redes convolucionales, las recurrentes y las generativas adversarias con detalle. La nuestra sirve para empezar con las redes y su entrenamiento.",
    "explicacion": "Las redes neuronales profundas, que están detrás de los avances recientes. Se ven las que reconocen imágenes, las que inventan otras nuevas y las que trabajan con textos.",
    "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55505.pdf",
    "explicacionEn": "Deep neural networks, which are behind recent advances. You see those that recognise images, those that invent new ones and those that work with text.",
-   "faltaEn": null,
+   "faltaEn": "Almost everything: convolutional, recurrent and generative adversarial networks in detail. Ours is useful for getting started with networks and how they are trained.",
    "notaEn": null
   },
   {
@@ -1831,14 +1846,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "El plan está pensado para cursarla a la vez que Diseño de Redes para Organizaciones.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "arquitectura-software"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: los servicios de la nube y las redes definidas por software. La nuestra sirve para la integración continua, la infraestructura escrita como código y la observación del sistema.",
    "explicacion": "Montar servidores y redes escribiendo código, sin tocar los aparatos, en la nube o en la propia empresa. Se automatiza su instalación y se vigila que todo siga funcionando.",
    "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55720.pdf",
    "explicacionEn": "Setting up servers and networks by writing code, without touching the devices, in the cloud or in the company itself. Their installation is automated and everything is monitored to make sure it keeps working.",
-   "notaEn": "The plan is designed for you to take it at the same time as Diseño de Redes para Organizaciones.",
-   "faltaEn": null
+   "faltaEn": "Almost everything: cloud services and software-defined networks. Ours is useful for continuous integration, infrastructure written as code and observing the system.",
+   "notaEn": "The plan is designed for you to take it at the same time as Diseño de Redes para Organizaciones."
   },
   {
    "id": "414",

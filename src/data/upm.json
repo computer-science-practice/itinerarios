@@ -45,13 +45,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "fundamentos-fisicos"
+   ],
+   "cobertura": "parte",
+   "falta": "La fabricación de los circuitos integrados, su dibujo por dentro y la puerta de transmisión.",
    "explicacion": "La electricidad que hay detrás de cualquier aparato informático. Se analizan circuitos, se montan en el laboratorio y se acaba en las piezas que forman un chip, como el diodo y el transistor.",
    "fuente": "https://www.upm.es/comun_gauss/publico/guias/2025-26/1S/GA_10II_105000001_1S_2025-26.pdf",
    "explicacionEn": "The electricity behind any computing device. Circuits are analysed and built in the laboratory, and it ends with the parts that make up a chip, such as the diode and the transistor.",
-   "faltaEn": null,
+   "faltaEn": "How integrated circuits are manufactured, their internal layout and the transmission gate.",
    "notaEn": null
   },
   {
@@ -839,13 +841,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "La representación en un grafo de las relaciones entre más de dos cosas.",
    "explicacion": "Las ideas principales para que un ordenador parezca razonar. Se representa lo que sabe, se buscan soluciones entre muchas posibles, se trabaja con dudas y se entrenan redes de neuronas.",
    "fuente": "https://www.upm.es/comun_gauss/publico/guias/2025-26/1S/GA_10II_105000022_1S_2025-26.pdf",
    "explicacionEn": "The main ideas for making a computer appear to reason. You represent what it knows, look for solutions among many possible ones, deal with doubt and train neural networks.",
-   "faltaEn": null,
+   "faltaEn": "Representing relations between more than two things in a graph.",
    "notaEn": null
   },
   {
@@ -976,14 +980,15 @@
    "nota": null,
    "nuestras": [
     "ingenieria-software",
-    "diseno-software"
+    "diseno-software",
+    "arquitectura-software"
    ],
    "cobertura": "parte",
-   "falta": "El diseño estructurado y los estilos de arquitectura.",
+   "falta": "El diseño estructurado.",
    "explicacion": "Los primeros pasos de un proyecto de software, antes de escribir código. Se averigua qué se necesita, se elige la forma general del sistema y se diseña de dos maneras distintas.",
    "fuente": "https://www.upm.es/comun_gauss/publico/guias/2025-26/2S/GA_10II_105000023_2S_2025-26.pdf",
    "explicacionEn": "The first steps of a software project, before writing code. You find out what is needed, choose the overall shape of the system and design it in two different ways.",
-   "faltaEn": "Structured design and architectural styles.",
+   "faltaEn": "Structured design.",
    "notaEn": null
   },
   {
@@ -1042,14 +1047,15 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "redes-computadores"
+    "redes-computadores",
+    "arquitectura-software"
    ],
    "cobertura": "parte",
-   "falta": "Los microservicios, la descripción de servicios con WSDL y el tratamiento de grandes cantidades de datos.",
+   "falta": "La descripción de servicios con WSDL y el tratamiento de grandes cantidades de datos.",
    "explicacion": "Crear programas que ofrecen sus funciones a otros a través de la web. Se diseñan las direcciones y los mensajes, se protege el acceso y se divide un sistema en servicios pequeños.",
    "fuente": "https://www.upm.es/comun_gauss/publico/guias/2025-26/2S/GA_10II_105000032_2S_2025-26.pdf",
    "explicacionEn": "Creating programs that offer their functions to others over the web. You design the addresses and the messages, protect access and divide a system into small services.",
-   "faltaEn": "Microservices, describing services with WSDL and processing large amounts of data.",
+   "faltaEn": "Describing services with WSDL and processing large amounts of data.",
    "notaEn": null
   },
   {
@@ -1357,14 +1363,15 @@
    "nota": null,
    "nuestras": [
     "grafos",
-    "fundamentos-programacion-2"
+    "fundamentos-programacion-2",
+    "inteligencia-artificial"
    ],
    "cobertura": "parte",
-   "falta": "Los algoritmos voraces, la vuelta atrás, la búsqueda heurística y la programación dinámica.",
+   "falta": "Los algoritmos voraces y la programación dinámica.",
    "explicacion": "Resolver retos de programación como los de los concursos, donde cuenta la rapidez. Se comparan estrategias para diseñar algoritmos y se aprende a reconocer los problemas intratables.",
    "fuente": "https://www.upm.es/comun_gauss/publico/guias/2025-26/1S/GA_10II_105000439_1S_2025-26.pdf",
    "explicacionEn": "Solving programming challenges like those in competitions, where speed counts. Strategies for designing algorithms are compared and you learn to recognise intractable problems.",
-   "faltaEn": "Greedy algorithms, backtracking, heuristic search and dynamic programming.",
+   "faltaEn": "Greedy algorithms and dynamic programming.",
    "notaEn": null
   },
   {
@@ -1551,13 +1558,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: la minería de datos y la construcción de un sistema completo. La nuestra sirve para las ontologías.",
    "explicacion": "Aplicaciones de la inteligencia artificial en campos como la medicina o la industria. Se ven métodos para buscar información, reconocer imágenes y descubrir conocimiento en los datos.",
    "fuente": "https://www.upm.es/comun_gauss/publico/guias/2025-26/2S/GA_10II_105000044_2S_2025-26.pdf",
    "explicacionEn": "Applications of artificial intelligence in fields such as medicine or industry. It covers methods for finding information, recognising images and discovering knowledge in data.",
-   "faltaEn": null,
+   "faltaEn": "Almost everything: data mining and building a complete system. Ours is useful for ontologies.",
    "notaEn": null
   },
   {
@@ -1838,14 +1847,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "Usa Python.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "Los clasificadores estadísticos y la reducción de los datos.",
    "explicacion": "Enseñar a un programa a clasificar, por ejemplo a distinguir objetos por sus medidas. Se parte de la probabilidad, se eligen los rasgos útiles y se mide cuántas veces acierta.",
    "fuente": "https://www.upm.es/comun_gauss/publico/guias/2025-26/1S/GA_10II_105000059_1S_2025-26.pdf",
    "explicacionEn": "Teaching a program to classify, for example to tell objects apart by their measurements. It starts from probability, chooses the useful features and measures how often it is right.",
-   "notaEn": "It uses Python.",
-   "faltaEn": null
+   "faltaEn": "Statistical classifiers and data reduction.",
+   "notaEn": "It uses Python."
   },
   {
    "id": "0062",

@@ -183,8 +183,10 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
+   "nuestras": [
+    "fundamentos-fisicos"
+   ],
+   "cobertura": "completa",
    "falta": null,
    "explicacion": "La física que hay debajo de un ordenador. Se resuelven circuitos con pilas, resistencias y condensadores, se ve cómo un transistor forma una puerta lógica y se estudian las ondas que transportan los datos.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/F",
@@ -1439,13 +1441,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "La planificación jerárquica y las aplicaciones del final: el habla, la visión y los tutores automáticos.",
    "explicacion": "Programas que resuelven problemas que parecen pedir inteligencia. Se busca la mejor solución entre muchísimas posibles, se planifican acciones y se representa lo que sabe un experto.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/IA",
    "explicacionEn": "Programs that solve problems that seem to call for intelligence. You search for the best solution among a huge number of possible ones, plan actions and represent what an expert knows.",
-   "faltaEn": null,
+   "faltaEn": "Hierarchical planning and the applications at the end: speech, vision and automatic tutors.",
    "notaEn": null
   },
   {
@@ -1629,13 +1633,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "La reducción de dimensiones, la regularización, la regresión y los modelos discriminantes.",
    "explicacion": "Programas que aprenden a partir de ejemplos, en vez de seguir reglas escritas a mano. Se prueban varios métodos para predecir un valor o clasificar un caso, y se comprueba cuánto se equivocan.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/APA",
    "explicacionEn": "Programs that learn from examples instead of following rules written by hand. You try several methods for predicting a value or classifying a case, and check how often they get it wrong.",
-   "faltaEn": null,
+   "faltaEn": "Dimensionality reduction, regularisation, regression and discriminant models.",
    "notaEn": null
   },
   {
@@ -1807,13 +1813,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "La lógica modal de los agentes, los sistemas de varios agentes y la teoría de juegos.",
    "explicacion": "Programas que actúan por su cuenta para conseguir un objetivo y que conviven con otros. Aprenden a base de premios, y se estudia cuándo les conviene cooperar y cuándo competir.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/SID",
    "explicacionEn": "Programs that act on their own to achieve a goal and that live alongside others. They learn through rewards, and you study when it suits them to cooperate and when to compete.",
-   "faltaEn": null,
+   "faltaEn": "The modal logic of agents, multi-agent systems and game theory.",
    "notaEn": null
   },
   {
@@ -2267,14 +2275,15 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "diseno-software"
+    "diseno-software",
+    "arquitectura-software"
    ],
    "cobertura": "parte",
-   "falta": "Las arquitecturas de microservicios, las dirigidas por eventos y las de agentes.",
+   "falta": "Las arquitecturas de agentes.",
    "explicacion": "Decidir la forma de un programa grande para que se pueda cambiar sin romperlo. Se comparan maneras de dividirlo en partes y se usan soluciones conocidas para problemas que se repiten.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/AS",
    "explicacionEn": "Deciding the shape of a large program so that it can be changed without breaking it. You compare ways of dividing it into parts and use well-known solutions to recurring problems.",
-   "faltaEn": "Microservice, event-driven and agent-based architectures.",
+   "faltaEn": "Agent-based architectures.",
    "notaEn": null
   },
   {
@@ -2301,13 +2310,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "arquitectura-software"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: la programación de la web, por el lado del servidor y por el del navegador. La nuestra sirve para REST y la seguridad.",
    "explicacion": "Crear aplicaciones web y servicios que usan otros programas. Se trabaja lo que ve el usuario en el navegador, lo que pasa en el servidor y la forma de comunicar ambos lados.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/ASW",
    "explicacionEn": "Creating web applications and services that other programs use. You work on what the user sees in the browser, what happens on the server and how the two sides communicate.",
-   "faltaEn": null,
+   "faltaEn": "Almost everything: web programming, on both the server and the browser side. Ours is useful for REST and security.",
    "notaEn": null
   },
   {
@@ -2587,13 +2598,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial",
+    "arquitectura-software"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: los grupos de agentes, cómo se comunican y cómo se programan. Las nuestras sirven para las ontologías y la arquitectura orientada a servicios.",
    "explicacion": "Programas repartidos por la red que se entienden entre ellos y se reparten el trabajo con cierta inteligencia. Se les da un vocabulario común y se construye un sistema donde varios colaboran.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/ECSDI",
    "explicacionEn": "Programs spread across the network that understand each other and share out the work with a degree of intelligence. You give them a common vocabulary and build a system in which several work together.",
-   "faltaEn": null,
+   "faltaEn": "Almost everything: groups of agents, how they communicate and how they are programmed. Ours are useful for ontologies and service-oriented architecture.",
    "notaEn": null
   },
   {
@@ -3050,14 +3064,15 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "redes-computadores"
+    "redes-computadores",
+    "arquitectura-software"
    ],
    "cobertura": "parte",
-   "falta": "Casi todo: los portales web, las aplicaciones para móviles y los formatos multimedia. La nuestra sirve para la comunicación entre programas y los servicios web.",
+   "falta": "Casi todo: los portales web, las aplicaciones para móviles y los formatos multimedia. Las nuestras sirven para la comunicación entre programas y los servicios web.",
    "explicacion": "Aplicaciones cuyas partes están en máquinas distintas y se hablan por Internet. Se crean páginas y servicios web, se ve cómo se envía un vídeo por la red y cómo se protege todo ello.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/AD",
    "explicacionEn": "Applications whose parts are on different machines and talk over the Internet. You create websites and web services, see how a video is sent over the network and how all of it is protected.",
-   "faltaEn": "Almost everything: web portals, mobile applications and multimedia formats. Ours is useful for communication between programs and web services.",
+   "faltaEn": "Almost everything: web portals, mobile applications and multimedia formats. Ours are useful for communication between programs and web services.",
    "notaEn": null
   },
   {

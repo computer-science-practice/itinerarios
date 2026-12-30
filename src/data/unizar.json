@@ -332,13 +332,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "fundamentos-fisicos"
+   ],
+   "cobertura": "parte",
+   "falta": "Las instalaciones eléctricas y el transistor bipolar, con las familias lógicas que lo usan.",
    "explicacion": "Las leyes físicas que hacen posible un ordenador. Empieza por la electricidad y el magnetismo, sigue con los circuitos y llega a los componentes electrónicos.",
    "fuente": "https://sia.unizar.es/documentos/doa/guiadocente/2026/30206_es.pdf",
    "explicacionEn": "The physical laws that make a computer possible. It starts with electricity and magnetism, continues with circuits and reaches electronic components.",
-   "faltaEn": null,
+   "faltaEn": "Electrical installations and the bipolar transistor, with the logic families that use it.",
    "notaEn": null
   },
   {
@@ -854,14 +856,15 @@
    "nota": null,
    "nuestras": [
     "ingenieria-software",
-    "diseno-software"
+    "diseno-software",
+    "arquitectura-software"
    ],
-   "cobertura": "parte",
-   "falta": "Las pruebas del software.",
+   "cobertura": "completa",
+   "falta": null,
    "explicacion": "Fabricar programas como se fabrica un producto: con calidad, presupuesto y fecha de entrega. Se recorren los requisitos, el análisis, el diseño con objetos y las pruebas.",
    "fuente": "https://sia.unizar.es/documentos/doa/guiadocente/2026/30222_es.pdf",
    "explicacionEn": "Producing programs the way a product is manufactured: with quality, a budget and a delivery date. It goes through requirements, analysis, object-oriented design and testing.",
-   "faltaEn": "Software testing.",
+   "faltaEn": null,
    "notaEn": null
   },
   {
@@ -884,13 +887,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "Las aplicaciones: el lenguaje de las personas, la visión, la robótica, los buscadores y la minería de datos.",
    "explicacion": "Programas que observan lo que les rodea y deciden qué hacer. Se ven las técnicas para buscar, razonar con dudas, aprender y planificar, y sus usos en robots, textos e imágenes.",
    "fuente": "https://sia.unizar.es/documentos/doa/guiadocente/2026/30223_es.pdf",
    "explicacionEn": "Programs that observe their surroundings and decide what to do. It covers techniques for searching, reasoning under uncertainty, learning and planning, and their uses in robots, texts and images.",
-   "faltaEn": null,
+   "faltaEn": "Applications: human language, vision, robotics, search engines and data mining.",
    "notaEn": null
   },
   {
@@ -1113,13 +1118,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "La regresión lineal y la logística, la detección de anomalías, los componentes principales, los sistemas de recomendación y los procesos gaussianos.",
    "explicacion": "Las matemáticas y los algoritmos que hacen que un programa aprenda de ejemplos. Se aplican a casos reales: agrupar datos parecidos, encontrar rarezas o recomendar productos.",
    "fuente": "https://sia.unizar.es/documentos/doa/guiadocente/2026/30231_es.pdf",
    "explicacionEn": "The mathematics and algorithms that make a program learn from examples. They are applied to real cases: grouping similar data, finding anomalies or recommending products.",
-   "faltaEn": null,
+   "faltaEn": "Linear and logistic regression, anomaly detection, principal components, recommender systems and Gaussian processes.",
    "notaEn": null
   },
   {
@@ -1253,14 +1260,15 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "diseno-software"
+    "diseno-software",
+    "arquitectura-software"
    ],
    "cobertura": "parte",
-   "falta": "El diseño dirigido por el dominio, los microservicios, las arquitecturas por eventos, y cómo se evalúa y se documenta una arquitectura.",
+   "falta": "La evaluación con métodos formales, GraphQL, los sistemas sin servidores propios o con inteligencia artificial, y el gasto de energía.",
    "explicacion": "Decidir la forma general de un programa grande y dejar claro por qué. Se comparan estilos, se documentan las decisiones y se piensa en que aguante si crece mucho.",
    "fuente": "https://sia.unizar.es/documentos/doa/guiadocente/2026/30245_es.pdf",
    "explicacionEn": "Deciding on the overall shape of a large program and making clear why. Styles are compared, decisions are documented and thought is given to coping with strong growth.",
-   "faltaEn": "Domain-driven design, microservices, event-driven architectures, and how an architecture is evaluated and documented.",
+   "faltaEn": "Evaluation with formal methods, GraphQL, serverless systems and those with artificial intelligence, and energy use.",
    "notaEn": null
   },
   {
@@ -1850,14 +1858,15 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "diseno-software"
+    "diseno-software",
+    "arquitectura-software"
    ],
    "cobertura": "parte",
-   "falta": "El diseño dirigido por el dominio, los microservicios y los sistemas de información geográfica.",
+   "falta": "Los sistemas de información geográfica.",
    "explicacion": "Un proyecto para aplicar un diseño cuidado en el que el código usa las palabras del negocio. Se separa la parte importante de lo accesorio, y el tema son los mapas digitales.",
    "fuente": "https://sia.unizar.es/documentos/doa/guiadocente/2026/30249_es.pdf",
    "explicacionEn": "A project for applying a careful design in which the code uses the words of the business. The important part is separated from the accessory, and the theme is digital maps.",
-   "faltaEn": "Domain-driven design, microservices and geographic information systems.",
+   "faltaEn": "Geographic information systems.",
    "notaEn": null
   },
   {
@@ -1885,13 +1894,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "arquitectura-software"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: la programación de la web. La nuestra sirve para los sistemas distribuidos y REST.",
    "explicacion": "Una mirada práctica a las tecnologías que hay detrás de la web, casi al terminar la carrera. Se reflexiona sobre las que ya se han usado y se construyen servicios que otros programas llaman.",
    "fuente": "https://sia.unizar.es/documentos/doa/guiadocente/2026/30256_es.pdf",
    "explicacionEn": "A practical look at the technologies behind the web, near the end of the degree. You reflect on those already used and build services that other programs call.",
-   "faltaEn": null,
+   "faltaEn": "Almost everything: web programming. Ours is useful for distributed systems and REST.",
    "notaEn": null
   },
   {

@@ -74,5 +74,17 @@
  "comunicacion-profesional": {
   "es": "Comunicación Profesional",
   "en": "Professional Communication"
+ },
+ "fundamentos-fisicos": {
+  "es": "Fundamentos Físicos de la Informática",
+  "en": "Physics for Computing"
+ },
+ "inteligencia-artificial": {
+  "es": "Inteligencia Artificial",
+  "en": "Artificial Intelligence"
+ },
+ "arquitectura-software": {
+  "es": "Arquitectura de Software",
+  "en": "Software Architecture"
  }
 }

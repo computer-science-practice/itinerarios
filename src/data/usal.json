@@ -142,14 +142,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "Su guía recomienda cursarla a la vez que Computadores I.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "fundamentos-fisicos"
+   ],
+   "cobertura": "parte",
+   "falta": "El transistor bipolar y las familias lógicas que lo usan, y los parámetros de los circuitos digitales.",
    "explicacion": "La física que hay debajo de un ordenador: electricidad, circuitos y materiales semiconductores. Termina en el transistor, la pieza con la que se construyen casi todos los chips, y en cómo varios juntos forman una puerta lógica.",
    "fuente": "https://guias.usal.es/node/255176",
    "explicacionEn": "The physics underneath a computer: electricity, circuits and semiconductor materials. It ends with the transistor, the component from which almost all chips are built, and with how several of them together form a logic gate.",
-   "notaEn": "Its guide recommends taking it at the same time as Computadores I.",
-   "faltaEn": null
+   "faltaEn": "The bipolar transistor and the logic families that use it, and the parameters of digital circuits.",
+   "notaEn": "Its guide recommends taking it at the same time as Computadores I."
   },
   {
    "id": "104",
@@ -1007,14 +1009,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "Su guía recomienda las asignaturas de la materia Programación, sin decir cuáles.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "El lenguaje LISP.",
    "explicacion": "Una introducción a la inteligencia artificial: representar lo que se sabe, buscar soluciones entre muchas posibles y aprender de los datos. Se practica con problemas de búsqueda y con sistemas que razonan con reglas.",
    "fuente": "https://guias.usal.es/node/255709",
    "explicacionEn": "An introduction to artificial intelligence: representing what is known, searching for solutions among many possible ones and learning from data. You practise with search problems and with systems that reason using rules.",
-   "notaEn": "Its guide recommends the subjects in the Programación area, without saying which ones.",
-   "faltaEn": null
+   "faltaEn": "The LISP language.",
+   "notaEn": "Its guide recommends the subjects in the Programación area, without saying which ones."
   },
   {
    "id": "130",
@@ -1405,14 +1409,16 @@
     "obligatoria"
    ],
    "nota": "Su guía aconseja haber superado las básicas y las obligatorias hasta tercero.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "arquitectura-software"
+   ],
+   "cobertura": "parte",
+   "falta": "Las plataformas nuevas, el desarrollo para la web y otros canales, y la reutilización con marcos de trabajo.",
    "explicacion": "Maneras recientes de construir software: aprovechar piezas ya hechas, ofrecer funciones como servicios y llegar a varios tipos de dispositivo. También enseña a comparar tecnologías nuevas y valorar sus riesgos antes de elegir una.",
    "fuente": "https://guias.usal.es/node/255771",
    "explicacionEn": "Recent ways of building software: making use of ready-made parts, offering functions as services and reaching several types of device. It also teaches how to compare new technologies and assess their risks before choosing one.",
-   "notaEn": "Its guide advises having passed the foundation and compulsory subjects up to third year.",
-   "faltaEn": null
+   "faltaEn": "New platforms, development for the web and other channels, and reuse with frameworks.",
+   "notaEn": "Its guide advises having passed the foundation and compulsory subjects up to third year."
   },
   {
    "id": "142",

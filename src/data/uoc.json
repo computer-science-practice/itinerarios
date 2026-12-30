@@ -411,13 +411,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "fundamentos-fisicos"
+   ],
+   "cobertura": "parte",
+   "falta": "La holografía y la computación cuántica.",
    "explicacion": "La física que hace posible la informática: circuitos eléctricos, campos eléctricos y magnéticos, y materiales semiconductores. También mira a la luz, con el láser y la holografía, por su papel en los ordenadores del futuro.",
    "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.611&Context=3&Locale=es",
    "explicacionEn": "The physics that makes computing possible: electrical circuits, electric and magnetic fields, and semiconductor materials. It also looks at light, with lasers and holography, because of its role in the computers of the future.",
-   "faltaEn": null,
+   "faltaEn": "Holography and quantum computing.",
    "notaEn": null
   },
   {
@@ -884,8 +886,10 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "completa",
    "falta": null,
    "explicacion": "Una visión general de la inteligencia artificial: buscar soluciones, jugar contra un rival, representar lo que se sabe y razonar con datos dudosos. Acaba con una introducción a los programas que aprenden de los ejemplos.",
    "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.582&Context=3&Locale=es",
@@ -1018,13 +1022,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "La extracción de características, la programación lógica inductiva y los sistemas de varios agentes.",
    "explicacion": "Hacer que un programa aprenda de los datos: agrupar lo que se parece, clasificar casos nuevos y construir redes neuronales. También trata los agentes, programas que actúan por su cuenta y cooperan entre ellos.",
    "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.583&Context=3&Locale=es",
    "explicacionEn": "Getting a program to learn from data: grouping similar things, classifying new cases and building neural networks. It also deals with agents, programs that act on their own and cooperate with each other.",
-   "faltaEn": null,
+   "faltaEn": "Feature extraction, inductive logic programming and multi-agent systems.",
    "notaEn": null
   },
   {
@@ -1598,14 +1604,15 @@
    "nota": "Un apartado exige las dos asignaturas (o saber lo equivalente) y otro solo las recomienda.",
    "nuestras": [
     "diseno-software",
-    "redes-computadores"
+    "redes-computadores",
+    "arquitectura-software"
    ],
    "cobertura": "parte",
-   "falta": "Los microservicios, las pruebas entre servicios, los contenedores y la entrega continua. Las nuestras sirven para la arquitectura en capas y los servicios REST.",
+   "falta": "La publicación sin servidores propios y el detalle de algunas prácticas de entrega continua.",
    "explicacion": "Construir una aplicación grande con muchos servicios pequeños que se comunican por la red. Se trabaja en Java y se aprende también a probarlos, empaquetarlos y publicar cambios a menudo sin romper nada.",
    "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.587&Context=3&Locale=es",
    "explicacionEn": "Building a large application with many small services that communicate over the network. You work in Java and also learn to test them, package them and release changes often without breaking anything.",
-   "faltaEn": "Microservices, testing between services, containers and continuous delivery. Ours are useful for layered architecture and REST services.",
+   "faltaEn": "Serverless deployment and the details of some continuous delivery practices.",
    "notaEn": "One section requires both subjects (or equivalent knowledge) and another only recommends them."
   },
   {
@@ -1814,13 +1821,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "Los formatos, los lenguajes de marcas y las herramientas de la web semántica.",
    "explicacion": "Cómo guardar lo que se sabe de un tema para que un programa pueda relacionarlo y sacar conclusiones. Se centra en las ontologías y en la web semántica, donde los datos llevan escrito su significado.",
    "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.581&Context=3&Locale=es",
    "explicacionEn": "How to store what is known about a topic so that a program can connect it and draw conclusions. It focuses on ontologies and on the semantic web, where data carries its meaning with it.",
-   "faltaEn": null,
+   "faltaEn": "The formats, markup languages and tools of the semantic web.",
    "notaEn": null
   },
   {

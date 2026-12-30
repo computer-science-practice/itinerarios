@@ -286,11 +286,11 @@
     "logica"
    ],
    "cobertura": "parte",
-   "falta": "El método de los tableaux y la especificación de programas con lógica.",
+   "falta": "La especificación de programas con lógica.",
    "explicacion": "Las reglas para razonar bien, escritas con símbolos. Se traducen frases a fórmulas, se comprueba si una conclusión se deduce de lo anterior y se usa todo ello para decir con exactitud qué debe hacer un programa.",
    "fuente": "https://fichas.fdi.ucm.es/fichas/8?cod=081W&asignatura=41",
    "explicacionEn": "The rules of sound reasoning, written with symbols. You translate sentences into formulas, check whether a conclusion follows from what came before and use it all to say exactly what a program must do.",
-   "faltaEn": "The tableaux method and specifying programs with logic.",
+   "faltaEn": "Specifying programs with logic.",
    "notaEn": null
   },
   {
@@ -317,13 +317,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "fundamentos-fisicos"
+   ],
+   "cobertura": "parte",
+   "falta": "Los detalles de diseño de las puertas: márgenes de ruido, inversores NMOS, puertas de transmisión y cálculo de los retardos.",
    "explicacion": "Qué pasa dentro de un chip cuando un cero se convierte en uno. Se analizan circuitos sencillos, se estudia el transistor y se ve por qué cada cambio gasta energía y tarda un poco.",
    "fuente": "https://fichas.fdi.ucm.es/fichas/9?cod=081W&asignatura=39",
    "explicacionEn": "What happens inside a chip when a zero turns into a one. You analyse simple circuits, study the transistor and see why each change uses energy and takes a little time.",
-   "faltaEn": null,
+   "faltaEn": "The design details of gates: noise margins, NMOS inverters, transmission gates and calculating delays.",
    "notaEn": null
   },
   {
@@ -689,14 +691,15 @@
    "bloques": [],
    "nota": "El plan nuevo aún no publica su guía: la explicación se basa en la de una asignatura igual o parecida del plan anterior.",
    "nuestras": [
-    "grafos"
+    "grafos",
+    "inteligencia-artificial"
    ],
    "cobertura": "parte",
-   "falta": "La programación dinámica, la ramificación y poda, los árboles de juego y los algoritmos probabilistas.",
+   "falta": "La programación dinámica, la ramificación y poda, y los algoritmos probabilistas.",
    "explicacion": "Problemas en los que probar todo tardaría siglos. Se aprende a guardar resultados ya calculados, a descartar caminos que no llevan a nada y a aceptar una buena solución cuando la mejor es inalcanzable.",
    "fuente": null,
    "explicacionEn": "Problems in which trying everything would take centuries. You learn to store results already worked out, to discard paths that lead nowhere and to accept a good solution when the best is out of reach.",
-   "faltaEn": "Dynamic programming, branch and bound, game trees and probabilistic algorithms.",
+   "faltaEn": "Dynamic programming, branch and bound, and probabilistic algorithms.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
   },
   {
@@ -790,14 +793,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "El plan nuevo aún no publica su guía: la explicación se basa en la de una asignatura igual o parecida del plan anterior.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "La regresión lineal y la logística, la limpieza de los datos y el diseño de un sistema completo.",
    "explicacion": "Enseñar a un programa con ejemplos en vez de con reglas. Se preparan los datos, se entrenan modelos que predicen o clasifican, entre ellos las redes neuronales, y se mide si aciertan con casos nuevos.",
    "fuente": null,
    "explicacionEn": "Teaching a program with examples rather than rules. You prepare the data, train models that predict or classify, neural networks among them, and measure whether they get new cases right.",
-   "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
-   "faltaEn": null
+   "faltaEn": "Linear and logistic regression, data cleaning and designing a complete system.",
+   "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
   },
   {
    "id": "IA",
@@ -823,14 +828,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "El plan nuevo aún no publica su guía: la explicación se basa en la de una asignatura igual o parecida del plan anterior.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "La visión artificial, la robótica, los grupos de agentes y el trabajo con el lenguaje de las personas.",
    "explicacion": "Hacer que un programa razone y busque soluciones por su cuenta. Se exploran caminos posibles, se guarda lo que sabe un experto en forma de reglas y se trabaja con el lenguaje de las personas.",
    "fuente": null,
    "explicacionEn": "Making a program reason and look for solutions on its own. You explore possible paths, store what an expert knows as rules and work with human language.",
-   "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
-   "faltaEn": null
+   "faltaEn": "Computer vision, robotics, groups of agents and working with human language.",
+   "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
   },
   {
    "id": "AC",
@@ -1868,14 +1875,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "El plan nuevo aún no publica su guía: la explicación se basa en la de una asignatura igual o parecida del plan anterior.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "La aplicación a los videojuegos: el movimiento de los personajes y las máquinas de estados.",
    "explicacion": "Conseguir que los personajes de un videojuego parezcan listos. Se programa cómo encuentran el camino y toman decisiones, y se usan reglas y casos anteriores para que un programa dé consejos.",
    "fuente": null,
    "explicacionEn": "Making the characters in a video game seem clever. You program how they find their way and make decisions, and use rules and previous cases so that a program can give advice.",
-   "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
-   "faltaEn": null
+   "faltaEn": "Its application to video games: character movement and state machines.",
+   "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
   },
   {
    "id": "X24",
@@ -1926,14 +1935,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "El plan nuevo aún no publica su guía: la explicación se basa en la de una asignatura igual o parecida del plan anterior.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "La teoría del control y su aplicación a máquinas reales.",
    "explicacion": "Usar inteligencia artificial para manejar máquinas, como un termostato o un robot. Se combinan reglas de experto, redes neuronales y métodos inspirados en la evolución.",
    "fuente": null,
    "explicacionEn": "Using artificial intelligence to operate machines, such as a thermostat or a robot. You combine expert rules, neural networks and methods inspired by evolution.",
-   "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
-   "faltaEn": null
+   "faltaEn": "Control theory and its application to real machines.",
+   "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
   },
   {
    "id": "X26",
@@ -2274,14 +2285,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "El plan nuevo aún no publica su guía: la explicación se basa en la de una asignatura igual o parecida del plan anterior.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: los grupos de agentes, cómo se comunican y las plataformas para programarlos. La nuestra sirve para las técnicas básicas y los tipos de agente.",
    "explicacion": "Programas que trabajan por su cuenta y colaboran entre ellos. Se diseña qué sabe y qué quiere cada uno, cómo se hablan y cómo consiguen juntos lo que uno solo no podría.",
    "fuente": null,
    "explicacionEn": "Programs that work on their own and collaborate with each other. You design what each one knows and wants, how they talk and how together they achieve what one alone could not.",
-   "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
-   "faltaEn": null
+   "faltaEn": "Almost everything: groups of agents, how they communicate and the platforms for programming them. Ours is useful for the basic techniques and the types of agent.",
+   "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
   },
   {
    "id": "X38",

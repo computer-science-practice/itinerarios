@@ -153,14 +153,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "Da por indispensables el cálculo vectorial, las derivadas, las integrales y la física básica de bachillerato.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "fundamentos-fisicos"
+   ],
+   "cobertura": "parte",
+   "falta": "Los receptores y su fuerza contraelectromotriz, el momento magnético, y por qué se imanta un material con detalle.",
    "explicacion": "La física de la electricidad: las cargas, los campos y los imanes. Con ella se resuelven circuitos, se mide en el laboratorio y se entiende de qué están hechos los chips.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11540&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
    "explicacionEn": "The physics of electricity: charges, fields and magnets. With it you solve circuits, take measurements in the laboratory and understand what chips are made of.",
-   "notaEn": "It considers vector calculus, derivatives, integrals and the basic physics of upper secondary school essential.",
-   "faltaEn": null
+   "faltaEn": "Receivers and their back electromotive force, the magnetic moment, and why a material becomes magnetised in detail.",
+   "notaEn": "It considers vector calculus, derivatives, integrals and the basic physics of upper secondary school essential."
   },
   {
    "id": "11542",
@@ -434,13 +436,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "fundamentos-fisicos"
+   ],
+   "cobertura": "parte",
+   "falta": "Las distintas familias de circuitos lógicos y sus características eléctricas: la nuestra solo explica CMOS.",
    "explicacion": "El transistor, la pieza diminuta que se repite por miles de millones en un procesador. Se estudia cómo funciona y cómo se combinan unos cuantos para hacer puertas lógicas y memorias.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11544&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
    "explicacionEn": "The transistor, the tiny part repeated billions of times in a processor. It studies how it works and how a few of them are combined to make logic gates and memories.",
-   "faltaEn": null,
+   "faltaEn": "The different families of logic circuits and their electrical characteristics: ours only explains CMOS.",
    "notaEn": null
   },
   {
@@ -939,13 +943,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "El lenguaje CLIPS y la regresión logística.",
    "explicacion": "Las dos mitades de la inteligencia artificial: razonar y aprender. Primero se buscan soluciones y se escriben reglas, y después se entrena al ordenador con ejemplos.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11560&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
    "explicacionEn": "The two halves of artificial intelligence: reasoning and learning. First you look for solutions and write rules, and then you train the computer with examples.",
-   "faltaEn": null,
+   "faltaEn": "The CLIPS language and logistic regression.",
    "notaEn": null
   },
   {
@@ -971,14 +977,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "Aconseja conocer JavaScript.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "arquitectura-software"
+   ],
+   "cobertura": "parte",
+   "falta": "La programación con Node.js y ZeroMQ.",
    "explicacion": "Montar un servicio de Internet con piezas que se pasan mensajes. Se programa en JavaScript, se empaqueta en contenedores y se prepara para crecer y para resistir fallos.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11563&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
    "explicacionEn": "Setting up an Internet service with parts that pass messages to each other. You program in JavaScript, package it in containers and prepare it to grow and to withstand failures.",
-   "notaEn": "It advises knowing JavaScript.",
-   "faltaEn": null
+   "faltaEn": "Programming with Node.js and ZeroMQ.",
+   "notaEn": "It advises knowing JavaScript."
   },
   {
    "id": "11554",
@@ -1111,14 +1119,15 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "diseno-software"
+    "diseno-software",
+    "arquitectura-software"
    ],
    "cobertura": "parte",
-   "falta": "Los estilos de arquitectura, la refactorización y el diseño de pruebas unitarias.",
+   "falta": "La refactorización con detalle.",
    "explicacion": "Organizar por dentro un programa para que sea fácil cambiarlo. Se aplican los patrones clásicos, se mejora código existente y se escriben pruebas para cada pieza.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11565&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
    "explicacionEn": "Organising the inside of a program so that it is easy to change. You apply the classic patterns, improve existing code and write tests for each part.",
-   "faltaEn": "Architectural styles, refactoring and unit test design.",
+   "faltaEn": "Refactoring in detail.",
    "notaEn": null
   },
   {
@@ -1951,13 +1960,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "La teoría de la decisión, y los detalles de los transformadores y de los modelos de lenguaje.",
    "explicacion": "Cómo funcionan por dentro los modelos que escriben y conversan. Se estudia la arquitectura en la que se basan y el aprendizaje por premios y castigos.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11594&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
    "explicacionEn": "The inner workings of the models that write and converse. It studies the architecture they are based on and learning through rewards and penalties.",
-   "faltaEn": null,
+   "faltaEn": "Decision theory, and the details of transformers and language models.",
    "notaEn": null
   },
   {
@@ -2051,13 +2062,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "La teoría de la decisión con tablas y redes, y el equilibrio en los juegos.",
    "explicacion": "Elegir la técnica de inteligencia artificial que mejor encaja con un problema real. Se practica con la planificación, las restricciones, la incertidumbre y las búsquedas aproximadas.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11592&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
    "explicacionEn": "Choosing the artificial intelligence technique that best fits a real problem. You practise with planning, constraints, uncertainty and approximate searches.",
-   "faltaEn": null,
+   "faltaEn": "Decision theory with tables and networks, and equilibrium in games.",
    "notaEn": null
   },
   {
@@ -2768,14 +2781,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "Su guía da por previa Diseño y gestión de bases de datos, que es de otra rama y del mismo semestre.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "arquitectura-software"
+   ],
+   "cobertura": "parte",
+   "falta": "La integración de datos y el uso de un bus de servicios con sus herramientas.",
    "explicacion": "Conectar las aplicaciones que una empresa ha ido acumulando. Se comparan varias maneras de hacerlo, como los buses, los servicios o las colas de mensajes.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11614&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
    "explicacionEn": "Connecting the applications that a company has accumulated over time. Several ways of doing so are compared, such as buses, services or message queues.",
-   "notaEn": "Its guide gives Diseño y gestión de bases de datos as a previous subject, although it belongs to another branch and to the same semester.",
-   "faltaEn": null
+   "faltaEn": "Data integration and using a service bus with its tools.",
+   "notaEn": "Its guide gives Diseño y gestión de bases de datos as a previous subject, although it belongs to another branch and to the same semester."
   },
   {
    "id": "11615",

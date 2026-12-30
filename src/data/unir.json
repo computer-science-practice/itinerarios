@@ -180,11 +180,11 @@
     "logica"
    ],
    "cobertura": "parte",
-   "falta": "La validación con árboles semánticos y la teoría de conjuntos.",
+   "falta": "La teoría de conjuntos.",
    "explicacion": "Distinguir un argumento bueno de uno que solo lo parece. Se escriben frases con símbolos, se deduce una de otra paso a paso y se ve cómo esa misma lógica mueve los circuitos.",
    "fuente": "https://static.unir.net/guias_espana/gii07_logica_computacional.htm",
    "explicacionEn": "Telling a good argument from one that only looks like one. You write sentences with symbols, deduce one from another step by step and see how that same logic drives circuits.",
-   "faltaEn": "Validation with semantic trees and set theory.",
+   "faltaEn": "Set theory.",
    "notaEn": null
   },
   {
@@ -207,13 +207,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "fundamentos-fisicos"
+   ],
+   "cobertura": "parte",
+   "falta": "La física de aparatos concretos: los discos magnéticos, las pantallas de tubo y el acelerómetro.",
    "explicacion": "De la electricidad y el magnetismo a las piezas de un ordenador. Se resuelven circuitos y se ve qué física hay detrás de una pantalla, un disco, una memoria o una fibra óptica.",
    "fuente": "https://static.unir.net/guias_espana/gii03_fundamentos_fisicos_informatica.htm",
    "explicacionEn": "From electricity and magnetism to the parts of a computer. You solve circuits and see what physics lies behind a screen, a disk, a memory chip or an optical fibre.",
-   "faltaEn": null,
+   "faltaEn": "The physics of specific devices: magnetic disks, cathode-ray tube screens and the accelerometer.",
    "notaEn": null
   },
   {
@@ -701,13 +703,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "La planificación con PDDL, los vocabularios y los tesauros, la regresión y los sistemas de ayuda a la decisión.",
    "explicacion": "Una visión amplia de la inteligencia artificial. Hay programas que juegan, que planifican, que aprenden con ejemplos y que razonan como un experto a partir de lo que saben.",
    "fuente": "https://static.unir.net/guias_espana/gii20_inteligencia_artificial.htm",
    "explicacionEn": "A broad view of artificial intelligence. There are programs that play games, that plan, that learn from examples and that reason like an expert from what they know.",
-   "faltaEn": null,
+   "faltaEn": "Planning with PDDL, vocabularies and thesauri, regression and decision support systems.",
    "notaEn": null
   },
   {
@@ -955,13 +959,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "La limpieza y la exploración de los datos, la regresión, y las reglas de clasificación y de asociación.",
    "explicacion": "Sacar conocimiento de los datos de forma automática. Se limpian, se entrenan modelos que clasifican o predicen, se forman grupos parecidos y se comprueba si el resultado es de fiar.",
    "fuente": "https://static.unir.net/guias_espana/central_files/pdfsgii32/proggii32.pdf",
    "explicacionEn": "Extracting knowledge from data automatically. You clean the data, train models that classify or predict, form similar groups and check whether the result can be trusted.",
-   "faltaEn": null,
+   "faltaEn": "Data cleaning and exploration, regression, and classification and association rules.",
    "notaEn": null
   },
   {
@@ -986,13 +992,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: la nuestra sirve para los tipos de agente, las redes semánticas y una introducción a las ontologías.",
    "explicacion": "Dar a un programa conocimientos sobre un tema para que saque conclusiones. Se escriben de forma que las máquinas los compartan por la web y se crean sistemas que aconsejan como un experto.",
    "fuente": "https://static.unir.net/guias_espana/gii29_sistemas_inteligentes.htm",
    "explicacionEn": "Giving a program knowledge about a topic so that it can draw conclusions. The knowledge is written so that machines can share it over the web, and you create systems that give advice like an expert.",
-   "faltaEn": null,
+   "faltaEn": "Almost everything: ours is useful for the types of agent, semantic networks and an introduction to ontologies.",
    "notaEn": null
   },
   {
@@ -1017,13 +1025,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: los grupos de agentes y la percepción por ordenador. La nuestra sirve para los tipos de agente.",
    "explicacion": "Dos temas en uno. Primero, programas independientes que se hablan y se reparten el trabajo; después, cómo hacer que un ordenador reconozca lo que hay en una imagen y entienda un texto.",
    "fuente": "https://static.unir.net/guias_espana/central_files/pdfsgii33/proggii33.pdf",
    "explicacionEn": "Two topics in one. First, independent programs that talk to each other and share out the work; then, how to make a computer recognise what is in an image and understand a text.",
-   "faltaEn": null,
+   "faltaEn": "Almost everything: groups of agents and computer perception. Ours is useful for the types of agent.",
    "notaEn": null
   },
   {
@@ -1248,14 +1258,15 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "redes-computadores"
+    "redes-computadores",
+    "arquitectura-software"
    ],
    "cobertura": "parte",
-   "falta": "Casi todo: HTML, CSS, JavaScript y la programación con componentes. La nuestra sirve para HTTP y los servicios web.",
+   "falta": "Casi todo: HTML, CSS, JavaScript y la programación con componentes. Las nuestras sirven para HTTP, los servicios web y la arquitectura orientada a servicios.",
    "explicacion": "Hacer aplicaciones que se usan desde el navegador. Se aprende a dar forma a una página, a que responda al usuario y a conectarla con servicios que están en otras máquinas.",
    "fuente": "https://static.unir.net/guias_espana/gii37_desarrollo_aplicaciones_red.htm",
    "explicacionEn": "Making applications that are used from the browser. You learn to shape a page, to make it respond to the user and to connect it to services on other machines.",
-   "faltaEn": "Almost everything: HTML, CSS, JavaScript and component-based programming. Ours is useful for HTTP and web services.",
+   "faltaEn": "Almost everything: HTML, CSS, JavaScript and component-based programming. Ours are useful for HTTP, web services and service-oriented architecture.",
    "notaEn": null
   },
   {

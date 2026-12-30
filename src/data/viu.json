@@ -130,8 +130,10 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "Da por indispensables el cálculo vectorial, las matemáticas básicas y la física básica.",
-   "nuestras": [],
-   "cobertura": "ninguna",
+   "nuestras": [
+    "fundamentos-fisicos"
+   ],
+   "cobertura": "completa",
    "falta": null,
    "explicacion": "La electricidad y el magnetismo que hacen funcionar un ordenador. Va de las cargas y los campos a los circuitos de corriente continua y alterna, y acaba en los diodos y los transistores.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/02GIIN%20Guia%20Didactica_Fundamentos%20Fisicos%20de%20la%20Informatica.pdf",
@@ -864,13 +866,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "Los modelos de Markov ocultos y el algoritmo de Viterbi.",
    "explicacion": "Tres maneras de que un programa parezca inteligente: buscar entre muchas opciones, razonar con reglas y aprender de los datos. Incluye los juegos contra un rival y el razonamiento con dudas.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/24GIIN_Inteligencia%20Artificial.pdf",
    "explicacionEn": "Three ways to make a program seem intelligent: searching among many options, reasoning with rules and learning from data. It includes games against an opponent and reasoning under uncertainty.",
-   "faltaEn": null,
+   "faltaEn": "Hidden Markov models and the Viterbi algorithm.",
    "notaEn": null
   },
   {
@@ -961,14 +965,15 @@
    "nota": null,
    "nuestras": [
     "diseno-software",
-    "ingenieria-software"
+    "ingenieria-software",
+    "arquitectura-software"
    ],
    "cobertura": "parte",
-   "falta": "Los tipos y las herramientas de prueba, el mantenimiento y la integración continua.",
+   "falta": "Las herramientas de prueba y el mantenimiento.",
    "explicacion": "El camino completo de un programa, visto con más detalle que en segundo. Compara formas de organizar el trabajo, usa diagramas y patrones de arquitectura, y llega a las pruebas y las entregas continuas.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/40GIIN%20Guia%20Didactica_Desarrollo%20de%20Software.pdf",
    "explicacionEn": "The complete path of a program, seen in more detail than in second year. It compares ways of organising the work, uses diagrams and architecture patterns, and reaches testing and continuous delivery.",
-   "faltaEn": "Types of testing and testing tools, maintenance and continuous integration.",
+   "faltaEn": "Testing tools and maintenance.",
    "notaEn": null
   },
   {
@@ -1326,13 +1331,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "La robótica.",
    "explicacion": "Continúa la inteligencia artificial con problemas más parecidos a los reales. Se buscan soluciones que cumplan condiciones, se preparan planes de acción y se decide sin tener toda la información.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/59GIIN%20Guia%20Didactica_%20Tecnicas%20de%20los%20Sistemas%20Inteligentes.pdf",
    "explicacionEn": "It continues artificial intelligence with problems closer to real ones. It looks for solutions that meet conditions, prepares plans of action and makes decisions without having all the information.",
-   "faltaEn": null,
+   "faltaEn": "Robotics.",
    "notaEn": null
   },
   {
@@ -1396,13 +1403,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "Cómo se saca el conocimiento de un experto y cómo se comprueba el sistema terminado.",
    "explicacion": "Pasar lo que sabe una persona experta a un programa que pueda razonar con ello. Se aprende a preguntar, a organizar lo aprendido en ontologías y a comprobar que el resultado es fiable.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/61GIIN%20Guia%20Didactica_%20Ingenieria%20del%20Conocimiento.pdf",
    "explicacionEn": "Transferring what an expert knows to a program that can reason with it. You learn to ask, to organise what has been learnt into ontologies and to check that the result is reliable.",
-   "faltaEn": null,
+   "faltaEn": "How to draw out an expert's knowledge and how to check the finished system.",
    "notaEn": null
   },
   {
@@ -1459,13 +1468,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "Las técnicas de optimización y otros modelos gráficos.",
    "explicacion": "Programas que aprenden de los datos, con las matemáticas que lo hacen posible. Recorre las máquinas de vectores soporte, las redes neuronales, los modelos con probabilidad y el aprendizaje por premios.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/63GIIN%20Guia%20Didactica_%20Aprendizaje%20Automatico.pdf",
    "explicacionEn": "Programs that learn from data, with the mathematics that makes it possible. It covers support vector machines, neural networks, probabilistic models and learning through rewards.",
-   "faltaEn": null,
+   "faltaEn": "Optimisation techniques and other graphical models.",
    "notaEn": null
   },
   {
@@ -1697,14 +1708,15 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "redes-computadores"
+    "redes-computadores",
+    "arquitectura-software"
    ],
    "cobertura": "parte",
-   "falta": "Casi todo: los intermediarios de mensajes, la integración de datos y los microservicios. La nuestra sirve para los servicios REST.",
+   "falta": "La integración de datos y sus herramientas.",
    "explicacion": "Conseguir que programas hechos por separado trabajen juntos. Se ven los intermediarios que llevan los mensajes, los servicios web y las aplicaciones divididas en piezas pequeñas.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/36GIIN%20Guia%20Didactica_Integracion%20de%20Aplicaciones.pdf",
    "explicacionEn": "Getting programs that were built separately to work together. It covers the intermediaries that carry messages, web services and applications divided into small pieces.",
-   "faltaEn": "Almost everything: message brokers, data integration and microservices. Ours is useful for REST services.",
+   "faltaEn": "Data integration and its tools.",
    "notaEn": null
   },
   {
@@ -2055,14 +2067,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "Su guía está hecha para otra titulación y no trae código. El semestre no se puede saber.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: las redes convolucionales y las recurrentes con detalle, y cómo combinar varias fuentes de información. La nuestra sirve para empezar con las redes y su entrenamiento.",
    "explicacion": "Las redes neuronales, que aprenden ajustando poco a poco miles de números. Se estudian las que ven imágenes y las que siguen secuencias, y se programan con Python en la nube.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/Redes%20neuronales%20y%20aprendizaje%20profundo%201.pdf",
    "explicacionEn": "Neural networks, which learn by gradually adjusting thousands of numbers. It studies those that see images and those that follow sequences, and programs them with Python in the cloud.",
-   "notaEn": "Its guide was written for another degree and has no code. The semester cannot be known.",
-   "faltaEn": null
+   "faltaEn": "Almost everything: convolutional and recurrent networks in detail, and how to combine several sources of information. Ours is useful for getting started with networks and how they are trained.",
+   "notaEn": "Its guide was written for another degree and has no code. The semester cannot be known."
   },
   {
    "id": "PS",

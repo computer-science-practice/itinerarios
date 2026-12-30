@@ -294,8 +294,10 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
+   "nuestras": [
+    "fundamentos-fisicos"
+   ],
+   "cobertura": "completa",
    "falta": null,
    "explicacion": "La física que hay detrás de los aparatos: campos eléctricos y magnéticos, circuitos y ondas. Termina con los semiconductores, el material del que están hechos los chips.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-ingenieria-de-computadores/2040004",
@@ -630,13 +632,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "El tratamiento de textos con detalle.",
    "explicacion": "Las técnicas que hacen que un programa aprenda, planifique o entienda un texto. Dedica bastante espacio a las redes neuronales y al aprendizaje a base de premios.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-ingenieria-de-computadores/2040019",
    "explicacionEn": "The techniques that make a program learn, plan or understand a text. It devotes considerable space to neural networks and to learning through rewards.",
-   "faltaEn": null,
+   "faltaEn": "Text processing in detail.",
    "notaEn": null
   },
   {
@@ -777,13 +781,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "arquitectura-software"
+   ],
+   "cobertura": "parte",
+   "falta": "La programación con herramientas concretas. La nuestra sirve para el diseño y las pruebas.",
    "explicacion": "Programar aplicaciones cuyas partes están en ordenadores distintos. Se decide cómo repartirlas, se prueban y se comparan las tecnologías que ayudan a construirlas.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-ingenieria-de-computadores/2040023",
    "explicacionEn": "Programming applications whose parts are on different computers. You decide how to distribute them, test them and compare the technologies that help to build them.",
-   "faltaEn": null,
+   "faltaEn": "Programming with specific tools. Ours is useful for design and testing.",
    "notaEn": null
   },
   {

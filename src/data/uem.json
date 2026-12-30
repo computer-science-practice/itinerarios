@@ -290,13 +290,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "fundamentos-fisicos"
+   ],
+   "cobertura": "parte",
+   "falta": "La mecánica y el calor: el movimiento, las fuerzas y las leyes de la termodinámica.",
    "explicacion": "Un recorrido por la física general: movimiento, electricidad, magnetismo, luz y calor. La parte más larga es la eléctrica, que es la que después se usa en los circuitos.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004109.pdf",
    "explicacionEn": "A tour of general physics: motion, electricity, magnetism, light and heat. The longest part is the electrical one, which is the one later used in circuits.",
-   "faltaEn": null,
+   "faltaEn": "Mechanics and heat: motion, forces and the laws of thermodynamics.",
    "notaEn": null
   },
   {
@@ -475,13 +477,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "fundamentos-fisicos"
+   ],
+   "cobertura": "parte",
+   "falta": "El transistor bipolar, los amplificadores operacionales y las familias lógicas que no son CMOS.",
    "explicacion": "Calcular corrientes, tensiones y potencias en circuitos, tanto de corriente continua como alterna. Después se estudian los diodos, los transistores y las piezas que trabajan con la luz.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004205.pdf",
    "explicacionEn": "Calculating currents, voltages and power in circuits, both direct and alternating current. It then studies diodes, transistors and the components that work with light.",
-   "faltaEn": null,
+   "faltaEn": "The bipolar transistor, operational amplifiers and logic families other than CMOS.",
    "notaEn": null
   },
   {
@@ -696,13 +700,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "Los almacenes de datos, la minería de datos y la visión artificial.",
    "explicacion": "Una visión amplia de la inteligencia artificial: buscar soluciones, jugar, razonar con dudas y aprender de los datos. Reserva un bloque a sus efectos en las personas y a las normas éticas.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004302.pdf",
    "explicacionEn": "A broad view of artificial intelligence: finding solutions, playing games, reasoning under uncertainty and learning from data. It sets aside a block for its effects on people and ethical rules.",
-   "faltaEn": null,
+   "faltaEn": "Data warehouses, data mining and computer vision.",
    "notaEn": null
   },
   {
@@ -812,13 +818,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: los grupos de agentes, la inteligencia de negocio, los buscadores y el tratamiento de textos. La nuestra sirve para los tipos de agente.",
    "explicacion": "Programas que actúan por su cuenta, buscan información y recomiendan. Se estudian grupos de programas que cooperan, los buscadores y cómo sacar datos de páginas web y de textos.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004306.pdf",
    "explicacionEn": "Programs that act on their own, look for information and make recommendations. It studies groups of programs that cooperate, search engines and how to extract data from web pages and texts.",
-   "faltaEn": null,
+   "faltaEn": "Almost everything: groups of agents, business intelligence, search engines and text processing. Ours is useful for the types of agent.",
    "notaEn": null
   },
   {

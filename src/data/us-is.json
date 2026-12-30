@@ -137,8 +137,10 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
+   "nuestras": [
+    "fundamentos-fisicos"
+   ],
+   "cobertura": "completa",
    "falta": null,
    "explicacion": "La física que hay detrás de los aparatos: campos eléctricos y magnéticos, circuitos y ondas. Termina con los semiconductores, el material del que están hechos los chips.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-ingenieria-del-software/2050004",
@@ -392,11 +394,11 @@
     "logica"
    ],
    "cobertura": "parte",
-   "falta": "Los tableros semánticos, los algoritmos de búsqueda de modelos y los modelos de Herbrand.",
+   "falta": "Los algoritmos de búsqueda de modelos y los modelos de Herbrand.",
    "explicacion": "Representar conocimientos con fórmulas y conseguir que una máquina saque conclusiones de ellas. Se estudian varios métodos para decidir si un razonamiento es correcto.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-ingenieria-del-software/2050012",
    "explicacionEn": "Representing knowledge with formulas and getting a machine to draw conclusions from them. It studies several methods for deciding whether an argument is correct.",
-   "faltaEn": "Semantic tableaux, model search algorithms and Herbrand models.",
+   "faltaEn": "Model search algorithms and Herbrand models.",
    "notaEn": null
   },
   {
@@ -510,14 +512,15 @@
    "nota": null,
    "nuestras": [
     "diseno-software",
-    "redes-computadores"
+    "redes-computadores",
+    "arquitectura-software"
    ],
    "cobertura": "parte",
-   "falta": "Cómo se documenta una arquitectura y los estilos distintos de las capas.",
+   "falta": "La programación de integraciones con otros servicios, que es su parte práctica.",
    "explicacion": "Decidir las piezas grandes de un programa y cómo conectarlo con otros por Internet. La práctica consiste en diseñar y programar servicios web que otros puedan usar.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-ingenieria-del-software/2050016",
    "explicacionEn": "Deciding on the large parts of a program and how to connect it with others over the Internet. The practical work consists of designing and programming web services that others can use.",
-   "faltaEn": "How an architecture is documented, and styles other than layers.",
+   "faltaEn": "Programming integrations with other services, which is its practical part.",
    "notaEn": null
   },
   {
@@ -604,14 +607,15 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "diseno-software"
+    "diseno-software",
+    "arquitectura-software"
    ],
    "cobertura": "parte",
-   "falta": "La programación de la aplicación web y las pruebas avanzadas.",
+   "falta": "La programación de la aplicación web y las técnicas avanzadas de prueba.",
    "explicacion": "Diseñar una aplicación web por partes: lo que se ve, lo que decide y lo que guarda los datos. A la vez se aprende a probar cada pieza para que no se escapen los fallos.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-ingenieria-del-software/2050048",
    "explicacionEn": "Designing a web application in parts: what is seen, what decides and what stores the data. At the same time you learn to test each part so that no faults slip through.",
-   "faltaEn": "Programming the web application and advanced testing.",
+   "faltaEn": "Programming the web application and advanced testing techniques.",
    "notaEn": null
   },
   {
@@ -815,13 +819,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "inteligencia-artificial"
+   ],
+   "cobertura": "parte",
+   "falta": "El tratamiento de textos con detalle.",
    "explicacion": "Las técnicas que hacen que un programa aprenda, planifique o entienda un texto. Dedica bastante espacio a las redes neuronales y al aprendizaje a base de premios.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-ingenieria-del-software/2050024",
    "explicacionEn": "The techniques that make a program learn, plan or understand a text. It devotes considerable space to neural networks and to learning through rewards.",
-   "faltaEn": null,
+   "faltaEn": "Text processing in detail.",
    "notaEn": null
   },
   {
@@ -1054,13 +1060,15 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "arquitectura-software"
+   ],
+   "cobertura": "parte",
+   "falta": "La gestión del código fuente y de los cambios, y la evolución de un programa. La nuestra sirve para la integración y la entrega continuas.",
    "explicacion": "Cambiar un programa que ya usa mucha gente sin estropearlo. Se controla cada versión del código y se automatizan las pruebas, la construcción y la entrega.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-ingenieria-del-software/2050032",
    "explicacionEn": "Changing a program that many people already use without breaking it. Every version of the code is controlled, and testing, building and delivery are automated.",
-   "faltaEn": null,
+   "faltaEn": "Managing source code and changes, and how a program evolves. Ours is useful for continuous integration and delivery.",
    "notaEn": null
   },
   {
