@@ -106,6 +106,7 @@
    "falta": null,
    "explicacion": "Resumir datos con números y gráficos, calcular probabilidades y sacar conclusiones de una muestra. Termina con los contrastes, que sirven para decidir si una diferencia es real o casualidad.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/01GIIN%20Guia%20Didactica_Estadistica%20%281%29.pdf",
+   "paraQue": [],
    "explicacionEn": "Summarising data with numbers and charts, working out probabilities and drawing conclusions from a sample. It ends with hypothesis tests, which help to decide whether a difference is real or due to chance.",
    "faltaEn": null,
    "notaEn": null
@@ -137,6 +138,7 @@
    "falta": null,
    "explicacion": "La electricidad y el magnetismo que hacen funcionar un ordenador. Va de las cargas y los campos a los circuitos de corriente continua y alterna, y acaba en los diodos y los transistores.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/02GIIN%20Guia%20Didactica_Fundamentos%20Fisicos%20de%20la%20Informatica.pdf",
+   "paraQue": [],
    "explicacionEn": "The electricity and magnetism that make a computer work. It goes from charges and fields to direct and alternating current circuits, and ends with diodes and transistors.",
    "notaEn": "It treats vector calculus, basic mathematics and basic physics as essential.",
    "faltaEn": null
@@ -168,6 +170,7 @@
    "falta": "La derivación numérica y la interpolación.",
    "explicacion": "Funciones de una variable: límites, derivadas e integrales, con sus áreas y volúmenes. La segunda mitad enseña a obtener esos resultados de forma aproximada con un ordenador.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/03GIIN%20Guia%20Didactica_Calculo_0.pdf",
+   "paraQue": [],
    "explicacionEn": "Functions of one variable: limits, derivatives and integrals, with their areas and volumes. The second half teaches how to obtain those results approximately with a computer.",
    "faltaEn": "Numerical differentiation and interpolation.",
    "notaEn": "It treats vector calculus, basic mathematics and basic physics as essential."
@@ -199,6 +202,7 @@
    "falta": "El lenguaje Python, con sus tuplas, listas y diccionarios: la nuestra usa C.",
    "explicacion": "La primera asignatura de programación, con Python. Empieza por las variables, las decisiones y las repeticiones, y sigue con las funciones y con las listas y los diccionarios para guardar muchos datos.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/04GIIN%20Guia%20Didactica_Fundamentos%20de%20Programacion.pdf",
+   "paraQue": [],
    "explicacionEn": "The first programming subject, using Python. It starts with variables, decisions and repetition, and continues with functions and with lists and dictionaries for storing many pieces of data.",
    "faltaEn": "The Python language, with its tuples, lists and dictionaries: ours uses C.",
    "notaEn": null
@@ -230,6 +234,7 @@
    "falta": "Los modos de direccionamiento.",
    "explicacion": "Cómo se representa la información con ceros y unos y cómo se construyen los circuitos que la manejan. Al final aparecen las primeras instrucciones en ensamblador, el lenguaje más cercano a la máquina.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/05GIIN%20Guia%20Didactica_Fundamentos%20de%20Computadores.pdf",
+   "paraQue": [],
    "explicacionEn": "How information is represented with zeros and ones and how the circuits that handle it are built. At the end come the first instructions in assembly, the language closest to the machine.",
    "faltaEn": "Addressing modes.",
    "notaEn": null
@@ -262,6 +267,16 @@
    "falta": "Las operaciones con conjuntos, las relaciones con detalle, la aritmética modular y los cuerpos finitos.",
    "explicacion": "Dos partes distintas: conjuntos, recuentos y números enteros por un lado, y matrices, sistemas de ecuaciones y espacios vectoriales por otro. Son la base de los gráficos, la criptografía y los datos.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/06GIIN%20Guia%20Didactica_Algebra.pdf",
+   "paraQue": [
+    {
+     "es": "las matrices, los sistemas de ecuaciones y los espacios vectoriales",
+     "en": "matrices, systems of equations and vector spaces"
+    },
+    {
+     "es": "las relaciones, las funciones y las técnicas de contar, en el tema 1",
+     "en": "relations, functions and counting techniques, in topic 1"
+    }
+   ],
    "explicacionEn": "Two different parts: sets, counting and whole numbers on one side, and matrices, systems of equations and vector spaces on the other. They are the basis of graphics, cryptography and data.",
    "faltaEn": "Set operations, relations in detail, modular arithmetic and finite fields.",
    "notaEn": null
@@ -297,6 +312,28 @@
    "falta": null,
    "explicacion": "Razonar con reglas exactas, primero con frases enteras y después con \"todos\" y \"alguno\". Añade las demostraciones por inducción y los grafos, que son puntos unidos por líneas.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/07GIIN%20Guia%20Didactica_Logica%20y%20Matematicas%20Discretas.pdf",
+   "paraQue": [
+    {
+     "es": "las proposiciones, los predicados y la deducción",
+     "en": "propositions, predicates and deduction"
+    },
+    {
+     "es": "los grafos y los árboles",
+     "en": "graphs and trees"
+    },
+    {
+     "es": "el álgebra de Boole, en el tema 7",
+     "en": "Boolean algebra, in topic 7"
+    },
+    {
+     "es": "la demostración por inducción, en el tema 1",
+     "en": "proof by induction, in topic 1"
+    },
+    {
+     "es": "las recurrencias, en el tema 16",
+     "en": "recurrences, in topic 16"
+    }
+   ],
    "explicacionEn": "Reasoning with exact rules, first with whole sentences and then with \"all\" and \"some\". It adds proofs by induction and graphs, which are points joined by lines.",
    "faltaEn": null,
    "notaEn": null
@@ -324,7 +361,6 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "fundamentos-programacion",
     "fundamentos-programacion-2",
     "programacion-orientada-objetos"
    ],
@@ -332,6 +368,16 @@
    "falta": "Los archivos, las herramientas de depuración y el proyecto en Python. Las nuestras usan C y Java.",
    "explicacion": "Pasar de programas cortos a programas ordenados que otros puedan entender y cambiar. Trata la memoria, los módulos, los errores, los archivos y las pruebas, y termina con un proyecto en Python.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/08GIIN%20Guia%20Didactica_Metodologia%20de%20Programacion.pdf",
+   "paraQue": [
+    {
+     "es": "la memoria y los módulos, en C",
+     "en": "memory and modules, in C"
+    },
+    {
+     "es": "los errores y las pruebas, en Java, en los temas 12 y 13",
+     "en": "errors and testing, in Java, in topics 12 and 13"
+    }
+   ],
    "explicacionEn": "Moving from short programs to well-organised ones that others can understand and change. It covers memory, modules, errors, files and testing, and ends with a project in Python.",
    "faltaEn": "Files, debugging tools and the project in Python. Ours use C and Java.",
    "notaEn": null
@@ -357,13 +403,13 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "organizaciones",
-    "creacion-empresas"
+    "organizaciones"
    ],
    "cobertura": "parte",
    "falta": "El sector tecnológico y los programas con los que las empresas gestionan su información.",
    "explicacion": "Qué tipos de empresa hay, cómo deciden su estrategia y cómo llevan a las personas que trabajan en ellas. Se practica con casos de empresas reales y se dedica un apartado al sector tecnológico.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/09GIIN%20Guia%20Didactica_Organizacion%20y%20Gestion%20de%20Empresas_1.pdf",
+   "paraQue": [],
    "explicacionEn": "What types of company there are, how they decide their strategy and how they manage the people who work in them. It is practised with real company cases, and one section is devoted to the technology sector.",
    "faltaEn": "The technology sector and the software companies use to manage their information.",
    "notaEn": null
@@ -403,6 +449,7 @@
    "falta": null,
    "explicacion": "Las piezas de un ordenador vistas por capas, desde las puertas lógicas hasta el conjunto. Se estudian los circuitos que calculan, los que recuerdan y cómo pasan los datos de un registro a otro.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/10GIIN%20Guia%20Didactica_Tecnologia%20y%20Organizacion%20de%20Computadores_0.pdf",
+   "paraQue": [],
    "explicacionEn": "The parts of a computer seen in layers, from logic gates to the whole machine. It studies the circuits that calculate, those that remember and how data moves from one register to another.",
    "faltaEn": null,
    "notaEn": null
@@ -432,6 +479,7 @@
    "falta": null,
    "explicacion": "El programa que reparte los recursos del ordenador entre todos los demás. Se ve cómo se turnan los procesos, cómo se aprovecha la memoria y cómo se organizan los archivos.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/09GBIF_Sistemas%20Operativos.pdf",
+   "paraQue": [],
    "explicacionEn": "The program that shares out the computer's resources among all the others. It covers how processes take turns, how memory is put to good use and how files are organised.",
    "notaEn": "The linked guide belongs to the degree in Bioinformatics, which places it in first year; here it is in second year, following the order of the curriculum.",
    "faltaEn": null
@@ -467,6 +515,7 @@
    "falta": "Casi todo: los procedimientos en ensamblador, la memoria caché y la virtual, los discos, las interrupciones, los buses y la segmentación. La nuestra sirve para el procesador y para empezar con el ensamblador.",
    "explicacion": "El ordenador visto desde sus instrucciones: cuáles entiende, cómo se programa en ensamblador y qué ocurre dentro al ejecutarlas. También la memoria, los buses y la conexión con el exterior.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/12GIIN%20Guia%20Didactica_Estructura%20de%20Computadores.pdf",
+   "paraQue": [],
    "explicacionEn": "The computer seen from its instructions: which ones it understands, how to program it in assembly and what happens inside when they run. It also covers memory, buses and the connection with the outside.",
    "faltaEn": "Almost everything: procedures in assembly, cache and virtual memory, disks, interrupts, buses and pipelining. Ours is useful for the processor and for getting started with assembly.",
    "notaEn": null
@@ -498,6 +547,7 @@
    "falta": "Casi todo: los autómatas, las expresiones regulares, las gramáticas y las máquinas de Turing. La nuestra sirve para los problemas indecidibles y la NP-completitud.",
    "explicacion": "Máquinas imaginarias que leen símbolos y siguen reglas, y los lenguajes que cada una es capaz de reconocer. Sirven para buscar textos, entender un programa y saber qué problemas no tienen solución.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/13GIIN%20Guia%20Didactica_Teoria%20de%20Automatas%20y%20Lenguajes%20Formales_0.pdf",
+   "paraQue": [],
    "explicacionEn": "Imaginary machines that read symbols and follow rules, and the languages each one can recognise. They are used to search text, to understand a program and to know which problems have no solution.",
    "faltaEn": "Almost everything: automata, regular expressions, grammars and Turing machines. Ours is useful for undecidable problems and NP-completeness.",
    "notaEn": null
@@ -533,6 +583,7 @@
    "falta": null,
    "explicacion": "Diseñar pantallas que las personas entiendan a la primera. Se estudia cómo percibe y se equivoca quien las usa, cómo se programan y cómo se evalúa si son cómodas y accesibles.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/14GIIN%20Guia%20Didactica_Interfaces%20Usuario-Computador.pdf",
+   "paraQue": [],
    "explicacionEn": "Designing screens that people understand straight away. It studies how users perceive and make mistakes, how screens are programmed and how to assess whether they are comfortable and accessible.",
    "faltaEn": null,
    "notaEn": null
@@ -569,6 +620,20 @@
    "falta": "Los montículos, los árboles binarios de búsqueda, los conjuntos disjuntos y las tablas de dispersión por dentro.",
    "explicacion": "Elegir la mejor forma de guardar los datos según lo que se quiera hacer con ellos: listas, árboles, tablas de dispersión o grafos. Se programa en Java y se compara el coste de cada opción.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/15GIIN%20Guia%20Didactica_Estructura%20de%20Datos%20y%20Algoritmos.pdf",
+   "paraQue": [
+    {
+     "es": "los objetos en Java",
+     "en": "objects in Java"
+    },
+    {
+     "es": "el coste, la recursividad y las listas",
+     "en": "cost, recursion and lists"
+    },
+    {
+     "es": "los árboles y los grafos",
+     "en": "trees and graphs"
+    }
+   ],
    "explicacionEn": "Choosing the best way to store data depending on what you want to do with it: lists, trees, hash tables or graphs. Programs are written in Java and the cost of each option is compared.",
    "faltaEn": "Heaps, binary search trees, disjoint sets and the inner workings of hash tables.",
    "notaEn": null
@@ -594,13 +659,23 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "bases-datos",
-    "diseno-bases-datos"
+    "diseno-bases-datos",
+    "bases-datos"
    ],
    "cobertura": "completa",
    "falta": null,
    "explicacion": "Diseñar una base de datos a partir de un problema y consultarla con SQL. Incluye lo que hace el sistema por debajo: atender a muchos a la vez, recuperarse de un fallo y controlar quién entra.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/16GIIN%20Guia%20Didactica_Bases%20de%20Datos.pdf",
+   "paraQue": [
+    {
+     "es": "el diseño, del diagrama a las tablas",
+     "en": "design, from the diagram to the tables"
+    },
+    {
+     "es": "las consultas y la programación en SQL",
+     "en": "queries and programming in SQL"
+    }
+   ],
    "explicacionEn": "Designing a database from a problem and querying it with SQL. It includes what the system does underneath: serving many people at once, recovering from a failure and controlling who gets in.",
    "faltaEn": null,
    "notaEn": null
@@ -629,13 +704,13 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "redes-computadores",
-    "seguridad-redes"
+    "redes-computadores"
    ],
    "cobertura": "parte",
    "falta": "La capa de enlace con detalle y la monitorización con SNMP.",
    "explicacion": "Cómo viaja un mensaje por Internet y qué hace cada capa por el camino. Se programan aplicaciones que se comunican por la red y se dan los primeros pasos en seguridad y vigilancia.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/17GIIN%20Guia%20Didactica_Fundamentos%20de%20Redes.pdf",
+   "paraQue": [],
    "explicacionEn": "How a message travels across the Internet and what each layer does along the way. You program applications that communicate over the network and take the first steps in security and monitoring.",
    "faltaEn": "The link layer in detail and monitoring with SNMP.",
    "notaEn": null
@@ -671,6 +746,16 @@
    "falta": "La planificación con detalle, los tipos de pruebas y el mantenimiento.",
    "explicacion": "Las etapas de un programa profesional, desde lo que pide el cliente hasta su mantenimiento. Da una visión general de los requisitos, el diseño, la planificación y las pruebas.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/18GIIN%20Guia%20Didactica_Fundamentos%20de%20Ingenieria%20de%20Software.pdf",
+   "paraQue": [
+    {
+     "es": "las etapas, los requisitos y los diagramas",
+     "en": "the stages, requirements and diagrams"
+    },
+    {
+     "es": "el diseño y los patrones",
+     "en": "design and patterns"
+    }
+   ],
    "explicacionEn": "The stages of a professional program, from what the client asks for to its maintenance. It gives an overview of requirements, design, planning and testing.",
    "faltaEn": "Planning in detail, types of testing and maintenance.",
    "notaEn": null
@@ -707,6 +792,7 @@
    "falta": "Casi todo: los procesos, los hilos, los semáforos, los monitores y las tuberías. La nuestra sirve para los sockets y la invocación remota.",
    "explicacion": "Programas que hacen varias cosas a la vez, en un mismo ordenador o repartidas entre varios. Lo difícil es que no se estorben al compartir datos, y se practica con C, Java y Unix.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/19GIIN%20Guia%20Didactica_Sistemas%20Concurrentes%20y%20Distribuidos.pdf",
+   "paraQue": [],
    "explicacionEn": "Programs that do several things at once, on a single computer or spread across several. The hard part is keeping them from getting in each other's way when sharing data; it is practised with C, Java and Unix.",
    "faltaEn": "Almost everything: processes, threads, semaphores, monitors and pipes. Ours is useful for sockets and remote invocation.",
    "notaEn": null
@@ -736,6 +822,7 @@
    "falta": null,
    "explicacion": "Los problemas morales y legales de trabajar con tecnología. Trata la privacidad, los derechos de autor, los delitos informáticos y la responsabilidad de quien construye los programas.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/20GIIN%20Guia%20Didactica_Etica%20legislacion%20y%20profesion.pdf",
+   "paraQue": [],
    "explicacionEn": "The moral and legal problems of working with technology. It covers privacy, copyright, computer crime and the responsibility of those who build programs.",
    "faltaEn": null,
    "notaEn": null
@@ -766,13 +853,22 @@
    "nota": null,
    "nuestras": [
     "programacion-orientada-objetos",
-    "ingenieria-software",
     "diseno-software"
    ],
    "cobertura": "parte",
    "falta": "La depuración, la documentación del código y los conceptos básicos del diseño de interfaces.",
    "explicacion": "Hacer una aplicación completa en Java, del dibujo de las clases al código. Se separa la pantalla, la lógica y los datos en capas, y se aprende a encontrar fallos y a documentar lo hecho.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/21GIIN%20Guia%20Didactica_Proyectos%20de%20Programacion.pdf",
+   "paraQue": [
+    {
+     "es": "los objetos en Java",
+     "en": "objects in Java"
+    },
+    {
+     "es": "las capas y los patrones",
+     "en": "layers and patterns"
+    }
+   ],
    "explicacionEn": "Building a complete application in Java, from the class diagram to the code. Screen, logic and data are separated into layers, and you learn to find faults and to document your work.",
    "faltaEn": "Debugging, code documentation and the basic concepts of interface design.",
    "notaEn": null
@@ -802,6 +898,7 @@
    "falta": null,
    "explicacion": "Qué hace que un ordenador sea más rápido que otro y cómo se mide. Repasa el ensamblador, las memorias y las instrucciones, y explica cómo se empieza una antes de acabar la anterior.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/22GIIN_Arquitectura_de_Computadores.pdf",
+   "paraQue": [],
    "explicacionEn": "What makes one computer faster than another and how it is measured. It reviews assembly, memory and instructions, and explains how one instruction is started before the previous one has finished.",
    "faltaEn": null,
    "notaEn": null
@@ -838,6 +935,7 @@
    "falta": null,
    "explicacion": "Repartir un cálculo entre muchos procesadores para acabar antes. Se aprende a dividir el trabajo, a medir cuánto se gana de verdad y a programarlo con MPI y OpenMP.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/23GIIN_Paralelismo.pdf",
+   "paraQue": [],
    "explicacionEn": "Sharing a calculation among many processors in order to finish sooner. You learn to divide the work, to measure how much is really gained and to program it with MPI and OpenMP.",
    "faltaEn": null,
    "notaEn": null
@@ -873,6 +971,7 @@
    "falta": "Los modelos de Markov ocultos y el algoritmo de Viterbi.",
    "explicacion": "Tres maneras de que un programa parezca inteligente: buscar entre muchas opciones, razonar con reglas y aprender de los datos. Incluye los juegos contra un rival y el razonamiento con dudas.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/24GIIN_Inteligencia%20Artificial.pdf",
+   "paraQue": [],
    "explicacionEn": "Three ways to make a program seem intelligent: searching among many options, reasoning with rules and learning from data. It includes games against an opponent and reasoning under uncertainty.",
    "faltaEn": "Hidden Markov models and the Viterbi algorithm.",
    "notaEn": null
@@ -898,13 +997,13 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "diseno-bases-datos",
-    "bases-datos"
+    "diseno-bases-datos"
    ],
    "cobertura": "parte",
    "falta": "Qué es un sistema de información y cómo se planifica y se implanta.",
    "explicacion": "Los sistemas que guardan y mueven la información de una organización. La mayor parte se dedica a diseñar la base de datos y el final, a poner el sistema en marcha y formar a quien lo usará.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/25GIIN%20-%20Disen%CC%83o%20y%20Desarrollo%20de%20Sistemas%20de%20Informacion.pdf",
+   "paraQue": [],
    "explicacionEn": "The systems that store and move an organisation's information. Most of it is devoted to designing the database, and the end to putting the system into operation and training those who will use it.",
    "faltaEn": "What an information system is and how it is planned and put into operation.",
    "notaEn": null
@@ -934,6 +1033,7 @@
    "falta": null,
    "explicacion": "Un proyecto original e individual en el que se aplica lo aprendido en el grado. El tema es libre dentro de la informática, y al final se defiende.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/84GIIN%20Guia%20Didactica_Trabajo%20Fin%20de%20Grado.pdf",
+   "paraQue": [],
    "explicacionEn": "An original, individual project that applies what has been learnt in the degree. The topic is free within computing, and it is defended at the end.",
    "notaEn": "All the other subjects must be passed or in progress, and all must be passed in order to defend it.",
    "faltaEn": null
@@ -964,7 +1064,6 @@
    ],
    "nota": null,
    "nuestras": [
-    "diseno-software",
     "ingenieria-software",
     "arquitectura-software"
    ],
@@ -972,6 +1071,16 @@
    "falta": "Las herramientas de prueba y el mantenimiento.",
    "explicacion": "El camino completo de un programa, visto con más detalle que en segundo. Compara formas de organizar el trabajo, usa diagramas y patrones de arquitectura, y llega a las pruebas y las entregas continuas.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/40GIIN%20Guia%20Didactica_Desarrollo%20de%20Software.pdf",
+   "paraQue": [
+    {
+     "es": "los métodos de trabajo, los requisitos y los diagramas",
+     "en": "working methods, requirements and diagrams"
+    },
+    {
+     "es": "la arquitectura, las pruebas y la integración continua",
+     "en": "architecture, testing and continuous integration"
+    }
+   ],
    "explicacionEn": "The complete path of a program, seen in more detail than in second year. It compares ways of organising the work, uses diagrams and architecture patterns, and reaches testing and continuous delivery.",
    "faltaEn": "Testing tools and maintenance.",
    "notaEn": null
@@ -1008,6 +1117,7 @@
    "falta": "Casi todo: la planificación estratégica, la estimación y los riesgos. La nuestra sirve para Scrum y los métodos de desarrollo.",
    "explicacion": "Llevar un proyecto de software: decidir qué se hace, cuánto costará y cuánto tardará. Se trabaja con métodos con plan previo y con Scrum, y se aprende a prever lo que puede salir mal.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/41GIIN%20Guia%20Didactica_Gestion%20de%20Proyectos%20de%20Software.pdf",
+   "paraQue": [],
    "explicacionEn": "Running a software project: deciding what is to be done, what it will cost and how long it will take. It works with plan-based methods and with Scrum, and teaches how to anticipate what may go wrong.",
    "faltaEn": "Almost everything: strategic planning, estimation and risks. Ours is useful for Scrum and development methods.",
    "notaEn": null
@@ -1039,6 +1149,7 @@
    "falta": null,
    "explicacion": "Qué quiere decir que un programa, o la forma de hacerlo, es de calidad, y cómo se mide. Se estudian las normas y los modelos que usan las empresas, y también cómo escribir código limpio.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/42GIIN%20Guia%20Didactica_Calidad%20de%20Software_0.pdf",
+   "paraQue": [],
    "explicacionEn": "What it means for a program, or the way it is made, to be of good quality, and how that is measured. It studies the standards and models companies use, and also how to write clean code.",
    "faltaEn": null,
    "notaEn": null
@@ -1070,6 +1181,7 @@
    "falta": null,
    "explicacion": "La vida de un programa después de entregarlo: corregir fallos, adaptarlo y mejorarlo sin romperlo. Se usan el control de versiones y el seguimiento de errores, y se aprende a entender código ajeno.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/43GIIN%20Guia%20Didactica_Manteniemiento%20y%20Evoluci%C3%B3n%20del%20Software.pdf",
+   "paraQue": [],
    "explicacionEn": "The life of a program after delivery: fixing faults, adapting it and improving it without breaking it. It uses version control and bug tracking, and teaches how to understand other people's code.",
    "faltaEn": null,
    "notaEn": null
@@ -1106,6 +1218,7 @@
    "falta": "La negociación, la validación, la gestión de los cambios y las herramientas para llevar los requisitos.",
    "explicacion": "Averiguar qué necesita de verdad quien encarga un programa y dejarlo escrito sin dudas. Sigue todo el recorrido: preguntar, negociar, redactar, comprobar y controlar los cambios.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/44GIIN%20Guia%20Didactica_Ingenieria%20de%20Requisitos.pdf",
+   "paraQue": [],
    "explicacionEn": "Finding out what the person commissioning a program really needs and writing it down without ambiguity. It follows the whole process: asking, negotiating, writing, checking and controlling changes.",
    "faltaEn": "Negotiation, validation, change management and requirements tools.",
    "notaEn": null
@@ -1139,6 +1252,7 @@
    "falta": "Casi todo: los sistemas de información, su integración y la programación web. La nuestra sirve para los diagramas UML.",
    "explicacion": "Páginas web que son, en realidad, el sistema de información de una empresa. Une el estudio del negocio, las bases de datos, los buscadores y los programas de los dos lados: el servidor y la pantalla.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/45GIIN%20Guia%20Didactica_Sistemas%20de%20Informaci%C3%B3n%20WEB.pdf",
+   "paraQue": [],
    "explicacionEn": "Websites that are really a company's information system. It brings together the study of the business, databases, search engines and the programs on both sides: the server and the screen.",
    "faltaEn": "Almost everything: information systems, their integration and web programming. Ours is useful for UML diagrams.",
    "notaEn": null
@@ -1170,6 +1284,7 @@
    "falta": null,
    "explicacion": "Pensar cómo se relacionan las personas con un programa antes de dibujar sus pantallas. Trata estilos, guías de diseño y herramientas, y distingue entre que algo sea fácil de usar y que sea accesible.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/46GIIN%20Guia%20Didactica_Diseno%20de%20Interfaces%20para%20Software.pdf",
+   "paraQue": [],
    "explicacionEn": "Thinking about how people interact with a program before drawing its screens. It covers styles, design guidelines and tools, and distinguishes between something being easy to use and being accessible.",
    "faltaEn": null,
    "notaEn": null
@@ -1201,6 +1316,7 @@
    "falta": null,
    "explicacion": "Un proyecto que recorre todo lo aprendido en la mención: se plantea, se modela, se planifica y se construye. Tiene dos entregas grandes, la fase inicial y la final.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/47GIIN%20Guia%20Didactica_%20Proyecto%20de%20Ingenieria%20del%20Software_0.pdf",
+   "paraQue": [],
    "explicacionEn": "A project that covers everything learnt in the specialisation: it is proposed, modelled, planned and built. It has two large deliverables, the initial phase and the final one.",
    "faltaEn": null,
    "notaEn": null
@@ -1234,6 +1350,7 @@
    "falta": "Casi todo: los autómatas, los lenguajes formales y las máquinas de Turing. La nuestra sirve para los problemas indecidibles y la NP-completitud.",
    "explicacion": "Hasta dónde puede llegar un ordenador, por potente que sea. Con autómatas y máquinas de Turing se demuestra que hay problemas sin solución y otros que tardarían demasiado.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/56GIIN%20Guia%20Didactica_%20Teoria%20de%20la%20Computacion.pdf",
+   "paraQue": [],
    "explicacionEn": "How far a computer can go, however powerful it is. Using automata and Turing machines, it proves that some problems have no solution and others would take too long.",
    "faltaEn": "Almost everything: automata, formal languages and Turing machines. Ours is useful for undecidable problems and NP-completeness.",
    "notaEn": null
@@ -1269,6 +1386,7 @@
    "falta": null,
    "explicacion": "Cómo se traduce un programa a instrucciones que la máquina pueda ejecutar. Se sigue cada paso: reconocer las palabras, la estructura y el significado, y generar un código eficiente.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/57GIIN%20Guia%20Didactica_Lenguajes%20de%20Programaci%C3%B3n%20y%20Procesadores%20del%20Lenguaje.pdf",
+   "paraQue": [],
    "explicacionEn": "How a program is translated into instructions the machine can run. It follows each step: recognising the words, the structure and the meaning, and generating efficient code.",
    "faltaEn": null,
    "notaEn": null
@@ -1303,6 +1421,7 @@
    "falta": null,
    "explicacion": "Métodos para diseñar algoritmos y comparar cuánto tardan, según la presentación de la asignatura. La idea es que la calidad de un programa depende mucho del algoritmo que se elige.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/58GIIN%20Guia%20Didactica_Estrategias%20Algoritmicas.pdf",
+   "paraQue": [],
    "explicacionEn": "Methods for designing algorithms and comparing how long they take, according to the subject's introduction. The idea is that the quality of a program depends greatly on the algorithm chosen.",
    "notaEn": "The syllabus in its guide repeats that of language processors: it seems to be a mistake by the university, so it could not be compared.",
    "faltaEn": null
@@ -1338,6 +1457,7 @@
    "falta": "La robótica.",
    "explicacion": "Continúa la inteligencia artificial con problemas más parecidos a los reales. Se buscan soluciones que cumplan condiciones, se preparan planes de acción y se decide sin tener toda la información.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/59GIIN%20Guia%20Didactica_%20Tecnicas%20de%20los%20Sistemas%20Inteligentes.pdf",
+   "paraQue": [],
    "explicacionEn": "It continues artificial intelligence with problems closer to real ones. It looks for solutions that meet conditions, prepares plans of action and makes decisions without having all the information.",
    "faltaEn": "Robotics.",
    "notaEn": null
@@ -1374,6 +1494,7 @@
    "falta": "Casi todo: la proyección, los shaders, las texturas, la luz y la animación. La nuestra sirve para girar, mover y agrandar figuras con matrices.",
    "explicacion": "Crear imágenes y escenas en tres dimensiones con programas. Va de proyectar el espacio en una pantalla plana a dar luz, texturas y movimiento a los objetos.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/60GIIN%20Guia%20Didactica_%20Informatica%20Grafica.pdf",
+   "paraQue": [],
    "explicacionEn": "Creating three-dimensional images and scenes with programs. It goes from projecting space onto a flat screen to giving objects light, textures and movement.",
    "faltaEn": "Almost everything: projection, shaders, textures, lighting and animation. Ours is useful for rotating, moving and enlarging shapes with matrices.",
    "notaEn": null
@@ -1410,6 +1531,7 @@
    "falta": "Cómo se saca el conocimiento de un experto y cómo se comprueba el sistema terminado.",
    "explicacion": "Pasar lo que sabe una persona experta a un programa que pueda razonar con ello. Se aprende a preguntar, a organizar lo aprendido en ontologías y a comprobar que el resultado es fiable.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/61GIIN%20Guia%20Didactica_%20Ingenieria%20del%20Conocimiento.pdf",
+   "paraQue": [],
    "explicacionEn": "Transferring what an expert knows to a program that can reason with it. You learn to ask, to organise what has been learnt into ontologies and to check that the result is reliable.",
    "faltaEn": "How to draw out an expert's knowledge and how to check the finished system.",
    "notaEn": null
@@ -1442,6 +1564,7 @@
    "falta": null,
    "explicacion": "Construir programas contando con las personas desde el principio. Se averigua qué necesitan, se hacen prototipos rápidos para probar ideas y se mide si el resultado es cómodo de usar.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/62GIIN%20Guia%20Didactica_%20Desarrollo%20de%20Sistemas%20Interactivos.pdf",
+   "paraQue": [],
    "explicacionEn": "Building programs with people involved from the start. You find out what they need, make quick prototypes to test ideas and measure whether the result is comfortable to use.",
    "faltaEn": null,
    "notaEn": null
@@ -1475,6 +1598,7 @@
    "falta": "Las técnicas de optimización y otros modelos gráficos.",
    "explicacion": "Programas que aprenden de los datos, con las matemáticas que lo hacen posible. Recorre las máquinas de vectores soporte, las redes neuronales, los modelos con probabilidad y el aprendizaje por premios.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/63GIIN%20Guia%20Didactica_%20Aprendizaje%20Automatico.pdf",
+   "paraQue": [],
    "explicacionEn": "Programs that learn from data, with the mathematics that makes it possible. It covers support vector machines, neural networks, probabilistic models and learning through rewards.",
    "faltaEn": "Optimisation techniques and other graphical models.",
    "notaEn": null
@@ -1508,6 +1632,7 @@
    "falta": null,
    "explicacion": "El sistema operativo por dentro, desde que se enciende el ordenador. Se mira cómo entran los programas en el núcleo, cómo reparte la memoria y cómo se le añaden funciones nuevas.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/30GIIN%20Guia%20Didactica_Sistemas%20Operativos%20Avanzados.pdf",
+   "paraQue": [],
    "explicacionEn": "The operating system from the inside, starting when the computer is switched on. It looks at how programs enter the kernel, how it shares out memory and how new functions are added to it.",
    "faltaEn": null,
    "notaEn": null
@@ -1542,6 +1667,16 @@
    "falta": "El inventario de activos paso a paso, los discos redundantes y el mantenimiento de los sistemas.",
    "explicacion": "Proteger los ordenadores y los datos de una empresa, de los apagones a los ataques. Se valoran los riesgos, se preparan copias de seguridad y se levantan varias capas de defensa.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/31GIIN%20Guia%20Didactica_Seguridad%20Informatica_0.pdf",
+   "paraQue": [
+    {
+     "es": "los ataques y las defensas",
+     "en": "attacks and defences"
+    },
+    {
+     "es": "los riesgos y la continuidad del negocio, en el tema 13",
+     "en": "risks and business continuity, in topic 13"
+    }
+   ],
    "explicacionEn": "Protecting a company's computers and data, from power cuts to attacks. Risks are assessed, backups are prepared and several layers of defence are set up.",
    "faltaEn": "The step-by-step asset inventory, redundant disks and system maintenance.",
    "notaEn": null
@@ -1571,13 +1706,13 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "seguridad-redes",
-    "redes-computadores"
+    "seguridad-redes"
    ],
    "cobertura": "parte",
    "falta": "La gestión y la monitorización de la red, la administración de servidores y la criptografía cuántica.",
    "explicacion": "La red de una empresa con varias sedes y cómo unirlas sin que nadie escuche. Trata el cifrado, las redes privadas virtuales, las direcciones de Internet y el trabajo diario de administrar servidores.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/32GIIN%20Guia%20Didactica_Redes%20Corporativas.pdf",
+   "paraQue": [],
    "explicacionEn": "The network of a company with several sites and how to join them without anyone listening in. It covers encryption, virtual private networks, Internet addresses and the daily work of managing servers.",
    "faltaEn": "Network management and monitoring, server administration and quantum cryptography.",
    "notaEn": null
@@ -1609,6 +1744,7 @@
    "falta": null,
    "explicacion": "Hacer páginas y aplicaciones web desde cero. Se aprende el contenido con HTML, el aspecto con hojas de estilo, el comportamiento con JavaScript y la parte que trabaja en el servidor.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/33GIIN%20Guia%20Didactica_Aplicaciones%20Web_0.pdf",
+   "paraQue": [],
    "explicacionEn": "Making web pages and applications from scratch. You learn content with HTML, appearance with style sheets, behaviour with JavaScript and the part that runs on the server.",
    "faltaEn": null,
    "notaEn": null
@@ -1636,13 +1772,13 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "redes-computadores",
-    "seguridad-redes"
+    "redes-computadores"
    ],
    "cobertura": "parte",
    "falta": "La telefonía por Internet, el vídeo en directo y el montaje de los servicios con máquinas virtuales.",
    "explicacion": "Los servicios que se apoyan en una red: páginas web, correo, archivos, llamadas y vídeo. Es muy práctica: se mira el tráfico real y se instalan una web, una centralita y un servidor de vídeo.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/34GIIN%20Guia%20Didactica_Sistemas%20y%20Servicios%20de%20Redes.pdf",
+   "paraQue": [],
    "explicacionEn": "The services that rely on a network: web pages, email, files, calls and video. It is very practical: real traffic is examined, and a website, a telephone exchange and a video server are installed.",
    "faltaEn": "Internet telephony, live video and setting up the services with virtual machines.",
    "notaEn": null
@@ -1677,6 +1813,7 @@
    "falta": null,
    "explicacion": "Tener a punto los ordenadores de una organización: instalarlos, actualizarlos y que convivan Linux y Windows. Incluye las copias de seguridad, la automatización y la ayuda a quien los usa.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/35GIIN%20Guia%20Didactica_Administracion%20de%20Sistemas.pdf",
+   "paraQue": [],
    "explicacionEn": "Keeping an organisation's computers in good order: installing them, updating them and making Linux and Windows work together. It includes backups, automation and helping the people who use them.",
    "faltaEn": null,
    "notaEn": null
@@ -1708,13 +1845,13 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "redes-computadores",
     "arquitectura-software"
    ],
    "cobertura": "parte",
    "falta": "La integración de datos y sus herramientas.",
    "explicacion": "Conseguir que programas hechos por separado trabajen juntos. Se ven los intermediarios que llevan los mensajes, los servicios web y las aplicaciones divididas en piezas pequeñas.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/36GIIN%20Guia%20Didactica_Integracion%20de%20Aplicaciones.pdf",
+   "paraQue": [],
    "explicacionEn": "Getting programs that were built separately to work together. It covers the intermediaries that carry messages, web services and applications divided into small pieces.",
    "faltaEn": "Data integration and its tools.",
    "notaEn": null
@@ -1744,6 +1881,7 @@
    "falta": null,
    "explicacion": "Crear un juego completo en dos dimensiones con Python y PyGame. Se va añadiendo todo por partes: el diseño, los personajes, los choques, el sonido y enemigos que se mueven solos.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/71GIIN%20Guia%20Didactica_Introduccion%20a%20la%20Programacion%20de%20Videojuegos.pdf",
+   "paraQue": [],
    "explicacionEn": "Creating a complete two-dimensional game with Python and PyGame. Everything is added step by step: the design, the characters, the collisions, the sound and enemies that move by themselves.",
    "faltaEn": null,
    "notaEn": null
@@ -1773,6 +1911,7 @@
    "falta": null,
    "explicacion": "Cómo es un robot, cómo se describe su posición en el espacio y cómo se calcula su movimiento. Después se ven los sensores, los motores y la programación de brazos, robots móviles y humanoides.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/80GIIN%20Guia%20Didactica_%20Robotica_0.pdf",
+   "paraQue": [],
    "explicacionEn": "What a robot is like, how its position in space is described and how its movement is calculated. It then covers sensors, motors and the programming of arms, mobile robots and humanoids.",
    "faltaEn": null,
    "notaEn": null
@@ -1802,6 +1941,7 @@
    "falta": null,
    "explicacion": "Crear y cuidar una biblioteca digital. Se decide qué se guarda y en qué formato, se describe para poder encontrarlo y se piensa en cómo conservarlo durante muchos años.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/81GIIN%20Guia%20Didactica_Gestion%20de%20Recursos%20Digitales.pdf",
+   "paraQue": [],
    "explicacionEn": "Creating and looking after a digital library. You decide what to store and in what format, describe it so that it can be found and think about how to preserve it for many years.",
    "faltaEn": null,
    "notaEn": null
@@ -1831,6 +1971,7 @@
    "falta": null,
    "explicacion": "Combinar textos, imágenes, sonido y vídeo para comunicar algo bien. Se aprenden nociones de tipografía, color y lenguaje audiovisual, y se aplican a un proyecto propio.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/82GIIN%20Guia%20Didactica_Fundamentos%20de%20Sistemas%20Multimedia.pdf",
+   "paraQue": [],
    "explicacionEn": "Combining text, images, sound and video to communicate something well. You learn the basics of typography, colour and audiovisual language, and apply them to a project of your own.",
    "faltaEn": null,
    "notaEn": null
@@ -1860,6 +2001,7 @@
    "falta": null,
    "explicacion": "Hacer que imágenes, sonido y vídeo ocupen menos y encontrarlos después por su contenido. Compara los métodos que no pierden nada con los que quitan lo que apenas se nota.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/83GIIN%20Guia%20Didactica_Compresion%20y%20Recuperacion%20de%20Informacion%20Multimedia.pdf",
+   "paraQue": [],
    "explicacionEn": "Making images, sound and video take up less space and finding them later by their content. It compares methods that lose nothing with those that remove what is hardly noticed.",
    "faltaEn": null,
    "notaEn": null
@@ -1885,13 +2027,13 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "seguridad-redes",
-    "redes-computadores"
+    "seguridad-redes"
    ],
    "cobertura": "parte",
    "falta": "La máquina Enigma, la teoría de números, las curvas elípticas con detalle, la cadena de bloques, los ataques a los cifrados y la esteganografía.",
    "explicacion": "El arte de esconder mensajes, desde los cifrados de la antigüedad hasta los de hoy. Se explican las matemáticas que los sostienen y también cómo se intenta romperlos.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/73GIIN%20Guia%20Didactica_%20Criptografia%20y%20Teoria%20de%20Codigos_0.pdf",
+   "paraQue": [],
    "explicacionEn": "The art of hiding messages, from the ciphers of antiquity to those of today. It explains the mathematics behind them and also how people try to break them.",
    "faltaEn": "The Enigma machine, number theory, elliptic curves in detail, blockchain, attacks on ciphers and steganography.",
    "notaEn": null
@@ -1921,6 +2063,7 @@
    "falta": null,
    "explicacion": "Encontrar la mejor decisión cuando los recursos son limitados, por ejemplo al repartir mercancías o asignar tareas. El problema se escribe con ecuaciones y se resuelve con un método paso a paso.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/74GIIN%20Guia%20Didactica_%20Investigacion%20Operativa_0.pdf",
+   "paraQue": [],
    "explicacionEn": "Finding the best decision when resources are limited, for example when distributing goods or assigning tasks. The problem is written with equations and solved with a step-by-step method.",
    "faltaEn": null,
    "notaEn": null
@@ -1946,13 +2089,13 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "creacion-empresas",
-    "organizaciones"
+    "creacion-empresas"
    ],
    "cobertura": "parte",
    "falta": "El plan de operaciones, que nosotros solo presentamos.",
    "explicacion": "De una idea de negocio a un plan escrito para ponerla en marcha. Se trabaja cada parte: la estrategia, la venta, la producción, las personas, las cuentas y la responsabilidad social.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/76GIIN%20Guia%20Didactica_%20Creaci%C3%B3n%20de%20Empresas%20y%20Gesti%C3%B3n%20Emprendedora_0.pdf",
+   "paraQue": [],
    "explicacionEn": "From a business idea to a written plan for getting it started. Each part is worked on: strategy, sales, production, people, accounts and social responsibility.",
    "faltaEn": "The operations plan, which we only introduce.",
    "notaEn": null
@@ -1982,6 +2125,7 @@
    "falta": null,
    "explicacion": "Preparar en inglés un proyecto de investigación: elegir el tema, escribirlo y presentarlo en voz alta. Se practica el vocabulario técnico para describir materiales, piezas y pruebas.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/77GIIN%20Guia%20Didactica_%20Academic%20Skills%20for%20Developing%20a%20Project_1.pdf",
+   "paraQue": [],
    "explicacionEn": "Preparing a research project in English: choosing the topic, writing it and presenting it aloud. You practise the technical vocabulary for describing materials, components and tests.",
    "faltaEn": null,
    "notaEn": null
@@ -2011,6 +2155,7 @@
    "falta": null,
    "explicacion": "Escribir textos técnicos en inglés de principio a fin: planificar, redactar y corregir. Se trabaja con documentos reales y se termina presentando una investigación propia.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/78GIIN%20Guia%20Didactica_%20Writing%20Skills%20for%20Engineering_0.pdf",
+   "paraQue": [],
    "explicacionEn": "Writing technical texts in English from start to finish: planning, drafting and correcting. You work with real documents and end by presenting your own research.",
    "faltaEn": null,
    "notaEn": null
@@ -2043,6 +2188,7 @@
    "falta": null,
    "explicacion": "Trabajar un tiempo en una empresa o institución para aplicar lo aprendido. Acompañan dos tutores, uno del centro de prácticas y otro de la universidad.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/79GIIN%20Guia%20Didactica_Practicas%20en%20Empresa_0.pdf",
+   "paraQue": [],
    "explicacionEn": "Working for a time in a company or institution to apply what has been learnt. Two tutors provide support, one from the placement centre and one from the university.",
    "notaEn": "It consists of 150 hours.",
    "faltaEn": null
@@ -2074,6 +2220,7 @@
    "falta": "Casi todo: las redes convolucionales y las recurrentes con detalle, y cómo combinar varias fuentes de información. La nuestra sirve para empezar con las redes y su entrenamiento.",
    "explicacion": "Las redes neuronales, que aprenden ajustando poco a poco miles de números. Se estudian las que ven imágenes y las que siguen secuencias, y se programan con Python en la nube.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/Redes%20neuronales%20y%20aprendizaje%20profundo%201.pdf",
+   "paraQue": [],
    "explicacionEn": "Neural networks, which learn by gradually adjusting thousands of numbers. It studies those that see images and those that follow sequences, and programs them with Python in the cloud.",
    "faltaEn": "Almost everything: convolutional and recurrent networks in detail, and how to combine several sources of information. Ours is useful for getting started with networks and how they are trained.",
    "notaEn": "Its guide was written for another degree and has no code. The semester cannot be known."
@@ -2105,6 +2252,7 @@
    "falta": "Casi todo: la programación segura en Java, en los móviles y en los sistemas, y las auditorías del código. La nuestra sirve para los ataques web más conocidos.",
    "explicacion": "Escribir programas que no dejen puertas abiertas a los atacantes. Se repasan los fallos más habituales en la web, los móviles y los sistemas, y se aprende a revisar el código para encontrarlos.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/Programaci%C3%B3n%20segura%201.pdf",
+   "paraQue": [],
    "explicacionEn": "Writing programs that leave no doors open to attackers. It reviews the most common faults in web, mobile and system software, and teaches how to examine code to find them.",
    "faltaEn": "Almost everything: secure programming in Java, on mobiles and in systems, and code audits. Ours is useful for the best-known web attacks.",
    "notaEn": "Its guide was written for another degree and has no code. The semester cannot be known."
@@ -2134,6 +2282,7 @@
    "falta": null,
    "explicacion": "Conseguir que un ordenador trabaje con el lenguaje de las personas: traducir, resumir opiniones o responder preguntas. Añade el estudio de cómo se extienden los mensajes en las redes sociales.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/Procesamiento%20de%20lenguaje%20natural%2C%20miner%C3%ADa%20de%20texto%2C%20an%C3%A1lisis%20de%20redes%20sociales_0.pdf",
+   "paraQue": [],
    "explicacionEn": "Getting a computer to work with human language: translating, summarising opinions or answering questions. It adds the study of how messages spread through social networks.",
    "notaEn": "Its guide was written for another degree and has no code. The semester cannot be known.",
    "faltaEn": null
@@ -2163,6 +2312,7 @@
    "falta": null,
    "explicacion": "Atacar un sistema con permiso de su dueño para encontrar sus puntos débiles antes que otros. Se siguen las fases de una auditoría, con mucha información previa o con ninguna.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/Pentesting%20I_0.pdf",
+   "paraQue": [],
    "explicacionEn": "Attacking a system with its owner's permission to find its weak points before others do. It follows the phases of an audit, with a great deal of prior information or with none.",
    "notaEn": "Its guide was written for another degree and has no code. The semester cannot be known.",
    "faltaEn": null
@@ -2194,6 +2344,7 @@
    "falta": "La vigilancia de redes y sistemas con herramientas de diagnóstico. La nuestra sirve para relacionar los avisos entre sí.",
    "explicacion": "Vigilar redes y ordenadores para enterarse de los problemas antes que los usuarios. Se usan herramientas de diagnóstico y se relacionan los avisos entre sí para encontrar la causa.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/Monitorizaci%C3%B3n%20de%20Sistemas%20y%20Redes%201.pdf",
+   "paraQue": [],
    "explicacionEn": "Watching over networks and computers to learn about problems before users do. Diagnostic tools are used, and alerts are related to one another to find the cause.",
    "faltaEn": "Monitoring networks and systems with diagnostic tools. Ours is useful for relating alerts to one another.",
    "notaEn": "Its guide was written for another degree and has no code."
@@ -2225,6 +2376,7 @@
    "falta": "La inteligencia emocional, los equipos, la negociación y la resolución de conflictos.",
    "explicacion": "Dirigir a un grupo de personas: motivarlas, repartir el trabajo y resolver los conflictos. También se ven la negociación y las formas de llevar proyectos en una organización.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/Habilidades%20directivas_4.pdf",
+   "paraQue": [],
    "explicacionEn": "Leading a group of people: motivating them, sharing out the work and resolving conflicts. It also covers negotiation and ways of running projects in an organisation.",
    "faltaEn": "Emotional intelligence, teams, negotiation and conflict resolution.",
    "notaEn": "Its guide was written for another degree and has no code."
@@ -2254,6 +2406,7 @@
    "falta": null,
    "explicacion": "Pensar como un atacante para defender mejor. Es una introducción a la búsqueda de puntos débiles en páginas web, móviles, redes y wifis, con entornos aislados donde probar sin peligro.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/Fundamentos%20de%20Hacking%20%C3%89tico%20y%20Pentesting_0.pdf",
+   "paraQue": [],
    "explicacionEn": "Thinking like an attacker in order to defend better. It is an introduction to finding weak points in websites, mobile phones, networks and Wi-Fi, with isolated environments for safe testing.",
    "notaEn": "Its guide was written for another degree and has no code. The semester cannot be known.",
    "faltaEn": null
@@ -2283,6 +2436,7 @@
    "falta": null,
    "explicacion": "Trabajar con tantos datos que no caben en un solo ordenador. Se reparten los cálculos entre varias máquinas con Hadoop y se adaptan los métodos de aprendizaje a ese tamaño.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/Big%20Data.pdf",
+   "paraQue": [],
    "explicacionEn": "Working with so much data that it does not fit on a single computer. Calculations are shared among several machines with Hadoop, and learning methods are adapted to that size.",
    "notaEn": "Its guide has no code.",
    "faltaEn": null
@@ -2312,6 +2466,7 @@
    "falta": null,
    "explicacion": "Estudiar programas dañinos sin infectarse para saber qué hacen y cómo detectarlos. Se analizan en máquinas aisladas, con herramientas automáticas y a mano, y se escribe un informe.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/An%C3%A1lisis%20de%20Malware%20I_0.pdf",
+   "paraQue": [],
    "explicacionEn": "Studying harmful programs without becoming infected, in order to know what they do and how to detect them. They are analysed on isolated machines, with automatic tools and by hand, and a report is written.",
    "notaEn": "Its guide was written for another degree and has no code. The semester cannot be known.",
    "faltaEn": null

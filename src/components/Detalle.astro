@@ -65,7 +65,7 @@ const despues = f.asignaturas.filter((x) => [...x.requisitos, ...x.recomendadas,
 
 	{a.nuestras.length > 0 && <>
 		<h3>{d.practice}</h3>
-		<ul>{a.nuestras.map((m) => <li><a href={lang === 'es' ? `/${m}/` : `/${m}/${lang}/`}>{materias[m][lang]}</a></li>)}</ul>
+		<ul>{a.nuestras.map((m, i) => <li><a href={lang === 'es' ? `/${m}/` : `/${m}/${lang}/`}>{materias[m][lang]}</a>{a.paraQue[i] && `: ${a.paraQue[i][lang]}`}</li>)}</ul>
 		<p>{falta ? <><strong>{d.partial}</strong> {minuscula(falta)}</> : d.whole}</p>
 		<p class="muted">{d.complement}</p>
 	</>}

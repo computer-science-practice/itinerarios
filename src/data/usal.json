@@ -52,6 +52,7 @@
    "falta": "Las nociones de grupo y cuerpo, las formas bilineales y la suma de subvariedades afines.",
    "explicacion": "Vectores, matrices y las transformaciones que se pueden hacer con ellos, junto con las rectas y los planos del espacio. Es la base de los gráficos por ordenador y del aprendizaje automático, donde casi todo acaba siendo una matriz.",
    "fuente": "https://guias.usal.es/node/254980",
+   "paraQue": [],
    "explicacionEn": "Vectors, matrices and the transformations you can perform with them, together with lines and planes in space. It is the basis of computer graphics and machine learning, where almost everything ends up being a matrix.",
    "faltaEn": "The concepts of group and field, bilinear forms and the sum of affine subspaces.",
    "notaEn": null
@@ -83,6 +84,7 @@
    "falta": "La teoría de colas y su simulación.",
    "explicacion": "Resumir datos, calcular probabilidades y sacar conclusiones de una muestra sabiendo cuánto te puedes equivocar. También se estudian las colas de espera, que ayudan a decidir, por ejemplo, cuántos servidores hacen falta para atender a los usuarios.",
    "fuente": "https://guias.usal.es/node/255154",
+   "paraQue": [],
    "explicacionEn": "Summarising data, calculating probabilities and drawing conclusions from a sample while knowing how wrong you might be. It also studies queues, which help to decide, for example, how many servers are needed to handle the users.",
    "faltaEn": "Queueing theory and its simulation.",
    "notaEn": null
@@ -114,6 +116,7 @@
    "falta": null,
    "explicacion": "Aprender a programar desde cero con el lenguaje C: condiciones, bucles, funciones y vectores. Aquí se coge la costumbre de partir un problema en pasos, y casi todo lo demás de la carrera se apoya en ello.",
    "fuente": "https://guias.usal.es/node/255276",
+   "paraQue": [],
    "explicacionEn": "Learning to program from scratch in the C language: conditions, loops, functions and arrays. This is where you get used to breaking a problem into steps, and almost everything else in the degree builds on it.",
    "faltaEn": null,
    "notaEn": null
@@ -149,6 +152,7 @@
    "falta": "El transistor bipolar y las familias lógicas que lo usan, y los parámetros de los circuitos digitales.",
    "explicacion": "La física que hay debajo de un ordenador: electricidad, circuitos y materiales semiconductores. Termina en el transistor, la pieza con la que se construyen casi todos los chips, y en cómo varios juntos forman una puerta lógica.",
    "fuente": "https://guias.usal.es/node/255176",
+   "paraQue": [],
    "explicacionEn": "The physics underneath a computer: electricity, circuits and semiconductor materials. It ends with the transistor, the component from which almost all chips are built, and with how several of them together form a logic gate.",
    "faltaEn": "The bipolar transistor and the logic families that use it, and the parameters of digital circuits.",
    "notaEn": "Its guide recommends taking it at the same time as Computadores I."
@@ -180,6 +184,7 @@
    "falta": "Los conversores entre señal analógica y digital, los tipos de memoria por dentro y el lenguaje Verilog.",
    "explicacion": "Cómo representa la información una máquina que solo distingue ceros y unos, y cómo se hacen circuitos que suman, comparan y recuerdan. Es el paso entre la electrónica y un procesador completo.",
    "fuente": "https://guias.usal.es/node/255044",
+   "paraQue": [],
    "explicacionEn": "How a machine that only distinguishes zeros and ones represents information, and how to build circuits that add, compare and remember. It is the step between electronics and a complete processor.",
    "faltaEn": "Converters between analogue and digital signals, the inner workings of the types of memory and the Verilog language.",
    "notaEn": null
@@ -209,13 +214,13 @@
    "bloques": [],
    "nota": "Su guía recomienda cursarla a la vez que Álgebra Lineal y Geometría, aunque esa es del semestre anterior.",
    "nuestras": [
-    "calculo",
-    "algebra"
+    "calculo"
    ],
    "cobertura": "parte",
    "falta": "Las ecuaciones diferenciales y el análisis de Fourier.",
    "explicacion": "Límites, derivadas e integrales de funciones de una variable, y una introducción a las ecuaciones diferenciales. Acaba con el análisis de Fourier, que descompone una señal en ondas y está detrás del sonido y la imagen digitales.",
    "fuente": "https://guias.usal.es/node/255010",
+   "paraQue": [],
    "explicacionEn": "Limits, derivatives and integrals of functions of one variable, and an introduction to differential equations. It finishes with Fourier analysis, which breaks a signal down into waves and is behind digital sound and images.",
    "faltaEn": "Differential equations and Fourier analysis.",
    "notaEn": "Its guide recommends taking it at the same time as Álgebra Lineal y Geometría, although that one belongs to the previous semester."
@@ -251,6 +256,20 @@
    "falta": "Los códigos correctores de errores, la programación lineal y los conjuntos ordenados.",
    "explicacion": "Varias piezas de matemáticas que la informática usa a menudo: valores propios, grafos, álgebra de Boole y optimización con restricciones lineales. También enseña a añadir a un mensaje datos de más para detectar y corregir errores.",
    "fuente": "https://guias.usal.es/node/254946",
+   "paraQue": [
+    {
+     "es": "los valores propios, en el tema 12",
+     "en": "eigenvalues, in topic 12"
+    },
+    {
+     "es": "los grafos y los árboles",
+     "en": "graphs and trees"
+    },
+    {
+     "es": "el álgebra de Boole, en el tema 7",
+     "en": "Boolean algebra, in topic 7"
+    }
+   ],
    "explicacionEn": "Several pieces of mathematics that computing often uses: eigenvalues, graphs, Boolean algebra and optimisation with linear constraints. It also teaches how to add extra data to a message in order to detect and correct errors.",
    "faltaEn": "Error-correcting codes, linear programming and ordered sets.",
    "notaEn": null
@@ -278,13 +297,13 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "fundamentos-programacion",
     "fundamentos-programacion-2"
    ],
    "cobertura": "parte",
    "falta": "La gestión de archivos.",
    "explicacion": "La segunda parte de la programación en C: datos compuestos, memoria que se pide mientras el programa funciona y archivos para que nada se pierda al cerrar. También se aprende a preparar bibliotecas de funciones que luego sirven para otros programas.",
    "fuente": "https://guias.usal.es/node/255324",
+   "paraQue": [],
    "explicacionEn": "The second part of programming in C: compound data, memory requested while the program is running, and files so that nothing is lost on closing. You also learn to prepare function libraries that can then be used in other programs.",
    "faltaEn": "File handling.",
    "notaEn": null
@@ -316,6 +335,7 @@
    "falta": "La gestión de la calidad y de las operaciones con detalle.",
    "explicacion": "Cómo funciona una empresa por dentro: estrategia, personas, marketing, producción e inversiones. Sirve para entender a quién se le hace el software y por qué no siempre se elige la mejor solución técnica.",
    "fuente": "https://guias.usal.es/node/255262",
+   "paraQue": [],
    "explicacionEn": "How a company works on the inside: strategy, people, marketing, production and investments. It helps you understand who the software is made for and why the best technical solution is not always the one chosen.",
    "faltaEn": "Quality and operations management in detail.",
    "notaEn": null
@@ -349,6 +369,7 @@
    "falta": "Los buses, las interrupciones, la entrada y salida y el ensamblador de un procesador real.",
    "explicacion": "Qué pasa dentro del procesador cuando ejecuta una instrucción y cómo se comunica con la memoria y con los demás aparatos. Se programa en ensamblador, el lenguaje más cercano a la máquina.",
    "fuente": "https://guias.usal.es/node/255104",
+   "paraQue": [],
    "explicacionEn": "What happens inside the processor when it executes an instruction and how it communicates with the memory and other devices. You program in assembly, the language closest to the machine.",
    "faltaEn": "Buses, interrupts, input and output, and the assembly language of a real processor.",
    "notaEn": null
@@ -384,6 +405,16 @@
    "falta": "El cálculo relacional, uno de los lenguajes formales de consulta.",
    "explicacion": "Organizar la información de un problema en tablas bien pensadas y consultarla con SQL. Un buen diseño evita datos repetidos y contradicciones, que son muy difíciles de arreglar después.",
    "fuente": "https://guias.usal.es/node/255361",
+   "paraQue": [
+    {
+     "es": "el diseño, del diagrama a las tablas",
+     "en": "design, from the diagram to the tables"
+    },
+    {
+     "es": "las consultas y la programación en SQL",
+     "en": "queries and programming in SQL"
+    }
+   ],
    "explicacionEn": "Organising the information of a problem into well-designed tables and querying it with SQL. A good design avoids repeated data and contradictions, which are very difficult to fix later.",
    "faltaEn": "Relational calculus, one of the formal query languages.",
    "notaEn": null
@@ -419,6 +450,16 @@
    "falta": "De los esquemas para diseñar algoritmos, solo están divide y vencerás y los voraces.",
    "explicacion": "Medir cuánto cuesta un algoritmo antes de programarlo y comparar formas de buscar y ordenar. También enseña a separar lo que hace una estructura de datos de cómo está hecha por dentro.",
    "fuente": "https://guias.usal.es/node/255378",
+   "paraQue": [
+    {
+     "es": "el coste, la recursividad y las listas",
+     "en": "cost, recursion and lists"
+    },
+    {
+     "es": "los algoritmos voraces, en el tema 8",
+     "en": "greedy algorithms, in topic 8"
+    }
+   ],
    "explicacionEn": "Measuring how much an algorithm costs before programming it, and comparing ways of searching and sorting. It also teaches how to separate what a data structure does from how it is built inside.",
    "faltaEn": "Most of the algorithm design techniques: only divide and conquer and greedy algorithms are included.",
    "notaEn": null
@@ -453,6 +494,7 @@
    "falta": "Cómo guardar los objetos en archivos y el control de versiones.",
    "explicacion": "Programar con objetos en Java: clases, herencia, interfaces y colecciones. Es la manera más habitual de organizar programas grandes, y muchas asignaturas de los cursos siguientes la dan por sabida.",
    "fuente": "https://guias.usal.es/node/255445",
+   "paraQue": [],
    "explicacionEn": "Programming with objects in Java: classes, inheritance, interfaces and collections. It is the most common way to organise large programs, and many subjects in later years take it for granted.",
    "faltaEn": "Saving objects to files, and version control.",
    "notaEn": "Its guide says that it is applied in Ingeniería del Software I and II, Interfaces Gráficas de Usuario, Desarrollo de Aplicaciones Avanzadas and Animación Digital."
@@ -485,6 +527,7 @@
    "falta": null,
    "explicacion": "Cómo se describe una señal, sea sonido, radio o corriente en un cable, y qué le ocurre al transmitirla. Explica el paso de lo analógico a lo digital y prepara el terreno para las redes.",
    "fuente": "https://guias.usal.es/node/255463",
+   "paraQue": [],
    "explicacionEn": "How to describe a signal, whether it is sound, radio or current in a cable, and what happens to it when it is transmitted. It explains the step from analogue to digital and prepares the ground for networks.",
    "faltaEn": null,
    "notaEn": null
@@ -517,6 +560,7 @@
    "falta": null,
    "explicacion": "Cómo reparte el sistema operativo el procesador y la memoria entre muchos programas a la vez. Se ve qué es un proceso, en qué orden se atienden y cómo un programa puede usar más memoria de la que hay.",
    "fuente": "https://guias.usal.es/node/255489",
+   "paraQue": [],
    "explicacionEn": "How the operating system shares the processor and memory among many programs at once. It covers what a process is, in what order processes are served and how a program can use more memory than there is.",
    "faltaEn": null,
    "notaEn": null
@@ -554,6 +598,16 @@
    "falta": "La administración del servidor y la recuperación tras un fallo con detalle.",
    "explicacion": "La base de datos vista desde dentro: cómo ejecuta deprisa una consulta, qué hace si muchas personas cambian datos a la vez y cómo se recupera de un fallo. También presenta las que no usan tablas.",
    "fuente": "https://guias.usal.es/node/255476",
+   "paraQue": [
+    {
+     "es": "las transacciones y la recuperación tras un fallo",
+     "en": "transactions and recovery after a failure"
+    },
+    {
+     "es": "los índices y cómo se ejecuta una consulta, en los temas 12 y 13",
+     "en": "indexes and how a query is executed, in topics 12 and 13"
+    }
+   ],
    "explicacionEn": "The database seen from the inside: how it runs a query quickly, what it does if many people change data at the same time and how it recovers from a failure. It also introduces databases that do not use tables.",
    "faltaEn": "Server administration and failure recovery in detail.",
    "notaEn": null
@@ -587,6 +641,7 @@
    "falta": "Los árboles de búsqueda y balanceados, los montículos, los conjuntos disjuntos, la ordenación topológica y los archivos en disco.",
    "explicacion": "Estructuras para guardar muchos datos y encontrarlos deprisa: árboles, montículos y grafos. Con ellas se resuelven problemas como hallar el camino más corto, y se aprende a elegir la adecuada en cada caso.",
    "fuente": "https://guias.usal.es/node/255395",
+   "paraQue": [],
    "explicacionEn": "Structures for storing a lot of data and finding it quickly: trees, heaps and graphs. They are used to solve problems such as finding the shortest path, and you learn to choose the right one in each case.",
    "faltaEn": "Search and balanced trees, heaps, disjoint sets, topological sorting and files on disk.",
    "notaEn": null
@@ -625,6 +680,7 @@
    "falta": "Casi todo: los autómatas, las gramáticas y la computabilidad. La nuestra sirve para la complejidad.",
    "explicacion": "Qué puede calcular un ordenador y qué no podrá calcular nunca, por rápido que sea. Se estudian los autómatas y las gramáticas, que además son la base de los programas que entienden un lenguaje de programación.",
    "fuente": "https://guias.usal.es/node/255413",
+   "paraQue": [],
    "explicacionEn": "What a computer can calculate and what it will never be able to calculate, however fast it is. It studies automata and grammars, which are also the basis of the programs that understand a programming language.",
    "faltaEn": "Almost everything: automata, grammars and computability. Ours is useful for complexity.",
    "notaEn": null
@@ -652,13 +708,13 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "ingenieria-software",
-    "diseno-software"
+    "ingenieria-software"
    ],
    "cobertura": "parte",
    "falta": "Los tipos de sistemas de información y los diagramas de comunicación.",
    "explicacion": "Cómo se organiza la creación de un programa grande antes de escribir código: qué necesita el cliente, cómo se apunta y cómo se dibuja en diagramas UML. Compara también distintas formas de repartir el trabajo en el tiempo.",
    "fuente": "https://guias.usal.es/node/255433",
+   "paraQue": [],
    "explicacionEn": "How the creation of a large program is organised before any code is written: what the client needs, how to record it and how to draw it in UML diagrams. It also compares different ways of spreading the work over time.",
    "faltaEn": "The types of information systems and communication diagrams.",
    "notaEn": null
@@ -690,6 +746,7 @@
    "falta": null,
    "explicacion": "Qué problemas aparecen cuando varios programas trabajan a la vez y comparten datos, y cómo coordinarlos sin que se queden bloqueados. Incluye también cómo maneja el sistema los discos y otros aparatos.",
    "fuente": "https://guias.usal.es/node/255513",
+   "paraQue": [],
    "explicacionEn": "The problems that appear when several programs work at once and share data, and how to coordinate them without them getting stuck. It also includes how the system handles disks and other devices.",
    "faltaEn": null,
    "notaEn": null
@@ -724,6 +781,7 @@
    "falta": null,
    "explicacion": "Programar ventanas, botones y menús, y hacer que respondan a lo que hace la persona. Cambia la forma de pensar: el programa ya no va de arriba abajo, sino que espera a que ocurra algo.",
    "fuente": "https://guias.usal.es/node/255584",
+   "paraQue": [],
    "explicacionEn": "Programming windows, buttons and menus, and making them respond to what the person does. It changes the way you think: the program no longer runs from top to bottom, but waits for something to happen.",
    "faltaEn": null,
    "notaEn": null
@@ -753,6 +811,7 @@
    "falta": null,
    "explicacion": "Programas que hacen varias cosas al mismo tiempo, en un ordenador o en varios que cooperan. También se ven los sistemas de tiempo real, en los que responder tarde es tan malo como responder mal.",
    "fuente": "https://guias.usal.es/node/255617",
+   "paraQue": [],
    "explicacionEn": "Programs that do several things at the same time, on one computer or on several that cooperate. It also covers real-time systems, in which answering late is as bad as answering wrongly.",
    "faltaEn": null,
    "notaEn": null
@@ -782,14 +841,29 @@
    "nota": null,
    "nuestras": [
     "diseno-software",
-    "ingenieria-software"
+    "ingenieria-software",
+    "arquitectura-software"
    ],
    "cobertura": "parte",
-   "falta": "DevOps, los sistemas de información avanzados y casi todas las técnicas formales de especificación.",
+   "falta": "Los sistemas de información avanzados y casi todas las técnicas formales de especificación.",
    "explicacion": "La continuación del desarrollo de software organizado: cómo se diseña un programa por dentro y qué soluciones ya probadas, los patrones, se pueden reutilizar. Añade las formas de trabajo ágiles y cómo entregar cambios a menudo.",
    "fuente": "https://guias.usal.es/node/255560",
+   "paraQue": [
+    {
+     "es": "el diseño y los patrones",
+     "en": "design and patterns"
+    },
+    {
+     "es": "los métodos ágiles, en los temas 3 y 4",
+     "en": "agile methods, in topics 3 and 4"
+    },
+    {
+     "es": "DevOps y la entrega continua, en el tema 24",
+     "en": "DevOps and continuous delivery, in topic 24"
+    }
+   ],
    "explicacionEn": "The continuation of organised software development: how a program is designed inside and which proven solutions, called patterns, can be reused. It adds agile ways of working and how to deliver changes often.",
-   "faltaEn": "The DevOps approach, advanced information systems and almost all formal specification techniques.",
+   "faltaEn": "Advanced information systems and almost all the formal specification techniques.",
    "notaEn": null
   },
   {
@@ -823,6 +897,7 @@
    "falta": "El nivel de enlace con detalle, el puerto serie, los puentes y la práctica de cableado.",
    "explicacion": "Cómo viajan los datos de un ordenador a otro, capa por capa: la red local, las direcciones IP y las conexiones. Se practica con direcciones, con órdenes de diagnóstico y con programas que se comunican por la red.",
    "fuente": "https://guias.usal.es/node/255641",
+   "paraQue": [],
    "explicacionEn": "How data travels from one computer to another, layer by layer: the local network, IP addresses and connections. You practise with addresses, diagnostic commands and programs that communicate over the network.",
    "faltaEn": "The link layer in detail, the serial port, bridges and the cabling practical.",
    "notaEn": null
@@ -854,6 +929,7 @@
    "falta": null,
    "explicacion": "Diseñar programas que la gente entienda y use sin esfuerzo. Parte de cómo percibimos y recordamos, sigue con prototipos y accesibilidad, y termina probando el diseño con personas reales.",
    "fuente": "https://guias.usal.es/node/255570",
+   "paraQue": [],
    "explicacionEn": "Designing programs that people understand and use without effort. It starts with how we perceive and remember, continues with prototypes and accessibility, and ends by testing the design with real people.",
    "faltaEn": null,
    "notaEn": null
@@ -885,6 +961,7 @@
    "falta": null,
    "explicacion": "Los trucos con los que un procesador va más rápido: empezar una instrucción antes de acabar la anterior, ejecutar varias a la vez y tener cerca los datos más usados. Ayuda a entender por qué dos programas parecidos tardan tiempos distintos.",
    "fuente": "https://guias.usal.es/node/255538",
+   "paraQue": [],
    "explicacionEn": "The tricks a processor uses to go faster: starting one instruction before finishing the previous one, running several at once and keeping the most used data close by. It helps to understand why two similar programs take different times.",
    "faltaEn": null,
    "notaEn": null
@@ -919,6 +996,7 @@
    "falta": null,
    "explicacion": "Mantener en marcha un sistema de la familia UNIX: usuarios, discos, copias de seguridad y vigilancia. También se instalan los servicios que hay detrás de Internet, como la web, el correo y los nombres de dominio.",
    "fuente": "https://guias.usal.es/node/255529",
+   "paraQue": [],
    "explicacionEn": "Keeping a UNIX-family system running: users, disks, backups and monitoring. You also install the services behind the Internet, such as the web, email and domain names.",
    "faltaEn": null,
    "notaEn": null
@@ -952,6 +1030,7 @@
    "falta": "Las redes locales virtuales, los protocolos RIP y OSPF, el multicast y las redes inalámbricas con detalle.",
    "explicacion": "La segunda parte de las redes: cómo se reparten las rutas, cómo se divide una red local y qué cambia con IPv6 y con las redes sin cables. Tiene mucha práctica de configurar servicios y analizar el tráfico.",
    "fuente": "https://guias.usal.es/node/255651",
+   "paraQue": [],
    "explicacionEn": "The second part of networks: how routes are shared out, how a local network is divided and what changes with IPv6 and wireless networks. It involves a lot of practice in configuring services and analysing traffic.",
    "faltaEn": "Virtual local area networks, the RIP and OSPF protocols, multicast and wireless networks in detail.",
    "notaEn": null
@@ -981,6 +1060,7 @@
    "falta": null,
    "explicacion": "Las leyes que afectan a quien trabaja en informática: derechos de autor del software, protección de datos, contratos y comercio electrónico. Sirve para saber qué se puede hacer con un programa o con unos datos y qué no.",
    "fuente": "https://guias.usal.es/node/255689",
+   "paraQue": [],
    "explicacionEn": "The laws that affect people who work in computing: software copyright, data protection, contracts and electronic commerce. It helps you know what can and cannot be done with a program or with certain data.",
    "faltaEn": null,
    "notaEn": null
@@ -1016,6 +1096,7 @@
    "falta": "El lenguaje LISP.",
    "explicacion": "Una introducción a la inteligencia artificial: representar lo que se sabe, buscar soluciones entre muchas posibles y aprender de los datos. Se practica con problemas de búsqueda y con sistemas que razonan con reglas.",
    "fuente": "https://guias.usal.es/node/255709",
+   "paraQue": [],
    "explicacionEn": "An introduction to artificial intelligence: representing what is known, searching for solutions among many possible ones and learning from data. You practise with search problems and with systems that reason using rules.",
    "faltaEn": "The LISP language.",
    "notaEn": "Its guide recommends the subjects in the Programación area, without saying which ones."
@@ -1050,6 +1131,7 @@
    "falta": "Las métricas, los modelos de calidad, la gestión de la configuración y la planificación temporal con herramientas.",
    "explicacion": "Llevar un proyecto de software a buen puerto: calcular cuánto costará, repartir el trabajo, prever lo que puede salir mal y vigilar la calidad. La dificultad no está en programar, sino en cumplir lo prometido.",
    "fuente": "https://guias.usal.es/node/255719",
+   "paraQue": [],
    "explicacionEn": "Bringing a software project to a successful end: estimating how much it will cost, sharing out the work, anticipating what may go wrong and watching over quality. The difficulty is not in programming, but in delivering what was promised.",
    "faltaEn": "Metrics, quality models, configuration management and scheduling with tools.",
    "notaEn": null
@@ -1086,6 +1168,7 @@
    "falta": "Los usuarios y permisos del sistema operativo, las normas de gestión de la seguridad y la programación segura.",
    "explicacion": "Proteger ordenadores, redes y datos: cifrado, firmas, control de acceso, cortafuegos y programas maliciosos. Se aprende tanto a poner las defensas como a reconocer los puntos débiles.",
    "fuente": "https://guias.usal.es/node/255761",
+   "paraQue": [],
    "explicacionEn": "Protecting computers, networks and data: encryption, signatures, access control, firewalls and malicious software. You learn both to set up the defences and to recognise the weak points.",
    "faltaEn": "Operating system users and permissions, security management standards and secure programming.",
    "notaEn": null
@@ -1126,6 +1209,7 @@
    "falta": "Los relojes, el acuerdo entre equipos, la replicación, los archivos distribuidos y las cadenas de bloques. La nuestra sirve para la invocación remota, REST y P2P.",
    "explicacion": "Cómo consiguen muchos ordenadores comportarse como uno solo aunque alguno falle o los mensajes lleguen tarde. Es lo que hay detrás de los grandes buscadores, las descargas entre usuarios y las cadenas de bloques.",
    "fuente": "https://guias.usal.es/node/255767",
+   "paraQue": [],
    "explicacionEn": "How many computers manage to behave like a single one even if some of them fail or messages arrive late. It is what lies behind the big search engines, downloads between users and blockchains.",
    "faltaEn": "Clocks, agreement between computers, replication, distributed files and blockchains. Ours is useful for remote invocation, REST and P2P.",
    "notaEn": null
@@ -1155,6 +1239,7 @@
    "falta": null,
    "explicacion": "El proyecto con el que se cierra la carrera, dirigido por alguien del profesorado. Se hace un trabajo propio, se explica en una memoria y se defiende, y permite reunir en una sola cosa lo aprendido en varias asignaturas.",
    "fuente": "https://guias.usal.es/node/255777",
+   "paraQue": [],
    "explicacionEn": "The project that closes the degree, supervised by a member of the teaching staff. You carry out your own piece of work, explain it in a report and defend it, and it allows you to bring together what you learned in several subjects.",
    "faltaEn": null,
    "notaEn": null
@@ -1184,6 +1269,7 @@
    "falta": null,
    "explicacion": "Conseguir que una máquina mantenga sola una temperatura, una velocidad o un nivel, corrigiéndose a cada momento. Se estudia cómo responde un sistema y cómo ajustar el control más usado en la industria, el PID.",
    "fuente": "https://guias.usal.es/node/255550",
+   "paraQue": [],
    "explicacionEn": "Getting a machine to maintain a temperature, a speed or a level by itself, correcting itself at every moment. It studies how a system responds and how to tune the controller most used in industry, the PID.",
    "faltaEn": null,
    "notaEn": null
@@ -1213,6 +1299,7 @@
    "falta": null,
    "explicacion": "Imitar con un programa algo que sería caro, lento o peligroso probar de verdad, como una epidemia o una fábrica. Se aprende a pasar un fenómeno a ecuaciones o a sucesos y a comprobar que el modelo se le parece.",
    "fuente": "https://guias.usal.es/node/255595",
+   "paraQue": [],
    "explicacionEn": "Using a program to imitate something that would be expensive, slow or dangerous to try for real, such as an epidemic or a factory. You learn to turn a phenomenon into equations or events and to check that the model resembles it.",
    "notaEn": "Its guide says that no other subject needs to be taken first. The guide for Informática Industrial says the same.",
    "faltaEn": null
@@ -1243,15 +1330,15 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "redes-computadores",
     "seguridad-redes"
    ],
    "cobertura": "parte",
-   "falta": "La teoría de la información, los códigos correctores y los cuerpos finitos. Las nuestras sirven para el cifrado.",
+   "falta": "La teoría de la información, los códigos correctores y los cuerpos finitos. La nuestra sirve para el cifrado.",
    "explicacion": "Cuánta información lleva un mensaje, cómo protegerlo de los errores al transmitirlo y cómo esconderlo a quien no debe leerlo. Es la parte matemática que hay detrás de los códigos correctores y del cifrado.",
    "fuente": "https://guias.usal.es/node/255667",
+   "paraQue": [],
    "explicacionEn": "How much information a message carries, how to protect it from transmission errors and how to hide it from those who should not read it. It is the mathematics behind error-correcting codes and encryption.",
-   "faltaEn": "Information theory, error-correcting codes and finite fields. Ours are useful for encryption.",
+   "faltaEn": "Information theory, error-correcting codes and finite fields. Ours is useful for encryption.",
    "notaEn": null
   },
   {
@@ -1283,6 +1370,7 @@
    "falta": null,
    "explicacion": "Todo lo que se conecta a un ordenador, por dentro: teclados, pantallas, impresoras, discos y sensores. Explica cómo se convierte algo físico, como una pulsación o la luz, en datos que el ordenador puede usar.",
    "fuente": "https://guias.usal.es/node/255600",
+   "paraQue": [],
    "explicacionEn": "Everything that is connected to a computer, from the inside: keyboards, screens, printers, disks and sensors. It explains how something physical, such as a keystroke or light, is turned into data that the computer can use.",
    "faltaEn": null,
    "notaEn": null
@@ -1315,6 +1403,7 @@
    "falta": null,
    "explicacion": "Hacer aplicaciones web actuales, con la parte que ve la persona y la que guarda los datos en el servidor. Incluye cómo se comunican las dos y cómo llevar la misma aplicación al móvil.",
    "fuente": "https://guias.usal.es/node/255695",
+   "paraQue": [],
    "explicacionEn": "Building modern web applications, with the part people see and the part that stores the data on the server. It includes how the two communicate and how to take the same application to a mobile phone.",
    "faltaEn": null,
    "notaEn": null
@@ -1348,6 +1437,7 @@
    "falta": null,
    "explicacion": "Crear mundos en tres dimensiones con un motor de videojuegos: modelos, movimiento, física y sonido. Mezcla la programación con el diseño, y sirve tanto para juegos como para simulaciones.",
    "fuente": "https://guias.usal.es/node/255678",
+   "paraQue": [],
    "explicacionEn": "Creating three-dimensional worlds with a game engine: models, movement, physics and sound. It mixes programming with design, and is useful for both games and simulations.",
    "faltaEn": null,
    "notaEn": null
@@ -1382,6 +1472,7 @@
    "falta": null,
    "explicacion": "Diseñar circuitos escribiéndolos en un lenguaje, en lugar de soldarlos, y cargarlos en un chip que se puede reconfigurar. Une lo aprendido de circuitos digitales con la forma de trabajar de la programación.",
    "fuente": "https://guias.usal.es/node/255764",
+   "paraQue": [],
    "explicacionEn": "Designing circuits by writing them in a language, instead of soldering them, and loading them onto a chip that can be reconfigured. It combines what you learned about digital circuits with the way of working used in programming.",
    "faltaEn": null,
    "notaEn": null
@@ -1416,6 +1507,7 @@
    "falta": "Las plataformas nuevas, el desarrollo para la web y otros canales, y la reutilización con marcos de trabajo.",
    "explicacion": "Maneras recientes de construir software: aprovechar piezas ya hechas, ofrecer funciones como servicios y llegar a varios tipos de dispositivo. También enseña a comparar tecnologías nuevas y valorar sus riesgos antes de elegir una.",
    "fuente": "https://guias.usal.es/node/255771",
+   "paraQue": [],
    "explicacionEn": "Recent ways of building software: making use of ready-made parts, offering functions as services and reaching several types of device. It also teaches how to compare new technologies and assess their risks before choosing one.",
    "faltaEn": "New platforms, development for the web and other channels, and reuse with frameworks.",
    "notaEn": "Its guide advises having passed the foundation and compulsory subjects up to third year."
@@ -1447,6 +1539,7 @@
    "falta": null,
    "explicacion": "Cómo percibe un robot lo que le rodea, calcula dónde está y decide cómo moverse. Junta matemáticas, visión por ordenador y programación, y parte de las prácticas se hacen con robots simulados.",
    "fuente": "https://guias.usal.es/node/255756",
+   "paraQue": [],
    "explicacionEn": "How a robot perceives its surroundings, works out where it is and decides how to move. It brings together mathematics, computer vision and programming, and part of the practical work is done with simulated robots.",
    "faltaEn": null,
    "notaEn": null
@@ -1476,6 +1569,7 @@
    "falta": null,
    "explicacion": "Ordenadores que vigilan y manejan máquinas en una fábrica: recoger datos de sensores, mostrarlos y actuar. Se usan tanto programas industriales como placas pequeñas y baratas.",
    "fuente": "https://guias.usal.es/node/255728",
+   "paraQue": [],
    "explicacionEn": "Computers that monitor and operate machines in a factory: collecting data from sensors, displaying it and acting on it. Both industrial programs and small, inexpensive boards are used.",
    "faltaEn": null,
    "notaEn": null
@@ -1505,6 +1599,7 @@
    "falta": null,
    "explicacion": "Trabajar un tiempo en una empresa o institución, con una persona de allí que te guía. Sirve para probar cómo es la profesión y se cierra con una memoria de lo que has hecho.",
    "fuente": "https://guias.usal.es/node/255731",
+   "paraQue": [],
    "explicacionEn": "Working for a time in a company or institution, with someone there who guides you. It lets you try out the profession and ends with a report on what you have done.",
    "notaEn": "They take the place of two electives. You must have passed the 60 foundation credits and at least 150 between foundation and compulsory ones.",
    "faltaEn": null

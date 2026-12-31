@@ -139,6 +139,7 @@
    "falta": "La aritmética de ordenador y los errores, la interpolación y la resolución numérica de sistemas de ecuaciones.",
    "explicacion": "Derivar e integrar funciones y entender qué significa. Se estudian también las sucesiones y las series, y se programan métodos que dan una solución aproximada cuando la exacta no se puede hallar.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/calculo/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Differentiating and integrating functions and understanding what it means. Sequences and series are studied too, and you program methods that give an approximate solution when the exact one cannot be found.",
    "faltaEn": "Computer arithmetic and errors, interpolation and solving systems of equations numerically.",
    "notaEn": "It relies on the mathematics of the last year of secondary school."
@@ -170,6 +171,7 @@
    "falta": "El amplificador operacional y el detalle de las familias lógicas.",
    "explicacion": "Las leyes de la electricidad y los componentes que las aprovechan. Se montan circuitos en el laboratorio, de corriente continua y alterna, hasta llegar a los que trabajan con ceros y unos.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/fundamentos-fisicos-tecnologicos/guia-docente",
+   "paraQue": [],
    "explicacionEn": "The laws of electricity and the components that make use of them. Circuits are built in the laboratory, with direct and alternating current, until reaching those that work with zeros and ones.",
    "faltaEn": "The operational amplifier and the details of logic families.",
    "notaEn": "It requires differentiation and integration, trigonometry and vector calculus."
@@ -202,6 +204,16 @@
    "falta": "El lenguaje C++ y las clases: nuestra primera asignatura usa C, y las clases las vemos en Java.",
    "explicacion": "Escribir los primeros programas, en C++. Se va de los cálculos más simples a las listas de datos, se dividen los problemas en funciones y se termina creando objetos propios.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/fundamentos-programacion/guia-docente",
+   "paraQue": [
+    {
+     "es": "de las variables a las funciones y los vectores, en C",
+     "en": "from variables to functions and arrays, in C"
+    },
+    {
+     "es": "las clases y los objetos, en Java",
+     "en": "classes and objects, in Java"
+    }
+   ],
    "explicacionEn": "Writing your first programs, in C++. It goes from the simplest calculations to lists of data, problems are divided into functions and it ends with creating your own objects.",
    "faltaEn": "The C++ language and classes: our first subject uses C, and we cover classes in Java.",
    "notaEn": null
@@ -231,6 +243,7 @@
    "falta": null,
    "explicacion": "Una primera visita a lo que rodea a un programa. Se aprende a usar la terminal, a convertir el código en algo ejecutable, a buscar errores y a saber qué hace el sistema operativo.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/fundamentos-software/guia-docente",
+   "paraQue": [],
    "explicacionEn": "A first visit to what surrounds a program. You learn to use the terminal, to turn code into something that can be run, to look for errors and to know what the operating system does.",
    "notaEn": "In the double degrees it advises having already taken Tecnología y Organización de Computadores and Fundamentos de Programación.",
    "faltaEn": null
@@ -257,12 +270,22 @@
    "nota": "Aconseja el curso cero de matemáticas.",
    "nuestras": [
     "algebra",
-    "estadistica"
+    "grafos"
    ],
    "cobertura": "parte",
    "falta": "La divisibilidad, la aritmética modular y los polinomios y cuerpos finitos.",
    "explicacion": "Números enteros, restos y polinomios por un lado; matrices y espacios vectoriales por otro. También se aprende a contar posibilidades sin enumerarlas una a una.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/algebra-lineal-estructuras-matematicas/guia-docente",
+   "paraQue": [
+    {
+     "es": "las matrices, los sistemas de ecuaciones y los espacios vectoriales",
+     "en": "matrices, systems of equations and vector spaces"
+    },
+    {
+     "es": "las técnicas de contar, en el tema 1",
+     "en": "counting techniques, in topic 1"
+    }
+   ],
    "explicacionEn": "Whole numbers, remainders and polynomials on one side; matrices and vector spaces on the other. You also learn to count possibilities without listing them one by one.",
    "faltaEn": "Divisibility, modular arithmetic, and polynomials and finite fields.",
    "notaEn": "It advises the preparatory mathematics course."
@@ -300,6 +323,7 @@
    "falta": "La optimización y la regresión no lineal.",
    "explicacion": "Resumir datos con números y gráficas, medir el azar y decidir con pruebas. Al final se estudia cómo encontrar el valor que hace máximo un beneficio o mínimo un coste.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/estadistica/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Summarising data with numbers and charts, measuring chance and deciding with evidence. At the end you study how to find the value that gives the greatest profit or the lowest cost.",
    "faltaEn": "Optimisation and non-linear regression.",
    "notaEn": null
@@ -325,13 +349,13 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "organizaciones",
-    "creacion-empresas"
+    "organizaciones"
    ],
    "cobertura": "parte",
    "falta": "La dirección de la innovación y las empresas nacidas de la investigación.",
    "explicacion": "Cómo es una empresa por dentro y qué papel cumple en la sociedad. Se repasan sus áreas, de las finanzas a la venta, y cómo nace una empresa a partir de una investigación.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/ingenieria-empresa-sociedad/guia-docente",
+   "paraQue": [],
    "explicacionEn": "What a company is like inside and what role it plays in society. It reviews its areas, from finance to sales, and how a company is born out of a piece of research.",
    "faltaEn": "Innovation management and companies born out of research.",
    "notaEn": null
@@ -367,6 +391,28 @@
    "falta": "El algoritmo de Davis-Putnam, las recurrencias no homogéneas y los grafos planos. La coloración solo la citamos.",
    "explicacion": "Razonar con reglas exactas y demostrar que algo es cierto. Se trabaja con el sí y el no de los circuitos, con la lógica y con los grafos, que son puntos unidos por líneas.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/logica-metodos-discretos/guia-docente",
+   "paraQue": [
+    {
+     "es": "las proposiciones, los predicados y la deducción",
+     "en": "propositions, predicates and deduction"
+    },
+    {
+     "es": "los grafos y los árboles",
+     "en": "graphs and trees"
+    },
+    {
+     "es": "el álgebra de Boole, en el tema 7",
+     "en": "Boolean algebra, in topic 7"
+    },
+    {
+     "es": "la demostración por inducción, en el tema 1",
+     "en": "proof by induction, in topic 1"
+    },
+    {
+     "es": "las recurrencias, en el tema 16",
+     "en": "recurrences, in topic 16"
+    }
+   ],
    "explicacionEn": "Reasoning with exact rules and proving that something is true. You work with the yes and no of circuits, with logic and with graphs, which are points joined by lines.",
    "faltaEn": "The Davis-Putnam algorithm, non-homogeneous recurrences and planar graphs. We only mention colouring.",
    "notaEn": "It advises the preparatory mathematics course."
@@ -394,7 +440,6 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "fundamentos-programacion",
     "fundamentos-programacion-2",
     "programacion-orientada-objetos"
    ],
@@ -402,6 +447,16 @@
    "falta": "Las clases en C++ con memoria dinámica, la sobrecarga de operadores y los ficheros en C++.",
    "explicacion": "Un paso más en C++: pedir memoria mientras el programa funciona y devolverla a tiempo. Se diseñan tipos de datos propios, se reparte el código en módulos y se guardan archivos.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/metodologia-programacion/guia-docente",
+   "paraQue": [
+    {
+     "es": "la memoria, los módulos y los tipos de datos propios, en C",
+     "en": "memory, modules and user-defined data types, in C"
+    },
+    {
+     "es": "las clases y los objetos, en Java",
+     "en": "classes and objects, in Java"
+    }
+   ],
    "explicacionEn": "One step further in C++: asking for memory while the program is running and giving it back in time. You design your own data types, divide the code into modules and save files.",
    "faltaEn": "C++ classes with dynamic memory, operator overloading and files in C++.",
    "notaEn": null
@@ -433,6 +488,7 @@
    "falta": null,
    "explicacion": "Las piezas con las que se hace un ordenador y cómo encajan. Se montan circuitos que suman, eligen o recuerdan, y se sigue el camino de los datos en un ordenador muy sencillo.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/tecnologia-organizacion-computadores/guia-docente",
+   "paraQue": [],
    "explicacionEn": "The parts a computer is made of and how they fit together. You build circuits that add, choose or remember, and follow the path of the data in a very simple computer.",
    "faltaEn": null,
    "notaEn": null
@@ -469,6 +525,7 @@
    "falta": "La unidad de control microprogramada, los riesgos de la segmentación, las subrutinas, y la memoria caché y la entrada y salida con detalle.",
    "explicacion": "Qué hace el procesador con un programa ya traducido a su idioma. Se lee y se escribe ensamblador, y se estudian la memoria, los aparatos conectados y las instrucciones que se solapan.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/estructuras-computadores/guia-docente",
+   "paraQue": [],
    "explicacionEn": "What the processor does with a program already translated into its language. You read and write assembly, and study memory, connected devices and overlapping instructions.",
    "faltaEn": "The microprogrammed control unit, pipelining hazards, subroutines, and cache memory and input/output in detail.",
    "notaEn": null
@@ -498,13 +555,22 @@
    "nota": null,
    "nuestras": [
     "fundamentos-programacion-2",
-    "grafos",
-    "programacion-orientada-objetos"
+    "grafos"
    ],
    "cobertura": "parte",
    "falta": "Los conjuntos y diccionarios, las tablas de dispersión y las colas con prioridad por dentro.",
    "explicacion": "Las distintas maneras de guardar datos en un programa y lo que cuesta usar cada una. Se construyen listas, colas, árboles y tablas en C++, y se aplican a problemas reales.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/estructura-datos/guia-docente",
+   "paraQue": [
+    {
+     "es": "el coste, la recursividad y las listas",
+     "en": "cost, recursion and lists"
+    },
+    {
+     "es": "los árboles y los grafos",
+     "en": "trees and graphs"
+    }
+   ],
    "explicacionEn": "The different ways of storing data in a program and what it costs to use each one. You build lists, queues, trees and tables in C++, and apply them to real problems.",
    "faltaEn": "The inner workings of sets and dictionaries, hash tables and priority queues.",
    "notaEn": null
@@ -539,6 +605,7 @@
    "falta": "Las interfaces gráficas.",
    "explicacion": "Pensar un programa como un grupo de objetos que colaboran. Se parte de un diseño ya hecho, se construye poco a poco y al final se le pone una ventana para usarlo con el ratón.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/programacion-diseno-orientado-objetos/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Thinking of a program as a group of objects that work together. You start from a ready-made design, build it little by little and finally give it a window so that it can be used with the mouse.",
    "faltaEn": "Graphical interfaces.",
    "notaEn": null
@@ -574,6 +641,7 @@
    "falta": null,
    "explicacion": "Programas que hacen varias cosas a la vez, en un ordenador o en muchos. Se aprende a que se esperen, se turnen y se envíen mensajes, y a cumplir plazos en tiempo real.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/sistemas-concurrentes-distribuidos/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Programs that do several things at once, on one computer or on many. You learn to make them wait, take turns and send messages to each other, and to meet deadlines in real time.",
    "faltaEn": null,
    "notaEn": null
@@ -610,6 +678,7 @@
    "falta": null,
    "explicacion": "Cómo está hecho por dentro un sistema operativo. Se estudia de qué forma reparte el procesador y la memoria, organiza los discos y protege unas cosas de otras.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/sistemas-operativos/guia-docente",
+   "paraQue": [],
    "explicacionEn": "How an operating system is made inside. It studies the way it shares out the processor and memory, organises the disks and protects some things from others.",
    "faltaEn": null,
    "notaEn": null
@@ -643,11 +712,21 @@
     "fundamentos-programacion-2"
    ],
    "cobertura": "parte",
-   "falta": "La programación dinámica, la exploración de soluciones en grafos y la técnica voraz en general. Las nuestras tienen la eficiencia, dividir y vencer y algunos algoritmos voraces.",
+   "falta": "La programación dinámica, la exploración de soluciones en grafos y la técnica voraz en general.",
    "explicacion": "Estrategias para resolver problemas sin perder tiempo de cálculo. Se aprende a partir un problema, a elegir en cada paso lo mejor o a aprovechar resultados anteriores, y a compararlas.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/algoritmica/guia-docente",
+   "paraQue": [
+    {
+     "es": "el coste de los algoritmos y los grafos",
+     "en": "the cost of algorithms, and graphs"
+    },
+    {
+     "es": "la recursividad, y dividir y vencer",
+     "en": "recursion, and divide and conquer"
+    }
+   ],
    "explicacionEn": "Strategies for solving problems without wasting computing time. You learn to split a problem, to choose the best at each step or to reuse earlier results, and to compare these strategies.",
-   "faltaEn": "Dynamic programming, exploring solutions in graphs and the greedy technique in general. Ours have efficiency, divide and conquer, and some greedy algorithms.",
+   "faltaEn": "Dynamic programming, exploring solutions in graphs and the greedy technique in general.",
    "notaEn": null
   },
   {
@@ -679,6 +758,7 @@
    "falta": null,
    "explicacion": "Ordenadores que trabajan en paralelo, desde los núcleos de un procesador hasta muchas máquinas unidas. Se programan para repartir el trabajo y se mide lo que se gana.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/arquitectura-computadores/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Computers that work in parallel, from the cores of a processor to many machines joined together. You program them to share out the work and measure what is gained.",
    "faltaEn": null,
    "notaEn": null
@@ -708,13 +788,23 @@
    ],
    "nota": null,
    "nuestras": [
-    "bases-datos",
-    "diseno-bases-datos"
+    "diseno-bases-datos",
+    "bases-datos"
    ],
    "cobertura": "parte",
    "falta": "El nivel interno: las agrupaciones de tablas y el acceso directo por dispersión.",
    "explicacion": "Qué es una base de datos y por qué es mejor que un montón de archivos. Se diseña una, se guardan y se consultan datos y se ve cómo los encuentra tan deprisa.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/fundamentos-bases-datos/guia-docente",
+   "paraQue": [
+    {
+     "es": "el diseño, del diagrama a las tablas",
+     "en": "design, from the diagram to the tables"
+    },
+    {
+     "es": "las consultas y la programación en SQL",
+     "en": "queries and programming in SQL"
+    }
+   ],
    "explicacionEn": "What a database is and why it is better than a pile of files. You design one, store and query data and see how it finds it so quickly.",
    "faltaEn": "The internal level: table clusters and direct access by hashing.",
    "notaEn": null
@@ -753,6 +843,16 @@
    "falta": "La planificación de proyectos, los tipos de pruebas y el mantenimiento, con detalle.",
    "explicacion": "Construir software en serio: saber qué quiere el cliente, diseñarlo y planificar el trabajo. Se ven todas las etapas, incluidas las pruebas y los cambios que llegan después.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/fundamentos-ingenieria-software/guia-docente",
+   "paraQue": [
+    {
+     "es": "las etapas, los requisitos y los diagramas",
+     "en": "the stages, requirements and diagrams"
+    },
+    {
+     "es": "el diseño y los patrones",
+     "en": "design and patterns"
+    }
+   ],
    "explicacionEn": "Building software seriously: knowing what the client wants, designing it and planning the work. It covers all the stages, including testing and the changes that come later.",
    "faltaEn": "Project planning, types of testing and maintenance, in detail.",
    "notaEn": null
@@ -784,13 +884,13 @@
    ],
    "nota": null,
    "nuestras": [
-    "inteligencia-artificial",
-    "logica"
+    "inteligencia-artificial"
    ],
    "cobertura": "completa",
    "falta": null,
    "explicacion": "Programar personajes que perciben, deciden y actúan. Se busca el mejor camino a una meta, se juega contra un rival, se deduce con lógica y se empieza a aprender de los datos.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/inteligencia-artificial/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Programming characters that perceive, decide and act. You look for the best path to a goal, play against an opponent, deduce with logic and start learning from data.",
    "faltaEn": null,
    "notaEn": null
@@ -827,6 +927,16 @@
    "falta": "Los sistemas de información y los modelos de datos que no son relacionales, que solo citamos.",
    "explicacion": "Desarrollar el sistema con el que una organización maneja su información. Se analiza lo que hace falta, se diseñan los datos y se programa una aplicación que los usa.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/diseno-desarrollo-sistemas-informacion/guia-docente",
+   "paraQue": [
+    {
+     "es": "el diseño, del diagrama a las tablas",
+     "en": "design, from the diagram to the tables"
+    },
+    {
+     "es": "el acceso a los datos desde un programa, en los temas 17 y 18",
+     "en": "accessing the data from a program, in topics 17 and 18"
+    }
+   ],
    "explicacionEn": "Developing the system an organisation uses to handle its information. You analyse what is needed, design the data and program an application that uses it.",
    "faltaEn": "Information systems and non-relational data models, which we only mention.",
    "notaEn": null
@@ -854,13 +964,13 @@
    ],
    "nota": null,
    "nuestras": [
-    "redes-computadores",
-    "seguridad-redes"
+    "redes-computadores"
    ],
    "cobertura": "parte",
    "falta": "El encaminamiento dinámico, la fragmentación, el control de errores y de la congestión con detalle, y las aplicaciones multimedia.",
    "explicacion": "El camino de un mensaje por Internet, capa por capa. Se estudian las direcciones, el control de la entrega y los servicios de siempre, como la web y el correo, y cómo protegerlos.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/fundamentos-redes/guia-docente",
+   "paraQue": [],
    "explicacionEn": "The path of a message through the Internet, layer by layer. It studies addresses, delivery control and the usual services, such as the web and email, and how to protect them.",
    "faltaEn": "Dynamic routing, fragmentation, error and congestion control in detail, and multimedia applications.",
    "notaEn": null
@@ -899,6 +1009,7 @@
    "falta": "Casi todo: el modelado, las cámaras, la luz y la interacción. La nuestra sirve para las transformaciones con matrices.",
    "explicacion": "Dibujar objetos en tres dimensiones y moverlos por la pantalla. Se construyen con triángulos, se iluminan, se les pone textura y se hace que respondan al ratón.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/informatica-grafica/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Drawing three-dimensional objects and moving them around the screen. They are built from triangles, lit, given texture and made to respond to the mouse.",
    "faltaEn": "Almost everything: modelling, cameras, light and interaction. Ours is useful for transformations with matrices.",
    "notaEn": null
@@ -934,6 +1045,7 @@
    "falta": null,
    "explicacion": "Elegir, montar y ajustar un servidor. Se conocen sus piezas, se instalan los servicios, se vigila cómo responde y se busca qué lo frena para que rinda más.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/ingenieria-servidores/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Choosing, setting up and tuning a server. You get to know its parts, install the services, watch how it responds and look for what slows it down so that it performs better.",
    "faltaEn": null,
    "notaEn": null
@@ -965,6 +1077,7 @@
    "falta": null,
    "explicacion": "Máquinas imaginarias que leen textos y deciden si cumplen unas reglas. Se empieza con las más simples y se añade memoria poco a poco hasta reconocer lenguajes complicados.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/modelos-computacion/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Imaginary machines that read texts and decide whether they follow certain rules. It starts with the simplest ones and memory is added little by little until complicated languages are recognised.",
    "faltaEn": null,
    "notaEn": null
@@ -1005,6 +1118,16 @@
    "falta": "Las bases de datos distribuidas, la organización de los ficheros con detalle y la administración de Oracle.",
    "explicacion": "Cuidar una base de datos grande para que sea rápida y segura. Se estudia cómo guarda la información en el disco, cómo planea cada consulta y cómo se recupera de un fallo, con Oracle.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/administracion-bases-datos-esistinformac/guia-docente",
+   "paraQue": [
+    {
+     "es": "las transacciones y la recuperación tras un fallo",
+     "en": "transactions and recovery after a failure"
+    },
+    {
+     "es": "los índices y cómo se ejecuta una consulta, en los temas 12 y 13",
+     "en": "indexes and how a query is executed, in topics 12 and 13"
+    }
+   ],
    "explicacionEn": "Looking after a large database so that it is fast and secure. It studies how it stores information on disk, how it plans each query and how it recovers from a failure, using Oracle.",
    "faltaEn": "Distributed databases, file organisation in detail and Oracle administration.",
    "notaEn": null
@@ -1041,6 +1164,7 @@
    "falta": "La preparación de los datos, los modelos profundos para cada tipo de datos y las bibliotecas de Python.",
    "explicacion": "Programas que mejoran con la experiencia. Se preparan los datos, se entrenan modelos que predicen o agrupan, se comprueba si aciertan y se llega a las redes neuronales profundas.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/aprendizaje-automaticoecomputacy-sistintelig/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Programs that improve with experience. You prepare the data, train models that predict or group, check whether they are right and reach deep neural networks.",
    "faltaEn": "Data preparation, deep models for each type of data and the Python libraries.",
    "notaEn": null
@@ -1078,6 +1202,7 @@
    "falta": null,
    "explicacion": "Escribir las partes de un sistema operativo que hablan con la máquina. Se programa el teclado y la pantalla sin ayuda, y se construye el mecanismo que alterna entre tareas.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/arquitectura-sistemas-einga-computadores/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Writing the parts of an operating system that talk to the machine. You program the keyboard and the screen without help, and build the mechanism that switches between tasks.",
    "faltaEn": null,
    "notaEn": null
@@ -1115,6 +1240,7 @@
    "falta": null,
    "explicacion": "Los equipos que resuelven los cálculos más pesados del mundo. Se estudia cómo se conectan sus procesadores y se programan, también con tarjetas gráficas, para repartir el trabajo.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/arquity-computacde-altas-prestacioneseingcom/guia-docente",
+   "paraQue": [],
    "explicacionEn": "The machines that solve the heaviest calculations in the world. It studies how their processors are connected and programs them, also with graphics cards, to share out the work.",
    "faltaEn": null,
    "notaEn": null
@@ -1149,6 +1275,7 @@
    "falta": null,
    "explicacion": "Ordenadores que están por todas partes sin que se noten. Con los sensores de un móvil se reconoce lo que hace una persona, y se programan entornos que se adaptan a ella.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/computacubicua-inteligambiental-etecnolinf/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Computers that are everywhere without being noticed. Using the sensors of a phone you recognise what a person is doing, and program environments that adapt to them.",
    "faltaEn": null,
    "notaEn": null
@@ -1182,6 +1309,7 @@
    "falta": null,
    "explicacion": "Crear circuitos a medida describiéndolos con un lenguaje, en lugar de soldarlos. Se usa VHDL y se prueban en chips que cambian por dentro tantas veces como haga falta.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/desarrollo-hardware-digitaleingcomputador/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Creating custom circuits by describing them in a language instead of soldering them. VHDL is used and they are tested on chips that can be changed inside as many times as needed.",
    "faltaEn": null,
    "notaEn": null
@@ -1225,6 +1353,7 @@
    "falta": "Los relojes lógicos, los algoritmos de coordinación, las redes entre iguales y la programación de llamadas remotas.",
    "explicacion": "Construir aplicaciones cuyas partes viven en ordenadores distintos. Se decide cómo se llaman entre sí, cómo se coordinan sin un reloj común y qué plataforma las sostiene.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/desarrollo-sistemas-distribuidos-eing-soft/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Building applications whose parts live on different computers. You decide how they call each other, how they coordinate without a common clock and which platform supports them.",
    "faltaEn": "Logical clocks, coordination algorithms, peer-to-peer networks and programming remote calls.",
    "notaEn": null
@@ -1256,13 +1385,22 @@
    "nota": null,
    "nuestras": [
     "diseno-software",
-    "ingenieria-software",
     "arquitectura-software"
    ],
    "cobertura": "parte",
    "falta": "Los marcos de pruebas y el desarrollo dirigido por modelos.",
    "explicacion": "Aprovechar soluciones que otros ya han probado para diseñar programas. Se estudia el catálogo clásico de patrones, la arquitectura, las pruebas y cómo generar código a partir de modelos.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/desarrollo-software-eingenieria-software/guia-docente",
+   "paraQue": [
+    {
+     "es": "los patrones de diseño",
+     "en": "design patterns"
+    },
+    {
+     "es": "la arquitectura y las pruebas",
+     "en": "architecture and testing"
+    }
+   ],
    "explicacionEn": "Making use of solutions that others have already tested to design programs. It studies the classic catalogue of patterns, architecture, testing and how to generate code from models.",
    "faltaEn": "Testing frameworks and model-driven development.",
    "notaEn": null
@@ -1297,6 +1435,7 @@
    "falta": null,
    "explicacion": "Diseñar pantallas que se entiendan sin manual. Se estudia cómo percibe y recuerda la gente, se dibujan prototipos y se prueba con usuarios si funcionan para todo el mundo.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/diseno-interfaces-usuario-ing-software/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Designing screens that are understood without a manual. It studies how people perceive and remember, draws prototypes and tests with users whether they work for everyone.",
    "faltaEn": null,
    "notaEn": null
@@ -1330,6 +1469,7 @@
    "falta": null,
    "explicacion": "Diseñar aparatos electrónicos completos, no solo su parte digital. Se adapta la señal de un sensor, se convierte en números y se consigue una alimentación estable.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/diseno-sistemas-electronicos-eingcomputador/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Designing complete electronic devices, not only their digital part. The signal of a sensor is adapted, converted into numbers and a stable power supply is achieved.",
    "faltaEn": null,
    "notaEn": null
@@ -1364,6 +1504,7 @@
    "falta": null,
    "explicacion": "Diseñar un sistema de información pensando en que dure. Se elige su arquitectura, se decide dónde y cómo se guardan los datos y se tienen en cuenta la seguridad y la ley.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/ingenieria-sistemas-informacionesistinf/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Designing an information system with a view to making it last. You choose its architecture, decide where and how the data is stored and take security and the law into account.",
    "faltaEn": null,
    "notaEn": null
@@ -1404,6 +1545,7 @@
    "falta": "Cómo se saca el conocimiento de un experto y cómo se comprueba el sistema terminado.",
    "explicacion": "Pasar lo que sabe una persona experta a un programa que aconseja como ella. Se le hacen las preguntas adecuadas, se escriben sus reglas y se maneja lo que no es seguro.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/ingenieria-conocimientoecomputy-sistint/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Transferring what an expert knows to a program that gives advice as they would. You ask them the right questions, write down their rules and handle what is not certain.",
    "faltaEn": "How to draw out an expert's knowledge and how to check the finished system.",
    "notaEn": null
@@ -1440,6 +1582,7 @@
    "falta": "Los algoritmos meméticos, la evolución diferencial, las colonias de hormigas y las nubes de partículas. La nuestra sirve para la búsqueda local, el enfriamiento simulado y los algoritmos genéticos.",
    "explicacion": "Buscar soluciones muy buenas a problemas donde encontrar la mejor llevaría siglos. Los métodos se inspiran a menudo en la naturaleza, como la evolución o las colonias de hormigas.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/metaheuristicas-ecomputacy-sistinteligentes/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Looking for very good solutions to problems where finding the best one would take centuries. The methods are often inspired by nature, such as evolution or ant colonies.",
    "faltaEn": "Memetic algorithms, differential evolution, ant colonies and particle swarms. Ours is useful for local search, simulated annealing and genetic algorithms.",
    "notaEn": null
@@ -1478,6 +1621,7 @@
    "falta": "Casi toda: los modelos de computación. La nuestra solo tiene los problemas indecidibles y la NP-completitud.",
    "explicacion": "Qué problemas no puede resolver ningún ordenador y cuáles costarían demasiado. Se define qué es calcular con una máquina teórica y se ordenan los problemas por su dificultad.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/modelos-avanzados-computacionecompsist/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Which problems no computer can solve and which would cost too much. Computing is defined by means of a theoretical machine and problems are ordered by difficulty.",
    "faltaEn": "Almost all of it: models of computation. Ours only has undecidable problems and NP-completeness.",
    "notaEn": "Its guide calls Lógica y Métodos Discretos essential."
@@ -1511,6 +1655,7 @@
    "falta": null,
    "explicacion": "Hacer un sitio web de principio a fin. Se escriben las páginas y su estilo, se programa lo que ocurre en el navegador y en el servidor, y se guardan los datos.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/programacion-web-esistemas-informacion/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Making a website from start to finish. You write the pages and their style, program what happens in the browser and on the server, and store the data.",
    "faltaEn": null,
    "notaEn": null
@@ -1547,6 +1692,7 @@
    "falta": null,
    "explicacion": "Que una página aguante millones de visitas. Se reparte la carga entre varios servidores, se protegen y se prepara todo para que el servicio siga aunque uno se estropee.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/servidores-web-altas-prestaciones-etecinf/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Making a page withstand millions of visits. The load is shared among several servers, they are protected and everything is prepared so that the service continues even if one breaks down.",
    "faltaEn": null,
    "notaEn": null
@@ -1583,6 +1729,7 @@
    "falta": null,
    "explicacion": "Programar aplicaciones gráficas en tres dimensiones para la web. Se construye una escena con sus objetos, se anima, se detectan los choques y se cuidan las luces y los materiales.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/sistemas-graficos-ingenieria-software/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Programming three-dimensional graphics applications for the web. You build a scene with its objects, animate it, detect collisions and take care of the lights and materials.",
    "faltaEn": null,
    "notaEn": null
@@ -1616,6 +1763,7 @@
    "falta": null,
    "explicacion": "Preparar los datos de un negocio para mirarlos desde muchos ángulos: por producto, por mes, por ciudad. Se diseña esa estructura, se cargan los datos y se hacen consultas rápidas.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/sistemas-multidimensionales-espsistinformacion/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Preparing the data of a business so that it can be viewed from many angles: by product, by month, by city. You design that structure, load the data and make fast queries.",
    "notaEn": "It requires knowledge of databases and relational design.",
    "faltaEn": null
@@ -1650,6 +1798,7 @@
    "falta": null,
    "explicacion": "Programar con sonido, imágenes y vídeo. Se aprende cómo se convierten en datos y se crea una aplicación que los dibuja, los modifica y los reproduce.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/sistemas-multimedia-etecnologias-informac/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Programming with sound, images and video. You learn how they are turned into data and create an application that draws, modifies and plays them.",
    "faltaEn": null,
    "notaEn": null
@@ -1687,6 +1836,7 @@
    "falta": null,
    "explicacion": "Manejar un pequeño procesador para que mida y mueva cosas. Se le conectan sensores y motores, se comunica con otros aparatos y se construye una aplicación, como un robot móvil.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/sistemas-microprocesadores-eingcomputador/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Handling a small processor so that it measures and moves things. You connect sensors and motors to it, have it communicate with other devices and build an application, such as a mobile robot.",
    "faltaEn": null,
    "notaEn": null
@@ -1727,6 +1877,7 @@
    "falta": null,
    "explicacion": "Llevar un sistema de información a la web con método. Se estudian los requisitos, se diseñan las páginas y sus datos, y se construye con herramientas actuales.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/sistemas-informacion-basados-webeingsoft/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Taking an information system to the web methodically. The requirements are studied, the pages and their data are designed, and it is built with present-day tools.",
    "faltaEn": null,
    "notaEn": null
@@ -1761,6 +1912,7 @@
    "falta": null,
    "explicacion": "Los programas que mueven una empresa: pedidos, almacén, clientes y proveedores. Se conocen los códigos y las normas que permiten a compañías de todo el mundo entenderse.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/sistemas-informacion-empresasesistinf/guia-docente",
+   "paraQue": [],
    "explicacionEn": "The programs that keep a company moving: orders, warehouse, customers and suppliers. You get to know the codes and standards that allow companies all over the world to understand each other.",
    "faltaEn": null,
    "notaEn": null
@@ -1803,6 +1955,7 @@
    "falta": null,
    "explicacion": "Las dos caras de una página: lo que se ve en el navegador y lo que trabaja en el servidor. Se empieza con páginas fijas y se termina con una aplicación hecha con Laravel.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/tecnologias-web-esp-tecnologias-informacion/guia-docente",
+   "paraQue": [],
    "explicacionEn": "The two sides of a page: what is seen in the browser and what works on the server. It starts with static pages and ends with an application made with Laravel.",
    "notaEn": "Its guide calls essential the contents of three subjects on programming and databases.",
    "faltaEn": null
@@ -1840,6 +1993,7 @@
    "falta": "Los protocolos de enrutamiento, las VLAN y las redes inalámbricas por dentro.",
    "explicacion": "Diseñar y mantener la red de una organización. Se estudia cómo se eligen los caminos, cómo se separa una red en varias y cómo se vigila, tanto con cables como sin ellos.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/transmisde-datos-redes-computadetecinf/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Designing and maintaining an organisation's network. It studies how paths are chosen, how a network is separated into several and how it is monitored, both with and without cables.",
    "faltaEn": "Routing protocols, VLANs and the inner workings of wireless networks.",
    "notaEn": null
@@ -1878,6 +2032,7 @@
    "falta": "Los lenguajes para describir problemas, como PDDL y MiniZinc.",
    "explicacion": "Que una máquina haga planes. Se describe un problema con sus condiciones y sus acciones posibles, y el programa encuentra los pasos, incluso cuando no está claro qué ocurrirá.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/tecnicas-sistemas-inteligentesecompsist/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Getting a machine to make plans. You describe a problem with its conditions and possible actions, and the program finds the steps, even when it is not clear what will happen.",
    "faltaEn": "Languages for describing problems, such as PDDL and MiniZinc.",
    "notaEn": null
@@ -1915,6 +2070,7 @@
    "falta": null,
    "explicacion": "Una sola base de datos repartida entre varios lugares. Se decide qué trozo va a cada sitio, cómo se hacen las consultas y cómo se evita que las copias se contradigan.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/bases-datos-distribuidas-sistemas-informac/guia-docente",
+   "paraQue": [],
    "explicacionEn": "A single database spread over several places. You decide which piece goes where, how queries are made and how to prevent the copies from contradicting each other.",
    "faltaEn": null,
    "notaEn": null
@@ -1956,6 +2112,7 @@
    "falta": null,
    "explicacion": "Las salas donde se guardan los servidores de una organización. Se planifican la energía, la red y el almacenamiento, y se crean máquinas virtuales para aprovechar mejor el equipo.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/centros-procesamiento-datos-eingcomput/guia-docente",
+   "paraQue": [],
    "explicacionEn": "The rooms where an organisation's servers are kept. Power, network and storage are planned, and virtual machines are created to make better use of the equipment.",
    "faltaEn": null,
    "notaEn": null
@@ -1994,6 +2151,7 @@
    "falta": null,
    "explicacion": "Programas con autonomía que hablan entre ellos para lograr un objetivo. Se construyen varios, se les enseña a explorar y a negociar, y se conecta con la inteligencia artificial más reciente.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/desarrollo-basado-agentes-ing-software/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Autonomous programs that talk to each other to achieve a goal. You build several, teach them to explore and negotiate, and link this to the latest artificial intelligence.",
    "faltaEn": null,
    "notaEn": null
@@ -2033,6 +2191,7 @@
    "falta": "Casi todo: la programación de la web, por el lado del servidor y por el del navegador. La nuestra sirve para REST, los usuarios y sus permisos, y los contenedores.",
    "explicacion": "Aplicaciones web modernas con JavaScript a ambos lados. Se usan herramientas profesionales, se gestiona quién puede entrar, se ofrecen los datos a otros programas y se pone todo en marcha.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/desarrollo-aplicaciones-internetetecin/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Modern web applications with JavaScript on both sides. You use professional tools, manage who can get in, offer the data to other programs and put everything into operation.",
    "faltaEn": "Almost everything: web programming, on both the server and the browser side. Ours is useful for REST, users and their permissions, and containers.",
    "notaEn": "Having taken one of the three web subjects is enough. It requires HTML, CSS and databases."
@@ -2072,6 +2231,7 @@
    "falta": null,
    "explicacion": "Dirigir un proyecto de principio a fin siguiendo una guía internacional. Un grupo planifica el tiempo, el dinero y las personas de un encargo real, y responde ante los imprevistos.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/direccion-gestion-proyectos-eingasoftware/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Managing a project from start to finish by following an international guide. A group plans the time, money and people of a realistic assignment, and responds to the unexpected.",
    "notaEn": "It shares practical work with Metodologías de Desarrollo Ágil: it advises taking them at the same time.",
    "faltaEn": null
@@ -2111,6 +2271,7 @@
    "falta": null,
    "explicacion": "Preparar un programa para vivir en la nube. A lo largo del curso se desarrolla un proyecto propio, con pruebas automáticas, en contenedores y listo para desplegarse solo.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/infraestructura-virtual-tecnolog-informac/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Preparing a program to live in the cloud. Throughout the course you develop a project of your own, with automatic tests, in containers and ready to be deployed by itself.",
    "notaEn": "It requires using git, a scripting language and HTTP; it offers an online preparatory course.",
    "faltaEn": null
@@ -2142,6 +2303,7 @@
    "falta": null,
    "explicacion": "Convertir los datos de una empresa en decisiones. Se reúnen y se limpian, se dibujan para entenderlos y se aplican técnicas que clasifican, agrupan o descubren relaciones.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/inteligencia-negocio-sistemas-informacion/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Turning a company's data into decisions. It is gathered and cleaned, drawn so that it can be understood, and techniques are applied that classify, group or discover relationships.",
    "notaEn": "It advises programming in Python.",
    "faltaEn": null
@@ -2185,6 +2347,7 @@
    "falta": "El software libre y el desarrollo dirigido por pruebas.",
    "explicacion": "Desarrollar en ciclos cortos y hablando a menudo con quien usará el programa. Se practican Scrum y las pruebas escritas antes que el código, y se estudia el software libre.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/metodologias-desarrollo-agil-eingsoft/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Developing in short cycles and talking often with those who will use the program. You practise Scrum and writing tests before the code, and study free software.",
    "faltaEn": "Free software and test-driven development.",
    "notaEn": "It shares practical work with Dirección y Gestión de Proyectos: it advises taking them at the same time."
@@ -2221,6 +2384,7 @@
    "falta": null,
    "explicacion": "Manejar un ordenador sin teclado ni ratón. Se programan aplicaciones que entienden gestos, movimiento y voz, y se exploran la realidad virtual y la aumentada.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/nuevos-paradigmas-interaccion-ecompsist/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Handling a computer without a keyboard or a mouse. You program applications that understand gestures, movement and voice, and explore virtual and augmented reality.",
    "faltaEn": null,
    "notaEn": null
@@ -2257,6 +2421,7 @@
    "falta": null,
    "explicacion": "Cómo un lenguaje de programación llega a convertirse en instrucciones. Se diseña uno pequeño y se programa su traductor, que comprueba lo escrito y genera código intermedio.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/procesadores-lenguajes-ecomput-sist-int/guia-docente",
+   "paraQue": [],
    "explicacionEn": "How a programming language comes to be turned into instructions. You design a small one and program its translator, which checks what is written and generates intermediate code.",
    "faltaEn": null,
    "notaEn": null
@@ -2294,6 +2459,7 @@
    "falta": null,
    "explicacion": "Lo que hay detrás de un buscador de documentos. Se preparan los textos, se crea un índice, se ordenan los resultados por su interés y se mide si responden a lo que se pedía.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/recuperacion-informacion-sist-informac/guia-docente",
+   "paraQue": [],
    "explicacionEn": "What lies behind a document search engine. You prepare the texts, create an index, order the results by interest and measure whether they answer what was asked.",
    "faltaEn": null,
    "notaEn": null
@@ -2326,13 +2492,13 @@
    ],
    "nota": null,
    "nuestras": [
-    "seguridad-redes",
-    "redes-computadores"
+    "seguridad-redes"
    ],
    "cobertura": "parte",
    "falta": "Las marcas de agua, la esteganografía, la identificación biométrica, los pagos por Internet, las pruebas de conocimiento mínimo y la compartición de secretos.",
    "explicacion": "Proteger la información cuando se guarda y cuando viaja. La mayor parte trata del cifrado, de los métodos históricos a los certificados digitales, y se aplica a la web y a los sistemas.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/seguridad-proteccde-sistinformaticosetecnol/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Protecting information when it is stored and when it travels. Most of it is about encryption, from historical methods to digital certificates, and it is applied to the web and to systems.",
    "faltaEn": "Watermarks, steganography, biometric identification, Internet payments, zero-knowledge proofs and secret sharing.",
    "notaEn": null
@@ -2372,6 +2538,7 @@
    "falta": null,
    "explicacion": "Programar una placa desde el instante en que se enciende, sin ningún sistema operativo. Se prepara el arranque, se atienden las interrupciones y se escriben los controladores uno a uno.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/sistemas-empotrados-ing-computadores/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Programming a board from the moment it is switched on, without any operating system. You prepare the start-up, handle the interrupts and write the drivers one by one.",
    "faltaEn": null,
    "notaEn": null
@@ -2405,6 +2572,7 @@
    "falta": null,
    "explicacion": "Cómo se comparte un mismo cable o el aire sin que los mensajes choquen. Se estudian las señales, la corrección de errores y las redes que se montan en oficinas y empresas.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/tecnologias-red-ing-computadores/guia-docente",
+   "paraQue": [],
    "explicacionEn": "How the same cable, or the air, is shared without messages colliding. It studies signals, error correction and the networks that are set up in offices and companies.",
    "faltaEn": null,
    "notaEn": null
@@ -2445,6 +2613,7 @@
    "falta": null,
    "explicacion": "Que un ordenador entienda lo que hay en una imagen. Se filtra, se localizan detalles, se unen fotos distintas y se entrenan redes neuronales que reconocen objetos.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/vision-computador-computac-sistintel/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Getting a computer to understand what is in an image. It is filtered, details are located, different photos are joined and neural networks that recognise objects are trained.",
    "notaEn": "It advises programming in Python and reading in English.",
    "faltaEn": null
@@ -2477,6 +2646,7 @@
    "falta": null,
    "explicacion": "Python para hacer ciencia e ingeniería. Se usan sus bibliotecas de cálculo y de análisis de datos, se dibujan los resultados y se crean ventanas para manejar los programas.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/programacion-tecnica-cientifica-ecomputsist/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Python for doing science and engineering. You use its calculation and data analysis libraries, draw the results and create windows for operating the programs.",
    "faltaEn": null,
    "notaEn": null
@@ -2509,6 +2679,7 @@
    "falta": null,
    "explicacion": "Imitar con un programa algo real, como la cola de un banco, para probar cambios sin riesgo. Se genera azar con el ordenador y se interpreta lo que ocurre en miles de repeticiones.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/simulacion-sistemas-computac-sistintelig/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Using a program to imitate something real, such as a queue at a bank, in order to try out changes without risk. Chance is generated by the computer and you interpret what happens in thousands of repetitions.",
    "faltaEn": null,
    "notaEn": null
@@ -2541,6 +2712,7 @@
    "falta": null,
    "explicacion": "Qué es la información y cómo se mide. Se buscan formas de escribir mensajes con el menor espacio posible y otras que permiten descubrir y arreglar los errores al enviarlos.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/teoria-informacion-codificacion-csi/guia-docente",
+   "paraQue": [],
    "explicacionEn": "What information is and how it is measured. You look for ways of writing messages in as little space as possible, and others that allow errors to be found and fixed when they are sent.",
    "faltaEn": null,
    "notaEn": null
@@ -2575,6 +2747,7 @@
    "falta": "La lógica combinatoria, el cálculo lambda y la programación en Haskell.",
    "explicacion": "La lógica convertida en dos maneras de programar. Con Prolog se escriben reglas y se deja que el ordenador deduzca, y con Haskell todo se construye uniendo funciones.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/logica-programacion-ing-software/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Logic turned into two ways of programming. With Prolog you write rules and let the computer deduce, and with Haskell everything is built by joining functions.",
    "faltaEn": "Combinatory logic, lambda calculus and programming in Haskell.",
    "notaEn": null
@@ -2608,6 +2781,7 @@
    "falta": null,
    "explicacion": "Construir el mundo visual de un videojuego. Se crean terrenos y personajes, se mueven la cámara y las figuras, y se consigue que reaccionen cuando chocan.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/programacion-grafica-videojuegos-eingsoft/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Building the visual world of a video game. You create terrain and characters, move the camera and the figures, and make them react when they collide.",
    "faltaEn": null,
    "notaEn": null
@@ -2642,6 +2816,7 @@
    "falta": "Casi todo: el análisis de programas maliciosos, el hacking ético y la informática forense.",
    "explicacion": "Mirar la seguridad desde los dos lados, el de quien ataca y el de quien defiende. Se refuerza un sistema, se examinan programas dañinos y se buscan pruebas tras un incidente.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/seguridad-sistemas-operativos-eingsoft/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Looking at security from both sides, that of the attacker and that of the defender. You strengthen a system, examine harmful programs and look for evidence after an incident.",
    "faltaEn": "Almost everything: malware analysis, ethical hacking and computer forensics.",
    "notaEn": null
@@ -2675,6 +2850,7 @@
    "falta": null,
    "explicacion": "Los ordenadores que controlan una fábrica. Se programan los autómatas que mueven las máquinas, se leen sus sensores y se ajusta la respuesta para que sea rápida y estable.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/informatica-industrial-ingen-computadores/guia-docente",
+   "paraQue": [],
    "explicacionEn": "The computers that control a factory. You program the controllers that move the machines, read their sensors and adjust the response so that it is fast and stable.",
    "faltaEn": null,
    "notaEn": null
@@ -2706,6 +2882,7 @@
    "falta": null,
    "explicacion": "Tecnología que se lleva puesta o incluso dentro del cuerpo. Se estudian los implantes, las ayudas para recuperar un sentido y los aparatos que se manejan con el cerebro.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/tecnologias-emergentes-ing-computadores/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Technology that is worn or even placed inside the body. It studies implants, aids for recovering one of the senses and devices that are controlled with the brain.",
    "faltaEn": null,
    "notaEn": null
@@ -2735,6 +2912,7 @@
    "falta": null,
    "explicacion": "Organizar una biblioteca que solo existe en forma digital. Se decide qué se guarda, cómo se describe para encontrarlo y cómo se conserva durante muchos años.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/gestion-recursos-digitales-sistinformac/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Organising a library that exists only in digital form. You decide what is kept, how it is described so that it can be found and how it is preserved for many years.",
    "faltaEn": null,
    "notaEn": null
@@ -2766,6 +2944,7 @@
    "falta": "Casi todo: los modelos de redes, la centralidad, las comunidades y los contagios. La nuestra sirve para la base de los grafos.",
    "explicacion": "Qué tienen en común una red de amigos, Internet y una epidemia. Se dibujan como grafos, se buscan los puntos más influyentes y los grupos, y se simula cómo se contagia algo.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/redes-sistemas-complejos-sistinformac/guia-docente",
+   "paraQue": [],
    "explicacionEn": "What a network of friends, the Internet and an epidemic have in common. They are drawn as graphs, you look for the most influential points and the groups, and simulate how something spreads.",
    "faltaEn": "Almost everything: network models, centrality, communities and contagion. Ours is useful for the basis of graphs.",
    "notaEn": null
@@ -2797,6 +2976,7 @@
    "falta": null,
    "explicacion": "Trabajar con datos que tienen un lugar en el mapa. Se recogen, se guardan y se combinan en capas para responder preguntas, y se publican en mapas para la web.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/sistemas-informacion-geograficos-esistinfor/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Working with data that has a place on the map. It is collected, stored and combined in layers to answer questions, and published in maps for the web.",
    "faltaEn": null,
    "notaEn": null
@@ -2828,6 +3008,7 @@
    "falta": null,
    "explicacion": "Hacer que las imágenes y los sonidos ocupen menos y encontrarlos después. Se comparan los métodos que no pierden nada con los que sacrifican algún detalle.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/compresion-recuperacde-informmultimedietec/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Making images and sounds take up less space and finding them afterwards. Methods that lose nothing are compared with those that sacrifice some detail.",
    "faltaEn": null,
    "notaEn": null
@@ -2857,6 +3038,7 @@
    "falta": null,
    "explicacion": "Manipular fotografías con programas en Python. Se mejora el contraste, se quita el ruido, se trabaja con el color y se separan los objetos del fondo.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/tratamiento-imagenes-digitalesetecnolinform/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Manipulating photographs with programs in Python. You improve the contrast, remove noise, work with colour and separate the objects from the background.",
    "faltaEn": null,
    "notaEn": null
@@ -2882,13 +3064,13 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "creacion-empresas",
-    "organizaciones"
+    "creacion-empresas"
    ],
    "cobertura": "parte",
    "falta": "El plan de producción y la organización del personal con detalle.",
    "explicacion": "Convertir una idea en un negocio sobre el papel. En grupo se estudia el mercado, se organiza la empresa, se hacen las cuentas y se conocen los trámites y las ayudas.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/creacion-empresas-gestion-emprendedora/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Turning an idea into a business on paper. As a group you study the market, organise the company, do the accounts and get to know the paperwork and the support available.",
    "faltaEn": "The production plan and staff organisation in detail.",
    "notaEn": null
@@ -2919,13 +3101,13 @@
    ],
    "nota": null,
    "nuestras": [
-    "seguridad-redes",
-    "redes-computadores"
+    "seguridad-redes"
    ],
    "cobertura": "parte",
    "falta": "La aritmética con números enormes, la primalidad y la programación de los cifrados.",
    "explicacion": "Las matemáticas que mantienen un secreto, llevadas a un programa. Se manejan números enormes, se buscan primos y se programan los cifrados y las firmas desde cero.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/criptografia-computacion-ecomput-sist-intel/guia-docente",
+   "paraQue": [],
    "explicacionEn": "The mathematics that keeps a secret, turned into a program. You handle enormous numbers, look for primes and program ciphers and signatures from scratch.",
    "faltaEn": "Arithmetic with huge numbers, primality and programming the ciphers.",
    "notaEn": null
@@ -2955,6 +3137,7 @@
    "falta": null,
    "explicacion": "Las leyes que afectan a quien trabaja con la informática. Explica la protección de datos, los contratos por Internet, los derechos sobre un programa y los delitos informáticos.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/derecho-informatico/guia-docente",
+   "paraQue": [],
    "explicacionEn": "The laws that affect those who work with computers. It explains data protection, contracts over the Internet, rights over a program and computer crime.",
    "faltaEn": null,
    "notaEn": null
@@ -2987,6 +3170,7 @@
    "falta": null,
    "explicacion": "Hacer un videojuego y conocer su historia y su negocio. Se programan los gráficos, el sonido, la física y unos rivales con cierta inteligencia, también para jugar en red.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/programacion-ludica-computac-sistint/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Making a video game and learning about its history and business. You program the graphics, sound, physics and opponents with some intelligence, also for playing online.",
    "faltaEn": null,
    "notaEn": null
@@ -3016,6 +3200,7 @@
    "falta": null,
    "explicacion": "Pasar unas 300 horas en una empresa haciendo un trabajo relacionado con la carrera. Al acabar, esa experiencia se reconoce como una asignatura.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/practicas-empresa/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Spending around 300 hours in a company doing work related to the degree. At the end, that experience is recognised as a subject.",
    "notaEn": "A company must select the student, and at least 300 hours are needed. It advises having passed the first three years.",
    "faltaEn": null
@@ -3048,6 +3233,7 @@
    "falta": null,
    "explicacion": "Los brazos robóticos que trabajan en las fábricas. Se calcula cómo colocar cada articulación para llegar a un punto, se planea el movimiento y se programa un robot de verdad.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/robotica-industrial-computy-sist-intel/guia-docente",
+   "paraQue": [],
    "explicacionEn": "The robotic arms that work in factories. You calculate how to place each joint to reach a point, plan the movement and program a real robot.",
    "notaEn": "It advises programming in C or C++ and in Python.",
    "faltaEn": null
@@ -3079,6 +3265,7 @@
    "falta": null,
    "explicacion": "Pensar en lo que la informática le hace a la sociedad. Se debaten casos sobre la intimidad, la desigualdad o el poder de las plataformas, y la responsabilidad de cada profesional.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/etica-informatica-sociedad-informacion/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Thinking about what computing does to society. You discuss cases about privacy, inequality or the power of platforms, and the responsibility of each professional.",
    "faltaEn": null,
    "notaEn": null
@@ -3110,6 +3297,7 @@
    "falta": null,
    "explicacion": "Dar vida a personajes creados con el ordenador. Se marcan las posturas principales y el programa calcula las intermedias, y se usan esqueletos y movimientos de personas reales.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/animacion-ordenador-ing-software/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Bringing computer-made characters to life. You set the main poses and the program works out those in between, and use skeletons and the movements of real people.",
    "faltaEn": null,
    "notaEn": null
@@ -3142,6 +3330,16 @@
    "falta": "El lenguaje Scala, la programación funcional más avanzada y los antipatrones.",
    "explicacion": "Mezclar los objetos con la programación basada en funciones. Se usan las novedades de Java, se aprende el lenguaje Scala y se mejora código ya escrito sin cambiar lo que hace.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/nuevas-tecnologias-programacion-eingsoft/guia-docente",
+   "paraQue": [
+    {
+     "es": "los objetos y las funciones en Java",
+     "en": "objects and functions in Java"
+    },
+    {
+     "es": "los patrones y las señales de mal diseño",
+     "en": "patterns and the signs of bad design"
+    }
+   ],
    "explicacionEn": "Mixing objects with function-based programming. You use the newer features of Java, learn the Scala language and improve existing code without changing what it does.",
    "faltaEn": "The Scala language, more advanced functional programming and antipatterns.",
    "notaEn": "It advises having passed the subjects of the previous semesters."
@@ -3175,6 +3373,7 @@
    "falta": null,
    "explicacion": "Dividir un cálculo grande para que muchos procesadores lo hagan juntos. Se programan tarjetas gráficas y grupos de ordenadores, y se mide cuánto tiempo se ahorra de verdad.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/programacion-paralela-eing-software/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Dividing a large calculation so that many processors do it together. You program graphics cards and groups of computers, and measure how much time is really saved.",
    "faltaEn": null,
    "notaEn": null
@@ -3209,6 +3408,7 @@
    "falta": null,
    "explicacion": "Diseñar la placa verde que hay dentro de casi cualquier aparato y fabricarla. Se dibuja el circuito, se colocan los componentes, se suelda y se comprueba que funciona.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/circuitos-integrados-impresos-ing-computad/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Designing the green board found inside almost any device and manufacturing it. You draw the circuit, place the components, solder it and check that it works.",
    "faltaEn": null,
    "notaEn": null
@@ -3248,6 +3448,7 @@
    "falta": null,
    "explicacion": "Mantener y reparar ordenadores. Se eligen las piezas de un equipo, se previenen las averías por calor o por electricidad y se aprende a localizar cuál falla.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/mantenimiento-equipos-informaticoseingcomp/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Maintaining and repairing computers. You choose the parts of a machine, prevent faults caused by heat or electricity and learn to locate which one is failing.",
    "faltaEn": null,
    "notaEn": null
@@ -3280,6 +3481,7 @@
    "falta": null,
    "explicacion": "Los aparatos con los que entramos en contacto con el ordenador, del teclado a los mandos de juego. Se programan directamente y se estudian los que ayudan a personas con discapacidad.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/perifericos-dispositde-interfaz-humanaesisi/guia-docente",
+   "paraQue": [],
    "explicacionEn": "The devices through which we come into contact with the computer, from the keyboard to game controllers. You program them directly and study those that help people with disabilities.",
    "faltaEn": null,
    "notaEn": null
@@ -3314,6 +3516,7 @@
    "falta": null,
    "explicacion": "Portales en los que muchas personas publican y colaboran. Se construyen con gestores de contenidos ya preparados, se adaptan a cada caso y se cumplen las leyes sobre datos.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/sistcooperativos-gestion-contenidosesisi/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Portals where many people publish and collaborate. They are built with ready-made content managers, adapted to each case, and comply with data laws.",
    "notaEn": "It advises knowing HTML, CSS, PHP, JavaScript and MySQL.",
    "faltaEn": null
@@ -3346,6 +3549,7 @@
    "falta": null,
    "explicacion": "Las matemáticas para tratar un sonido o una medida con el ordenador. Se descompone en frecuencias y se diseñan filtros que dejan pasar solo lo que interesa.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/procesamiento-digital-senalesetecinform/guia-docente",
+   "paraQue": [],
    "explicacionEn": "The mathematics for processing a sound or a measurement with a computer. It is broken down into frequencies, and filters are designed that let through only what is of interest.",
    "notaEn": "It advises programming in C or C++ and in Python.",
    "faltaEn": null
@@ -3378,6 +3582,7 @@
    "falta": null,
    "explicacion": "Desarrollar aplicaciones para el móvil mediante varios proyectos. Se cuidan la pantalla pequeña, la conexión y la seguridad, y se aprovechan funciones como la localización.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/programacion-dispositivos-movilesetecinform/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Developing mobile applications through several projects. You take care of the small screen, the connection and security, and make use of features such as location.",
    "faltaEn": null,
    "notaEn": null
@@ -3410,6 +3615,7 @@
    "falta": null,
    "explicacion": "Conseguir que una llamada o un vídeo por Internet no se corten. Se estudia cómo dar prioridad a unos datos sobre otros y cómo funcionan las redes de telefonía móvil.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/redes-multiservicio-etecnologias-informacion/guia-docente",
+   "paraQue": [],
    "explicacionEn": "Making sure that a call or a video over the Internet does not break up. It studies how to give some data priority over other data and how mobile phone networks work.",
    "faltaEn": null,
    "notaEn": null
@@ -3439,6 +3645,7 @@
    "falta": null,
    "explicacion": "El proyecto que cierra la carrera, casi siempre individual y defendido ante un tribunal. Puede ser un desarrollo profesional, un experimento o un estudio de un caso.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/proyecto-fin-grado/guia-docente",
+   "paraQue": [],
    "explicacionEn": "The project that closes the degree, almost always individual and defended before a panel. It may be a professional development, an experiment or a case study.",
    "notaEn": "In addition, you must have passed 80% of the basic credits and enrol in everything that is left.",
    "faltaEn": null

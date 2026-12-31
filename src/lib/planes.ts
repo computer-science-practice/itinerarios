@@ -12,7 +12,7 @@ export interface Asignatura {
 	id: string; nombre: string; creditos: number; tipo: 'basica' | 'obligatoria' | 'optativa' | 'tfg';
 	semestre: number | null; anual: boolean; curso: number | null;
 	requisitos: string[]; recomendadas: string[]; deducidas: string[]; aLaVez: string[]; bastaCursada: string[]; bastaUna: string[];
-	creditosMinimos: number | null; bloques: ('basica' | 'obligatoria')[]; itinerarios: string[]; complementariaDe: string[]; nota: string | null; nuestras: string[];
+	creditosMinimos: number | null; bloques: ('basica' | 'obligatoria')[]; itinerarios: string[]; complementariaDe: string[]; nota: string | null; nuestras: string[]; paraQue: Record<Lang, string>[];
 	cobertura: string; falta: string | null; explicacion: string; explicacionEn: string; faltaEn: string | null; notaEn: string | null; fuente: string | null;
 }
 export interface Ficha {

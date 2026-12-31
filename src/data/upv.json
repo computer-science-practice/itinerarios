@@ -160,6 +160,7 @@
    "falta": "Los receptores y su fuerza contraelectromotriz, el momento magnético, y por qué se imanta un material con detalle.",
    "explicacion": "La física de la electricidad: las cargas, los campos y los imanes. Con ella se resuelven circuitos, se mide en el laboratorio y se entiende de qué están hechos los chips.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11540&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "The physics of electricity: charges, fields and magnets. With it you solve circuits, take measurements in the laboratory and understand what chips are made of.",
    "faltaEn": "Receivers and their back electromotive force, the magnetic moment, and why a material becomes magnetised in detail.",
    "notaEn": "It considers vector calculus, derivatives, integrals and the basic physics of upper secondary school essential."
@@ -195,6 +196,7 @@
    "falta": "Los modos de direccionamiento y la codificación de las instrucciones con detalle.",
    "explicacion": "Cómo se escriben los números y las letras con ceros y unos, y qué circuitos los manejan. Se termina viendo cómo sigue el procesador las órdenes de un programa en ensamblador.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11542&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "How numbers and letters are written with zeros and ones, and which circuits handle them. It ends by looking at how the processor follows the orders of an assembly program.",
    "faltaEn": "Addressing modes and instruction encoding in detail.",
    "notaEn": null
@@ -235,6 +237,16 @@
    "falta": "Programar en Java desde el principio: nuestra primera asignatura usa C.",
    "explicacion": "Aprender a programar con Java, sin saber nada antes. Se plantean problemas sencillos y se resuelven con variables, decisiones, repeticiones y listas de datos.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11541&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [
+    {
+     "es": "las ideas básicas, en C",
+     "en": "the basic ideas, in C"
+    },
+    {
+     "es": "el lenguaje Java, los objetos y las colecciones",
+     "en": "the Java language, objects and collections"
+    }
+   ],
    "explicacionEn": "Learning to program with Java, without knowing anything beforehand. Simple problems are set and solved with variables, decisions, repetition and lists of data.",
    "faltaEn": "Programming in Java from the start: our first subject uses C.",
    "notaEn": null
@@ -270,6 +282,7 @@
    "falta": "Las series de potencias.",
    "explicacion": "Funciones, integrales y sumas de infinitos términos, siempre con una aplicación a la vista. En las prácticas se calcula con el ordenador lo que a mano costaría demasiado.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11545&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Functions, integrals and sums of infinitely many terms, always with an application in sight. In the practical sessions the computer calculates what would take too much effort by hand.",
    "faltaEn": "Power series.",
    "notaEn": null
@@ -298,13 +311,30 @@
     "logica",
     "grafos",
     "algebra",
-    "estadistica",
     "fundamentos-computadores"
    ],
    "cobertura": "parte",
    "falta": "Los conjuntos, las relaciones, la aritmética modular y los retículos.",
    "explicacion": "Las matemáticas que usa la informática para razonar. Se aprende a demostrar, a contar posibilidades, a trabajar con restos y a describir relaciones con puntos y líneas.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11547&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [
+    {
+     "es": "las proposiciones, los predicados y la deducción",
+     "en": "propositions, predicates and deduction"
+    },
+    {
+     "es": "las técnicas de contar, los grafos y los árboles",
+     "en": "counting techniques, graphs and trees"
+    },
+    {
+     "es": "la demostración por inducción, en el tema 1",
+     "en": "proof by induction, in topic 1"
+    },
+    {
+     "es": "el álgebra de Boole, en el tema 7",
+     "en": "Boolean algebra, in topic 7"
+    }
+   ],
    "explicacionEn": "The mathematics computing uses for reasoning. You learn to prove things, to count possibilities, to work with remainders and to describe relationships with points and lines.",
    "faltaEn": "Sets, relations, modular arithmetic and lattices.",
    "notaEn": null
@@ -336,6 +366,7 @@
    "falta": "El sistema productivo con detalle y los sistemas de información de la empresa.",
    "explicacion": "Las partes de una empresa y las decisiones que se toman en cada una. Se habla de estrategia, dinero, ventas y producción, y del papel que tiene la información en todo ello.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11538&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "The parts of a company and the decisions made in each one. It covers strategy, money, sales and production, and the role that information plays in all of it.",
    "faltaEn": "The production system in detail and the company's information systems.",
    "notaEn": null
@@ -373,6 +404,7 @@
    "falta": null,
    "explicacion": "Entender datos y tomar decisiones aunque no se tenga toda la información. Se resumen con gráficas, se calcula lo probable y se aprende a generalizar a partir de una muestra.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11539&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Understanding data and making decisions even without all the information. It is summarised with charts, you work out what is likely and learn to generalise from a sample.",
    "notaEn": "It relies on upper secondary school mathematics.",
    "faltaEn": null
@@ -403,13 +435,22 @@
    "nota": null,
    "nuestras": [
     "programacion-orientada-objetos",
-    "fundamentos-programacion",
     "fundamentos-programacion-2"
    ],
    "cobertura": "parte",
    "falta": "El análisis de la eficiencia y las estructuras enlazadas en Java, que las nuestras ven en C, y los ficheros.",
    "explicacion": "Seguir avanzando en Java: funciones que se llaman a sí mismas, clases que heredan de otras y archivos. También se mide cuánto tarda un programa y se construyen pilas y colas.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11543&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [
+    {
+     "es": "los objetos en Java",
+     "en": "objects in Java"
+    },
+    {
+     "es": "la recursividad, el coste y las listas, en C",
+     "en": "recursion, cost and lists, in C"
+    }
+   ],
    "explicacionEn": "Making further progress in Java: functions that call themselves, classes that inherit from others and files. You also measure how long a program takes and build stacks and queues.",
    "faltaEn": "Efficiency analysis and linked structures in Java, which ours cover in C, and files.",
    "notaEn": null
@@ -443,6 +484,7 @@
    "falta": "Las distintas familias de circuitos lógicos y sus características eléctricas: la nuestra solo explica CMOS.",
    "explicacion": "El transistor, la pieza diminuta que se repite por miles de millones en un procesador. Se estudia cómo funciona y cómo se combinan unos cuantos para hacer puertas lógicas y memorias.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11544&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "The transistor, the tiny part repeated billions of times in a processor. It studies how it works and how a few of them are combined to make logic gates and memories.",
    "faltaEn": "The different families of logic circuits and their electrical characteristics: ours only explains CMOS.",
    "notaEn": null
@@ -477,6 +519,7 @@
    "falta": "Las aplicaciones: cadenas de Markov y ecuaciones en diferencias y diferenciales.",
    "explicacion": "Sistemas de ecuaciones y matrices, y los espacios de vectores que hay detrás. Se termina con usos reales, como predecir a largo plazo un proceso que cambia paso a paso.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11546&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Systems of equations and matrices, and the vector spaces behind them. It ends with real uses, such as making long-term predictions about a process that changes step by step.",
    "faltaEn": "The applications: Markov chains, and difference and differential equations.",
    "notaEn": null
@@ -510,6 +553,7 @@
    "falta": "La segmentación con detalle, la aritmética de coma flotante por dentro, los periféricos y las interconexiones.",
    "explicacion": "Desmontar un ordenador, pieza a pieza, a lo largo de todo un curso. Se estudian el procesador, los circuitos que calculan, las memorias y la conexión con los aparatos externos.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11552&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Taking a computer apart, piece by piece, over a whole year. It studies the processor, the circuits that calculate, memories and the connection with external devices.",
    "faltaEn": "Pipelining in detail, the inner workings of floating-point arithmetic, peripherals and interconnections.",
    "notaEn": "It lasts the whole year."
@@ -542,11 +586,21 @@
     "logica"
    ],
    "cobertura": "parte",
-   "falta": "Casi toda: la programación funcional y la semántica de los lenguajes. Las nuestras solo tienen los tipos y el polimorfismo en Java y una introducción a Prolog.",
+   "falta": "Casi todo: la programación funcional y la semántica de los lenguajes.",
    "explicacion": "Comparar formas de programar que parten de ideas muy distintas. Se escriben programas hechos solo de funciones y otros hechos de reglas lógicas, y se define con rigor qué significa cada uno.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11557&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [
+    {
+     "es": "los tipos y el polimorfismo en Java",
+     "en": "types and polymorphism in Java"
+    },
+    {
+     "es": "la programación lógica, en el tema 11",
+     "en": "logic programming, in topic 11"
+    }
+   ],
    "explicacionEn": "Comparing ways of programming that start from very different ideas. You write programs made only of functions and others made of logical rules, and define rigorously what each one means.",
-   "faltaEn": "Almost all of it: functional programming and language semantics. Ours only have types and polymorphism in Java and an introduction to Prolog.",
+   "faltaEn": "Almost everything: functional programming and the semantics of languages.",
    "notaEn": null
   },
   {
@@ -572,13 +626,13 @@
    "bloques": [],
    "nota": "Anual.",
    "nuestras": [
-    "redes-computadores",
-    "seguridad-redes"
+    "redes-computadores"
    ],
    "cobertura": "parte",
    "falta": "El nivel físico y las redes de área local con detalle.",
    "explicacion": "Recorrer una red de arriba abajo, desde el navegador hasta la señal del cable. Se ve qué hace cada nivel para que un mensaje llegue entero, y cómo mantenerlo en secreto.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=12990&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Going through a network from top to bottom, from the browser to the signal in the cable. You see what each level does so that a message arrives complete, and how to keep it secret.",
    "faltaEn": "The physical level and local area networks in detail.",
    "notaEn": "It lasts the whole year."
@@ -612,6 +666,7 @@
    "falta": null,
    "explicacion": "Lo que hace el sistema operativo mientras usas el ordenador. Se programa en C y en Bash para crear procesos, coordinar hilos y manejar archivos, y se estudia el reparto de la memoria.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11561&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "What the operating system does while you use the computer. You program in C and Bash to create processes, coordinate threads and handle files, and study how memory is shared out.",
    "faltaEn": null,
    "notaEn": null
@@ -644,6 +699,7 @@
    "falta": null,
    "explicacion": "Las máquinas teóricas más sencillas y los lenguajes que son capaces de reconocer. Se describen de tres formas equivalentes, se pasa de una a otra y se busca la máquina más pequeña.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11564&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "The simplest theoretical machines and the languages they are able to recognise. They are described in three equivalent ways, you move from one to another and look for the smallest machine.",
    "faltaEn": null,
    "notaEn": null
@@ -673,6 +729,7 @@
    "falta": null,
    "explicacion": "Ejercer la informática con responsabilidad. Se tratan los perfiles de la profesión, las leyes sobre datos y programas, el trabajo de perito y los dilemas éticos.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11550&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Practising computing responsibly. It covers the profiles of the profession, laws on data and programs, the work of an expert witness and ethical dilemmas.",
    "faltaEn": null,
    "notaEn": null
@@ -703,13 +760,22 @@
    "nota": null,
    "nuestras": [
     "fundamentos-programacion-2",
-    "grafos",
-    "programacion-orientada-objetos"
+    "grafos"
    ],
    "cobertura": "parte",
    "falta": "Las tablas de dispersión, los montículos, los árboles de búsqueda y las estructuras de partición por dentro.",
    "explicacion": "Las estructuras que permiten encontrar un dato entre millones sin mirarlos todos. Se programan en Java árboles, tablas, montículos y grafos, y se elige la adecuada para cada caso.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11551&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [
+    {
+     "es": "el coste, la recursividad y las listas",
+     "en": "cost, recursion and lists"
+    },
+    {
+     "es": "los árboles y los grafos",
+     "en": "trees and graphs"
+    }
+   ],
    "explicacionEn": "The structures that make it possible to find one item among millions without looking at them all. You program trees, tables, heaps and graphs in Java, and choose the right one for each case.",
    "faltaEn": "The inner workings of hash tables, heaps, search trees and disjoint-set structures.",
    "notaEn": null
@@ -742,6 +808,7 @@
    "falta": null,
    "explicacion": "Por qué algunos aparatos desesperan y otros se usan sin pensar. Se estudia a las personas y sus tareas, se diseña la pantalla en papel y en el ordenador y se evalúa con usuarios.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11556&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Why some devices are maddening and others are used without thinking. You study people and their tasks, design the screen on paper and on the computer and evaluate it with users.",
    "faltaEn": null,
    "notaEn": null
@@ -778,6 +845,7 @@
    "falta": null,
    "explicacion": "Coordinar tareas que ocurren al mismo tiempo, primero en Java y después entre ordenadores. Se evita que se bloqueen o que estropeen los datos comunes, y se atiende a los plazos.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11562&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Coordinating tasks that happen at the same time, first in Java and then between computers. You prevent them from blocking each other or spoiling shared data, and pay attention to deadlines.",
    "faltaEn": null,
    "notaEn": null
@@ -809,13 +877,23 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "bases-datos",
-    "diseno-bases-datos"
+    "diseno-bases-datos",
+    "bases-datos"
    ],
    "cobertura": "completa",
    "falta": null,
    "explicacion": "Sacar partido a una base de datos y diseñar las propias. Se escriben consultas en SQL cada vez más difíciles, se pasa de un diagrama a las tablas y se programa dentro del servidor.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11548&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [
+    {
+     "es": "el diseño, del diagrama a las tablas",
+     "en": "design, from the diagram to the tables"
+    },
+    {
+     "es": "las consultas y la programación en SQL",
+     "en": "queries and programming in SQL"
+    }
+   ],
    "explicacionEn": "Making the most of a database and designing your own. You write increasingly difficult SQL queries, go from a diagram to the tables and program inside the server.",
    "faltaEn": null,
    "notaEn": null
@@ -850,6 +928,7 @@
    "falta": null,
    "explicacion": "Escribir programas que usan muchos procesadores para acabar antes. Se practica con un equipo real de dos formas: compartiendo la memoria y enviando mensajes entre máquinas.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11549&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Writing programs that use many processors to finish sooner. You practise on a real machine in two ways: sharing memory and sending messages between machines.",
    "faltaEn": null,
    "notaEn": null
@@ -882,6 +961,7 @@
    "falta": null,
    "explicacion": "Las técnicas que hacen rápido a un procesador y cómo medir si funcionan. Se ve cómo adivina el siguiente paso, cómo lanza varias instrucciones a la vez y cómo organiza sus memorias.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11553&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "The techniques that make a processor fast and how to measure whether they work. You see how it guesses the next step, launches several instructions at once and organises its memories.",
    "faltaEn": null,
    "notaEn": null
@@ -919,6 +999,16 @@
    "falta": "El diseño de la interfaz y los tipos de pruebas con detalle.",
    "explicacion": "Los métodos para crear programas de calidad entre varias personas. Se dibujan diagramas en UML, se separa la aplicación en tres capas y se diseña cada una, con sus pruebas.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11555&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [
+    {
+     "es": "los diagramas de clases y de casos de uso",
+     "en": "class and use case diagrams"
+    },
+    {
+     "es": "la arquitectura en tres capas y el diseño",
+     "en": "three-layer architecture and design"
+    }
+   ],
    "explicacionEn": "The methods for creating quality programs among several people. You draw UML diagrams, separate the application into three layers and design each one, with its tests.",
    "faltaEn": "Interface design and types of testing in detail.",
    "notaEn": null
@@ -950,6 +1040,7 @@
    "falta": "El lenguaje CLIPS y la regresión logística.",
    "explicacion": "Las dos mitades de la inteligencia artificial: razonar y aprender. Primero se buscan soluciones y se escriben reglas, y después se entrena al ordenador con ejemplos.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11560&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "The two halves of artificial intelligence: reasoning and learning. First you look for solutions and write rules, and then you train the computer with examples.",
    "faltaEn": "The CLIPS language and logistic regression.",
    "notaEn": null
@@ -984,6 +1075,7 @@
    "falta": "La programación con Node.js y ZeroMQ.",
    "explicacion": "Montar un servicio de Internet con piezas que se pasan mensajes. Se programa en JavaScript, se empaqueta en contenedores y se prepara para crecer y para resistir fallos.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11563&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Setting up an Internet service with parts that pass messages to each other. You program in JavaScript, package it in containers and prepare it to grow and to withstand failures.",
    "faltaEn": "Programming with Node.js and ZeroMQ.",
    "notaEn": "It advises knowing JavaScript."
@@ -1015,6 +1107,7 @@
    "falta": null,
    "explicacion": "Llevar a buen puerto un proyecto informático. Se define qué se va a hacer, se reparten las tareas, se calcula el coste y se vigilan los retrasos y los riesgos hasta el cierre.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11554&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Bringing a computing project to a successful end. You define what will be done, share out the tasks, calculate the cost and watch for delays and risks until it is closed.",
    "faltaEn": null,
    "notaEn": null
@@ -1052,6 +1145,7 @@
    "falta": null,
    "explicacion": "Comprobar que un programa es bueno, y no solo que funciona. Se usan medidas y modelos de calidad, se inspecciona el trabajo hecho y se aprende a calcular lo que costará un proyecto.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11568&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Checking that a program is good, and not only that it works. You use measurements and quality models, inspect the work done and learn to estimate what a project will cost.",
    "faltaEn": null,
    "notaEn": null
@@ -1085,6 +1179,7 @@
    "falta": null,
    "explicacion": "Dibujar un programa y que el ordenador escriba el código. Se crean lenguajes propios para describir un tipo de problema y reglas que convierten esa descripción en software.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11567&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Drawing a program and having the computer write the code. You create your own languages for describing a kind of problem, and rules that turn that description into software.",
    "faltaEn": null,
    "notaEn": null
@@ -1126,6 +1221,16 @@
    "falta": "La refactorización con detalle.",
    "explicacion": "Organizar por dentro un programa para que sea fácil cambiarlo. Se aplican los patrones clásicos, se mejora código existente y se escriben pruebas para cada pieza.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11565&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [
+    {
+     "es": "los patrones y las señales de mal diseño",
+     "en": "patterns and the signs of bad design"
+    },
+    {
+     "es": "los estilos de arquitectura y las pruebas unitarias",
+     "en": "architectural styles and unit testing"
+    }
+   ],
    "explicacionEn": "Organising the inside of a program so that it is easy to change. You apply the classic patterns, improve existing code and write tests for each part.",
    "faltaEn": "Refactoring in detail.",
    "notaEn": null
@@ -1173,6 +1278,7 @@
    "falta": null,
    "explicacion": "Usar matemáticas para garantizar que un programa hace lo que debe. Se describe su comportamiento con un lenguaje exacto y unas herramientas lo analizan de forma automática.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11573&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Using mathematics to guarantee that a program does what it should. Its behaviour is described in an exact language and tools analyse it automatically.",
    "notaEn": "Its guide gives Algorítmica as a previous subject, although it belongs to another branch and comes one semester later, and mentions two other subjects from other branches.",
    "faltaEn": null
@@ -1212,6 +1318,7 @@
    "falta": "Los tableros Kanban.",
    "explicacion": "Trabajar en un equipo ágil de verdad, con un proyecto entre manos. Se organizan las tareas en un tablero, se avanza por etapas cortas y se compara con las maneras más antiguas.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11571&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Working in a real agile team, with a project under way. Tasks are organised on a board, progress is made in short stages and this is compared with older ways of working.",
    "faltaEn": "Kanban boards.",
    "notaEn": "It carries out a joint project with Diseño de software: it advises taking them at the same time."
@@ -1243,6 +1350,7 @@
    "falta": null,
    "explicacion": "Técnicas para encontrar errores en un programa, algunas sin llegar a ejecutarlo. Se generan casos de prueba de forma automática y se rastrea un fallo hasta su origen.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11566&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Techniques for finding errors in a program, some without even running it. Test cases are generated automatically and a fault is traced back to its origin.",
    "faltaEn": null,
    "notaEn": null
@@ -1276,6 +1384,7 @@
    "falta": "La validación, el control de los cambios y las herramientas de gestión.",
    "explicacion": "Entender lo que de verdad necesita un cliente y dejarlo por escrito. Se hacen entrevistas y prototipos, se redactan los requisitos y se controla cada cambio que aparece.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11570&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Understanding what a client really needs and putting it in writing. You carry out interviews and make prototypes, write the requirements and control each change that arises.",
    "faltaEn": "Validation, change control and management tools.",
    "notaEn": null
@@ -1310,6 +1419,7 @@
    "falta": null,
    "explicacion": "Que programas hechos por equipos distintos funcionen juntos. Se conectan mediante servicios web, se unen datos con formatos diferentes y se describen los procesos que comparten.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11572&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Making programs built by different teams work together. They are connected by means of web services, data in different formats is joined and the processes they share are described.",
    "faltaEn": null,
    "notaEn": null
@@ -1344,6 +1454,7 @@
    "falta": null,
    "explicacion": "Cuidar un programa durante los años que esté en uso. Se controlan sus versiones, se registran los fallos y se aprende a entender y renovar código que escribieron otros.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11569&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Looking after a program for as many years as it is in use. You control its versions, record faults and learn to understand and renew code written by others.",
    "faltaEn": null,
    "notaEn": null
@@ -1379,11 +1490,21 @@
     "ingenieria-software"
    ],
    "cobertura": "parte",
-   "falta": "El desarrollo del producto, que es la mayor parte. Las nuestras sirven para la idea de negocio y para trabajar con Scrum.",
+   "falta": "El desarrollo del producto, que es la mayor parte.",
    "explicacion": "Imaginar un producto, comprobar si tendría negocio y construir su primera versión. Cada equipo trabaja como una pequeña empresa y enseña el resultado en una feria.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11574&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [
+    {
+     "es": "la idea de negocio y su viabilidad",
+     "en": "the business idea and its viability"
+    },
+    {
+     "es": "el trabajo con Scrum, en el tema 4",
+     "en": "working with Scrum, in topic 4"
+    }
+   ],
    "explicacionEn": "Imagining a product, checking whether there would be a business in it and building its first version. Each team works as a small company and shows the result at a fair.",
-   "faltaEn": "Developing the product, which is the largest part. Ours are useful for the business idea and for working with Scrum.",
+   "faltaEn": "Developing the product, which is the largest part.",
    "notaEn": null
   },
   {
@@ -1415,6 +1536,7 @@
    "falta": null,
    "explicacion": "Conectar objetos a Internet para que midan y avisen. Se eligen las formas de comunicación, se recogen los datos y se muestran, y se lleva algo de inteligencia al propio aparato.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=14919&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Connecting objects to the Internet so that they measure and give warnings. You choose the ways of communicating, collect and display the data, and bring some intelligence to the device itself.",
    "notaEn": "It requires programming in Python.",
    "faltaEn": null
@@ -1448,6 +1570,7 @@
    "falta": null,
    "explicacion": "Hacer que las máquinas de una fábrica trabajen solas. Se estudia cómo responde un sistema, se programa su control y se da un primer paso en la robótica.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11583&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Making the machines in a factory work by themselves. It studies how a system responds, programs its control and takes a first step into robotics.",
    "faltaEn": null,
    "notaEn": null
@@ -1482,6 +1605,7 @@
    "falta": null,
    "explicacion": "Qué ocurre cuando muchos clientes comparten los ordenadores de la nube. Se mide cómo se estorban unos programas a otros y se reparten los recursos para que todos vayan bien.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=14921&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "What happens when many customers share the computers in the cloud. You measure how programs get in each other's way and share out the resources so that they all run well.",
    "faltaEn": null,
    "notaEn": null
@@ -1515,6 +1639,7 @@
    "falta": null,
    "explicacion": "Los equipos en los que se entrenan y funcionan las redes neuronales. Se comparan las tarjetas gráficas con chips creados a propósito, sobre todo para reconocer imágenes.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=14922&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "The machines on which neural networks are trained and run. Graphics cards are compared with purpose-built chips, mostly for recognising images.",
    "faltaEn": null,
    "notaEn": null
@@ -1554,6 +1679,7 @@
    "falta": "La programación segura en Python, las pruebas de intrusión y los planes de contingencia.",
    "explicacion": "Defender un sistema antes, durante y después de un ataque. Se configuran servicios seguros, se programan herramientas en Python y se buscan fallos como lo haría un atacante.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=14941&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Defending a system before, during and after an attack. You configure secure services, program tools in Python and look for faults as an attacker would.",
    "faltaEn": "Secure programming in Python, penetration testing and contingency plans.",
    "notaEn": null
@@ -1585,15 +1711,15 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "redes-computadores",
     "seguridad-redes"
    ],
    "cobertura": "parte",
-   "falta": "Casi todo: Ethernet y las VLAN con detalle, el árbol de expansión, las redes de almacenamiento, los contenedores y las redes definidas por software. Las nuestras sirven para la seguridad.",
+   "falta": "Casi todo: Ethernet y las VLAN con detalle, el árbol de expansión, las redes de almacenamiento, los contenedores y las redes definidas por software. La nuestra sirve para la seguridad.",
    "explicacion": "Las redes de las grandes empresas y de los centros de datos. Se separan y se protegen, se conectan los discos por la red y se controla todo mediante programas.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11580&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "The networks of large companies and data centres. They are separated and protected, disks are connected over the network and everything is controlled by means of programs.",
-   "faltaEn": "Almost everything: Ethernet and VLANs in detail, the spanning tree, storage networks, containers and software-defined networks. Ours are useful for security.",
+   "faltaEn": "Almost everything: Ethernet and VLANs in detail, the spanning tree, storage networks, containers and software-defined networks. Ours is useful for security.",
    "notaEn": null
   },
   {
@@ -1626,6 +1752,7 @@
    "falta": null,
    "explicacion": "Fabricar un circuito propio sin fabricar un chip. Se escribe en VHDL, se carga en un dispositivo que puede cambiar por dentro y se usa para acelerar cálculos.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=14918&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Making your own circuit without manufacturing a chip. It is written in VHDL, loaded onto a device that can change inside and used to speed up calculations.",
    "faltaEn": null,
    "notaEn": null
@@ -1659,6 +1786,7 @@
    "falta": null,
    "explicacion": "Software para aparatos que deben responder a tiempo, como un freno o un marcapasos. Se usa el lenguaje Ada y se demuestra que ninguna tarea llegará tarde.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11584&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Software for devices that must respond in time, such as a brake or a pacemaker. The Ada language is used and it is proved that no task will be late.",
    "faltaEn": null,
    "notaEn": null
@@ -1694,6 +1822,7 @@
    "falta": null,
    "explicacion": "Exprimir desde un solo núcleo hasta un grupo entero de ordenadores. Se perfeccionan los programas paralelos y se procesan grandes cantidades de datos en la nube.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11575&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Making the most of anything from a single core to a whole group of computers. Parallel programs are refined and large amounts of data are processed in the cloud.",
    "faltaEn": null,
    "notaEn": null
@@ -1730,6 +1859,7 @@
    "falta": "Los grupos y las difusiones, los buses de mensajes y los servlets.",
    "explicacion": "Programar aplicaciones que se reparten entre equipos conectados. Se prueban varias tecnologías, desde la conexión directa hasta los servicios web, y se comparan sus ventajas.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11577&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Programming applications that are spread over connected machines. Several technologies are tried, from the direct connection to web services, and their advantages are compared.",
    "faltaEn": "Groups and broadcasts, message buses and servlets.",
    "notaEn": null
@@ -1761,6 +1891,7 @@
    "falta": null,
    "explicacion": "Convertir una decisión difícil en un modelo matemático y hallar la mejor respuesta. Se aplica a problemas típicos de reparto y planificación, con programas especializados.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11585&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Turning a difficult decision into a mathematical model and finding the best answer. It is applied to typical distribution and planning problems, using specialised software.",
    "faltaEn": null,
    "notaEn": null
@@ -1792,6 +1923,7 @@
    "falta": null,
    "explicacion": "Programas que toman la iniciativa y colaboran o negocian con otros. Se estudia cómo razonan, cómo se comunican y qué aportan los grandes modelos de lenguaje.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11587&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Programs that take the initiative and collaborate or negotiate with others. It studies how they reason, how they communicate and what large language models contribute.",
    "faltaEn": null,
    "notaEn": null
@@ -1827,6 +1959,7 @@
    "falta": "Casi toda: los modelos de computación y las funciones recursivas. La nuestra solo tiene los problemas indecidibles y la NP-completitud.",
    "explicacion": "Dónde está el límite de lo que se puede calcular. Se define con la máquina de Turing, se demuestra que ciertos problemas no tienen solución y se clasifican los demás por su coste.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11586&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Where the limit of what can be computed lies. It is defined with the Turing machine, certain problems are proved to have no solution and the rest are classified by their cost.",
    "faltaEn": "Almost all of it: models of computation and recursive functions. Ours only has undecidable problems and NP-completeness.",
    "notaEn": null
@@ -1863,6 +1996,7 @@
    "falta": null,
    "explicacion": "Que el ordenador reconozca una cara, una letra o una voz. Se empieza con métodos estadísticos sencillos y se construyen redes neuronales entendiendo qué hacen por dentro.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11589&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Getting the computer to recognise a face, a letter or a voice. It starts with simple statistical methods and neural networks are built, understanding what they do inside.",
    "faltaEn": null,
    "notaEn": null
@@ -1896,6 +2030,7 @@
    "falta": null,
    "explicacion": "Encontrar un texto útil entre una cantidad enorme de documentos. Se programa en Python un buscador que ordena los resultados y, al final, uno que comprende el sentido de la pregunta.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11588&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Finding a useful text among a huge number of documents. You program in Python a search engine that ranks the results and, at the end, one that understands the meaning of the question.",
    "faltaEn": null,
    "notaEn": null
@@ -1931,6 +2066,7 @@
    "falta": null,
    "explicacion": "Las grandes técnicas para diseñar algoritmos, estudiadas a fondo. Se aprende a no repetir cálculos, a deshacer un camino equivocado y a descartar opciones sin probarlas.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11593&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "The main techniques for designing algorithms, studied in depth. You learn not to repeat calculations, to undo a wrong path and to rule out options without trying them.",
    "faltaEn": null,
    "notaEn": null
@@ -1967,6 +2103,7 @@
    "falta": "La teoría de la decisión, y los detalles de los transformadores y de los modelos de lenguaje.",
    "explicacion": "Cómo funcionan por dentro los modelos que escriben y conversan. Se estudia la arquitectura en la que se basan y el aprendizaje por premios y castigos.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11594&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "The inner workings of the models that write and converse. It studies the architecture they are based on and learning through rewards and penalties.",
    "faltaEn": "Decision theory, and the details of transformers and language models.",
    "notaEn": null
@@ -2000,6 +2137,7 @@
    "falta": "Casi todo: el dibujo, el modelado, la luz y la animación. La nuestra sirve para las transformaciones con matrices.",
    "explicacion": "El recorrido que convierte unos datos en una imagen en movimiento. Se estudian las transformaciones, la luz y las texturas, y en el laboratorio se crea un videojuego paso a paso.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11591&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "The journey that turns some data into a moving image. It studies transformations, light and textures, and in the laboratory a video game is created step by step.",
    "faltaEn": "Almost everything: drawing, modelling, light and animation. Ours is useful for transformations with matrices.",
    "notaEn": null
@@ -2036,6 +2174,7 @@
    "falta": null,
    "explicacion": "Diseñar un lenguaje de programación y construir el programa que lo traduce. Se pasa por todas las fases, desde leer el texto hasta generar un código rápido.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11590&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Designing a programming language and building the program that translates it. It goes through all the phases, from reading the text to generating fast code.",
    "faltaEn": null,
    "notaEn": null
@@ -2069,6 +2208,7 @@
    "falta": "La teoría de la decisión con tablas y redes, y el equilibrio en los juegos.",
    "explicacion": "Elegir la técnica de inteligencia artificial que mejor encaja con un problema real. Se practica con la planificación, las restricciones, la incertidumbre y las búsquedas aproximadas.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11592&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Choosing the artificial intelligence technique that best fits a real problem. You practise with planning, constraints, uncertainty and approximate searches.",
    "faltaEn": "Decision theory with tables and networks, and equilibrium in games.",
    "notaEn": null
@@ -2103,6 +2243,7 @@
    "falta": null,
    "explicacion": "Estudiar cómo trabaja una empresa antes de darle un programa. Se dibujan sus procesos, se escriben sus reglas y se compara lo que hace hoy con lo que querría hacer.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11597&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Studying how a company works before giving it a program. Its processes are drawn, its rules are written down and what it does today is compared with what it would like to do.",
    "faltaEn": null,
    "notaEn": null
@@ -2134,6 +2275,7 @@
    "falta": null,
    "explicacion": "Mantener en orden toda la tecnología de una organización. Se describe por capas, del negocio a los equipos, y se conocen las guías más usadas para gobernarla.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11598&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Keeping all of an organisation's technology in order. It is described in layers, from the business to the equipment, and you get to know the most widely used guides for governing it.",
    "faltaEn": null,
    "notaEn": null
@@ -2175,6 +2317,7 @@
    "falta": null,
    "explicacion": "Los equipos que sostienen un sistema de información. Se conectan en red, se elige el almacenamiento y se miden el rendimiento y el gasto de energía.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11600&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "The equipment that supports an information system. It is networked, the storage is chosen and performance and energy use are measured.",
    "faltaEn": null,
    "notaEn": null
@@ -2211,6 +2354,7 @@
    "falta": null,
    "explicacion": "Por qué las personas aceptan o rechazan un cambio en su trabajo. Se estudian la motivación, los grupos, la comunicación y el liderazgo, para implantar sistemas nuevos con éxito.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11601&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Why people accept or reject a change in their work. It studies motivation, groups, communication and leadership, in order to introduce new systems successfully.",
    "faltaEn": null,
    "notaEn": null
@@ -2242,6 +2386,7 @@
    "falta": null,
    "explicacion": "Ofrecer la informática como un servicio que aporta valor. Se sigue su vida completa, se conocen las normas del sector y se ve en qué consiste una auditoría o una consultoría.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11602&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Offering computing as a service that adds value. It follows its whole life, introduces the standards of the sector and looks at what an audit or a consultancy involves.",
    "faltaEn": null,
    "notaEn": null
@@ -2279,6 +2424,7 @@
    "falta": null,
    "explicacion": "Decidir mejor y hacer las cosas bien en una empresa. Una parte busca la combinación óptima de recursos y la otra controla que la calidad se mantenga.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11595&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Making better decisions and doing things well in a company. One part looks for the optimal combination of resources and the other checks that quality is maintained.",
    "faltaEn": null,
    "notaEn": null
@@ -2316,6 +2462,16 @@
    "falta": "La administración del sistema gestor con detalle.",
    "explicacion": "El trabajo de quien administra una base de datos y la diseña hasta el último detalle. Se estudian los fallos, los accesos simultáneos y la forma de guardar las tablas en el disco.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11596&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [
+    {
+     "es": "los accesos simultáneos y los fallos",
+     "en": "simultaneous access and failures"
+    },
+    {
+     "es": "el diseño, las tablas en el disco y los índices",
+     "en": "design, tables on disk and indexes"
+    }
+   ],
    "explicacionEn": "The work of someone who administers a database and designs it down to the last detail. It studies failures, simultaneous access and how tables are stored on disk.",
    "faltaEn": "Administration of the database system in detail.",
    "notaEn": "Its guide warns that it is very hard without Bases de datos y sistemas de información."
@@ -2352,6 +2508,7 @@
    "falta": null,
    "explicacion": "La información como ventaja frente a la competencia. Se reúnen los datos en un almacén, se miran desde varios ángulos y se busca en ellos conocimiento útil.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11599&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Information as an advantage over the competition. Data is gathered in a warehouse, viewed from several angles and searched for useful knowledge.",
    "faltaEn": null,
    "notaEn": null
@@ -2394,6 +2551,16 @@
    "falta": null,
    "explicacion": "Cómo gana dinero una organización y cómo podría ganarlo de otra manera. Se analiza su modelo de negocio, se prepara un plan de empresa y se comprueba si es viable.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11604&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [
+    {
+     "es": "el modelo de negocio y el plan de empresa",
+     "en": "the business model and the business plan"
+    },
+    {
+     "es": "la empresa por dentro y sus áreas",
+     "en": "the inside of a company and its areas"
+    }
+   ],
    "explicacionEn": "How an organisation makes money and how it could make it in another way. You analyse its business model, prepare a business plan and check whether it is viable.",
    "faltaEn": null,
    "notaEn": null
@@ -2425,6 +2592,7 @@
    "falta": null,
    "explicacion": "El gran programa que une los departamentos de una empresa. Se ve cómo evita repetir datos, cómo ayuda a decidir y cómo se comunica con los sistemas de otras compañías.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11603&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "The large program that joins together the departments of a company. You see how it avoids repeating data, how it helps with decisions and how it communicates with other companies' systems.",
    "faltaEn": null,
    "notaEn": null
@@ -2461,6 +2629,7 @@
    "falta": null,
    "explicacion": "Escoger bien un equipo informático y saber si rinde. Se comparan potencia, coste, consumo y fiabilidad, y se vigila su funcionamiento con herramientas de medida.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11605&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Choosing a computer system well and knowing whether it performs. Power, cost, consumption and reliability are compared, and its operation is monitored with measuring tools.",
    "faltaEn": null,
    "notaEn": null
@@ -2490,15 +2659,15 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "redes-computadores",
     "seguridad-redes"
    ],
    "cobertura": "parte",
-   "falta": "Las VLAN, el árbol de expansión, Ethernet y la red wifi por dentro, y las redes definidas por software.",
+   "falta": "Casi todo: las VLAN, el árbol de expansión, Ethernet, la red wifi por dentro y las redes definidas por software. La nuestra sirve para la seguridad de la red wifi.",
    "explicacion": "La red de un edificio, con cables y sin ellos. Se separa en partes, se evitan los bucles, se protege la conexión inalámbrica y se conocen las redes que se manejan por programa.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11607&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "The network of a building, with and without cables. It is separated into parts, loops are avoided, the wireless connection is protected and you get to know networks managed by software.",
-   "faltaEn": "VLANs, the spanning tree, the inner workings of Ethernet and Wi-Fi, and software-defined networks.",
+   "faltaEn": "Almost everything: VLANs, the spanning tree, Ethernet, the inner workings of Wi-Fi and software-defined networks. Ours is useful for Wi-Fi security.",
    "notaEn": null
   },
   {
@@ -2531,6 +2700,7 @@
    "falta": null,
    "explicacion": "Gestionar los ordenadores de toda una empresa, con Windows y con Linux. Se instalan muchos a la vez, se controla quién accede a cada recurso y se preparan copias por si hay un desastre.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11611&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Managing the computers of a whole company, with Windows and with Linux. You install many at once, control who accesses each resource and prepare backups in case of disaster.",
    "faltaEn": null,
    "notaEn": null
@@ -2567,6 +2737,7 @@
    "falta": null,
    "explicacion": "Crear aplicaciones web con Java en el servidor y JavaScript en el navegador. Se recogen datos de formularios, se recuerda a cada visitante y se actualiza la página sin recargarla.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11610&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Creating web applications with Java on the server and JavaScript in the browser. You collect data from forms, remember each visitor and update the page without reloading it.",
    "faltaEn": null,
    "notaEn": null
@@ -2596,13 +2767,13 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "bases-datos",
-    "diseno-bases-datos"
+    "bases-datos"
    ],
    "cobertura": "parte",
    "falta": "La administración de Oracle.",
    "explicacion": "El motor que hay debajo de una base de datos. Se estudia cómo atiende a muchos usuarios a la vez sin errores y cómo se recupera de una avería, y se practica con Oracle.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11612&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "The engine underneath a database. It studies how it serves many users at once without errors and how it recovers from a breakdown, with practice on Oracle.",
    "faltaEn": "Oracle administration.",
    "notaEn": null
@@ -2644,6 +2815,7 @@
    "falta": "Las auditorías y el análisis forense.",
    "explicacion": "Proteger una red por capas, como una cebolla. Se refuerzan desde el ordenador de cada persona hasta la salida a Internet, y se vigila y se investiga lo que ocurre.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11606&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Protecting a network in layers, like an onion. Everything from each person's computer to the Internet connection is strengthened, and what happens is monitored and investigated.",
    "faltaEn": "Audits and forensic analysis.",
    "notaEn": "Its guide mentions as previous subjects one from another branch (Tecnologías avanzadas para redes corporativas y Datacenters) and one that is not in the curriculum (Tecnología de redes)."
@@ -2683,6 +2855,16 @@
    "falta": "La configuración de túneles y NAT, y la administración de servidores y de la nube.",
    "explicacion": "Unir las oficinas de una empresa por Internet sin que nadie mire. Se montan túneles cifrados, se administran servidores y se aprovechan servicios que aceleran y protegen una web.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11609&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [
+    {
+     "es": "el cifrado, las redes privadas virtuales y SSH",
+     "en": "encryption, virtual private networks and SSH"
+    },
+    {
+     "es": "NAT, IPv6 y las redes que aceleran una web, en los temas 7 y 13",
+     "en": "NAT, IPv6 and the networks that speed up a website, in topics 7 and 13"
+    }
+   ],
    "explicacionEn": "Joining a company's offices over the Internet without anyone looking in. You set up encrypted tunnels, administer servers and use services that speed up and protect a website.",
    "faltaEn": "Configuring tunnels and NAT, and administering servers and the cloud.",
    "notaEn": null
@@ -2721,6 +2903,7 @@
    "falta": "Los servicios multimedia con detalle.",
    "explicacion": "Mirar con más detalle los servicios de Internet que usamos cada día. Se estudia cómo se acelera la web, cómo comparten archivos los usuarios entre sí y cómo se emite un vídeo.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11608&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Taking a closer look at the Internet services we use every day. It studies how the web is speeded up, how users share files with each other and how a video is broadcast.",
    "faltaEn": "Multimedia services in detail.",
    "notaEn": null
@@ -2752,6 +2935,7 @@
    "falta": null,
    "explicacion": "Poner a la persona en el centro desde el primer día de un proyecto. Se investiga quién usará la aplicación, se crean personajes y escenarios, y se diseña y se evalúa con ellos en mente.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11613&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Putting the person at the centre from the first day of a project. You research who will use the application, create personas and scenarios, and design and evaluate with them in mind.",
    "faltaEn": null,
    "notaEn": null
@@ -2788,6 +2972,7 @@
    "falta": "La integración de datos y el uso de un bus de servicios con sus herramientas.",
    "explicacion": "Conectar las aplicaciones que una empresa ha ido acumulando. Se comparan varias maneras de hacerlo, como los buses, los servicios o las colas de mensajes.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11614&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Connecting the applications that a company has accumulated over time. Several ways of doing so are compared, such as buses, services or message queues.",
    "faltaEn": "Data integration and using a service bus with its tools.",
    "notaEn": "Its guide gives Diseño y gestión de bases de datos as a previous subject, although it belongs to another branch and to the same semester."
@@ -2817,6 +3002,7 @@
    "falta": null,
    "explicacion": "Inglés de nivel intermedio con el vocabulario de la informática. Se practica para entender textos claros, desenvolverse en un viaje y escribir sobre temas conocidos.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11615&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Intermediate-level English with the vocabulary of computing. You practise understanding clear texts, getting by on a trip and writing about familiar subjects.",
    "notaEn": "It advises an A2 level of English.",
    "faltaEn": null
@@ -2846,6 +3032,7 @@
    "falta": null,
    "explicacion": "Inglés de nivel intermedio alto para leer con soltura textos técnicos. Se trabaja para comprender ideas complejas y hablar con naturalidad de temas de la profesión.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11616&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Upper-intermediate English for reading technical texts with ease. You work on understanding complex ideas and speaking naturally about professional subjects.",
    "notaEn": "It advises a B1 level of English. It is also offered in semester 7.",
    "faltaEn": null
@@ -2883,6 +3070,7 @@
    "falta": null,
    "explicacion": "Buscar respuestas médicas en el ADN con ayuda de algoritmos. Se repasa la biología necesaria, se comparan secuencias y se trabaja como en un equipo con profesionales de la salud.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11657&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Looking for medical answers in DNA with the help of algorithms. The necessary biology is reviewed, sequences are compared and you work as in a team with health professionals.",
    "faltaEn": null,
    "notaEn": null
@@ -2908,13 +3096,13 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "seguridad-redes",
-    "redes-computadores"
+    "seguridad-redes"
    ],
    "cobertura": "parte",
    "falta": "La teoría de números con detalle, las máquinas de cifrar, el criptoanálisis y las pruebas de conocimiento cero.",
    "explicacion": "La historia de los mensajes secretos y de quienes los descifraron. Se va de los códigos antiguos y las máquinas de la guerra a los cifrados actuales, incluso los cuánticos.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11649&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "The history of secret messages and of those who deciphered them. It goes from ancient codes and wartime machines to present-day encryption, even quantum encryption.",
    "faltaEn": "Number theory in detail, cipher machines, cryptanalysis and zero-knowledge proofs.",
    "notaEn": null
@@ -2948,6 +3136,7 @@
    "falta": null,
    "explicacion": "Crear en equipo un videojuego en tres dimensiones con Unity. Se diseñan los niveles y los personajes, y se enseña en una feria para que otras personas lo prueben.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11645&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Creating a three-dimensional video game as a team with Unity. You design the levels and the characters, and show it at a fair for other people to try.",
    "faltaEn": null,
    "notaEn": null
@@ -2979,6 +3168,7 @@
    "falta": null,
    "explicacion": "Conocer y programar los robots de una fábrica. Se estudian sus articulaciones, sus sensores y las cámaras que les ayudan a ver, y se practica con equipos reales.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11641&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Getting to know and programming the robots in a factory. It studies their joints, their sensors and the cameras that help them to see, and you practise with real equipment.",
    "notaEn": "It uses Matlab.",
    "faltaEn": null
@@ -3012,6 +3202,7 @@
    "falta": "Los experimentos con varios factores, las fracciones factoriales y la calidad total.",
    "explicacion": "Estadística para mejorar un producto o un proceso. Se diseñan experimentos que dan mucha información con pocas pruebas y se calcula qué factores influyen de verdad.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=14095&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Statistics for improving a product or a process. You design experiments that give a lot of information with few trials and work out which factors really have an influence.",
    "faltaEn": "Experiments with several factors, fractional factorial designs and total quality.",
    "notaEn": null
@@ -3044,6 +3235,7 @@
    "falta": null,
    "explicacion": "Animar los personajes y los objetos de un videojuego. Cada semana se prueba una técnica en Unity, y con todas ellas se crean pequeñas escenas de cine.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=14102&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Animating the characters and objects of a video game. Each week a technique is tried out in Unity, and with all of them you create short cinematic scenes.",
    "notaEn": "It is taught in English.",
    "faltaEn": null
@@ -3076,6 +3268,7 @@
    "falta": null,
    "explicacion": "Programar para una videoconsola, donde cada recurso cuenta. Se conoce su interior, se usan emuladores y equipos reales, y se manejan los botones, la imagen y el sonido.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11637&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Programming for a games console, where every resource counts. You get to know its insides, use emulators and real machines, and handle the buttons, images and sound.",
    "faltaEn": null,
    "notaEn": null
@@ -3110,6 +3303,7 @@
    "falta": null,
    "explicacion": "Averiguar cómo se ataca un móvil para saber defenderlo. Se desmontan aplicaciones de Android, se observan mientras funcionan y se aprende a escribirlas de forma segura.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=14100&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Finding out how a mobile phone is attacked in order to know how to defend it. You take Android applications apart, observe them while they run and learn to write them securely.",
    "notaEn": "Its guide also mentions Seguridad en los sistemas informáticos, which is not offered this year, and Soluciones informáticas para dispositivos móviles, which is not in the curriculum.",
    "faltaEn": null
@@ -3146,6 +3340,7 @@
    "falta": "Casi todo: la teoría de números, la vuelta atrás, la programación dinámica y la geometría. La nuestra sirve para los algoritmos sobre grafos.",
    "explicacion": "Entrenarse para concursos de programación y para entrevistas de trabajo. Se resuelven retos de números, grafos y geometría en los que hay que dar con la solución más rápida.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11650&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Training for programming competitions and job interviews. You solve challenges on numbers, graphs and geometry in which you have to find the fastest solution.",
    "faltaEn": "Almost everything: number theory, backtracking, dynamic programming and geometry. Ours is useful for algorithms on graphs.",
    "notaEn": "It is taught in English. Its guide also mentions Grafos, modelos y aplicaciones, which is not in the curriculum."
@@ -3177,6 +3372,7 @@
    "falta": null,
    "explicacion": "Simular con el ordenador un fenómeno físico, como el calor que se extiende. Se resuelven sistemas con muchísimas ecuaciones cuidando la memoria y el tiempo.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11652&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Using the computer to simulate a physical phenomenon, such as heat spreading. You solve systems with a huge number of equations, taking care of memory and time.",
    "notaEn": "It is taught in English.",
    "faltaEn": null
@@ -3208,6 +3404,7 @@
    "falta": null,
    "explicacion": "Hacer una aplicación de Android bien organizada. Se diseñan pantallas que se adaptan a cada móvil, se piden datos a Internet y se guardan en el teléfono.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=14093&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Making a well-organised Android application. You design screens that adapt to each phone, request data from the Internet and store it on the phone.",
    "notaEn": "It uses Kotlin; knowing Java is enough.",
    "faltaEn": null
@@ -3243,6 +3440,7 @@
    "falta": null,
    "explicacion": "Aprender a hacer videojuegos planos construyendo varios de distinto tipo. Se empieza con uno de cartas, se sigue con uno de plataformas y se termina con uno propio en equipo.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=14101&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Learning to make flat video games by building several of different kinds. It starts with a card game, continues with a platform game and ends with one of your own made as a team.",
    "faltaEn": null,
    "notaEn": null
@@ -3272,6 +3470,7 @@
    "falta": null,
    "explicacion": "Planear una página web antes de construirla. Se decide qué contendrá y cómo se organiza, se cuida el aspecto y se monta con un gestor de contenidos, Drupal.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11648&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Planning a website before building it. You decide what it will contain and how it is organised, take care of its appearance and put it together with a content manager, Drupal.",
    "faltaEn": null,
    "notaEn": null
@@ -3304,6 +3503,7 @@
    "falta": null,
    "explicacion": "Guardar y consultar la información genética que ayuda a los médicos. Se diseña la base de datos, se identifican los cambios importantes del ADN y se explican los resultados.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=14104&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Storing and querying the genetic information that helps doctors. You design the database, identify the important changes in DNA and explain the results.",
    "notaEn": "It is taught in English.",
    "faltaEn": null
@@ -3337,6 +3537,7 @@
    "falta": null,
    "explicacion": "Dar forma a objetos sólidos con programas de diseño. Se aprende a construirlos a partir de figuras simples y a modificarlos, y se completa un proyecto propio.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11640&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Giving shape to solid objects with design software. You learn to build them from simple shapes and to modify them, and complete a project of your own.",
    "notaEn": "It is taught in English. It allows joint work with Impresión 3D.",
    "faltaEn": null
@@ -3372,6 +3573,7 @@
    "falta": null,
    "explicacion": "Llevar una idea nueva a un hospital, desde la investigación hasta su uso. Se trata cómo se protege, cómo se financia y qué normas hay que cumplir en la salud.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=14103&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Taking a new idea to a hospital, from research to actual use. It covers how it is protected, how it is funded and which rules must be followed in health care.",
    "faltaEn": null,
    "notaEn": null
@@ -3408,6 +3610,7 @@
    "falta": null,
    "explicacion": "Ponerse en el lugar de quien ataca, dentro de la ley. Se estudian fallos reales de programación, se comprueba cómo se aprovechan y se aprende a evitarlos.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=14098&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Putting yourself in the attacker's place, within the law. You study real programming faults, see how they are exploited and learn to avoid them.",
    "notaEn": "Its guide also mentions Seguridad en los sistemas informáticos, which is not offered this year.",
    "faltaEn": null
@@ -3441,6 +3644,7 @@
    "falta": null,
    "explicacion": "De un modelo en la pantalla a una pieza en la mano. Se estudia cómo funciona una impresora 3D por dentro y se fabrica en equipo un pequeño mecanismo.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=14097&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "From a model on the screen to a part in your hand. It studies how a 3D printer works inside, and a small mechanism is made as a team.",
    "notaEn": "It allows joint work with Diseño y Modelado 3D.",
    "faltaEn": null
@@ -3473,6 +3677,7 @@
    "falta": null,
    "explicacion": "La informática que se usa en un hospital. Se tratan señales como las del corazón, se analizan imágenes médicas y se organizan las historias de los pacientes.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11658&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "The computing used in a hospital. You process signals such as those of the heart, analyse medical images and organise patients' records.",
    "notaEn": "Its guide also mentions Tratamiento de imagen digital, which is not in the curriculum.",
    "faltaEn": null
@@ -3502,6 +3707,7 @@
    "falta": null,
    "explicacion": "Unir la mecánica, la electrónica y la programación en una misma máquina. Se leen sensores, se mueven motores con precisión y se controla un robot móvil.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11642&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Bringing mechanics, electronics and programming together in a single machine. You read sensors, move motors precisely and control a mobile robot.",
    "notaEn": "It is taught in English.",
    "faltaEn": null
@@ -3536,6 +3742,7 @@
    "falta": null,
    "explicacion": "Una introducción a los ordenadores cuánticos en la que también se programa. Se aprende qué es un cúbit, se combinan varios en circuitos y se ejecutan algoritmos famosos.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=14094&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "An introduction to quantum computers in which you also program. You learn what a qubit is, combine several in circuits and run famous algorithms.",
    "notaEn": "It is taught in English. It advises knowing Python.",
    "faltaEn": null
@@ -3567,6 +3774,7 @@
    "falta": null,
    "explicacion": "Cómo llegan a casa una serie, una videollamada o un juego en la nube. Se estudia la compresión de imagen y sonido y la manera de enviarlos sin cortes.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11633&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "How a series, a video call or a cloud game reaches your home. It studies image and sound compression and how to send them without interruptions.",
    "faltaEn": null,
    "notaEn": null
@@ -3603,6 +3811,7 @@
    "falta": "PHP, la falsificación de peticiones entre sitios (CSRF) y la práctica sobre aplicaciones.",
    "explicacion": "Los errores que hacen vulnerable una página web. Se aprende primero cómo está hecha, después cómo se ataca y por último cómo se escribe para que resista.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=14099&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "The mistakes that make a web page vulnerable. First you learn how it is made, then how it is attacked and finally how to write it so that it resists.",
    "faltaEn": "PHP, cross-site request forgery (CSRF) and practice on applications.",
    "notaEn": null
@@ -3635,6 +3844,7 @@
    "falta": null,
    "explicacion": "Programas que ven, escuchan y rodean a quien los usa. Se reconocen imágenes y voces, se trabaja con sonido en tres dimensiones y se prueban la realidad aumentada y la virtual.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11629&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "Programs that see, listen to and surround those who use them. You recognise images and voices, work with three-dimensional sound and try out augmented and virtual reality.",
    "faltaEn": null,
    "notaEn": null
@@ -3664,6 +3874,7 @@
    "falta": null,
    "explicacion": "Qué hace la gente en Internet y qué le llama la atención. Se analizan las visitas, las búsquedas, las opiniones y las relaciones dentro de las redes sociales.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=14096&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "What people do on the Internet and what catches their attention. It analyses visits, searches, opinions and relationships within social networks.",
    "faltaEn": null,
    "notaEn": null
@@ -3693,6 +3904,7 @@
    "falta": null,
    "explicacion": "Un proyecto original relacionado con la rama elegida, en el que se pone en práctica lo aprendido durante la carrera. Al terminar se presenta y se defiende.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11660&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
+   "paraQue": [],
    "explicacionEn": "An original project related to the chosen branch, in which you put into practice what you have learnt during the degree. At the end it is presented and defended.",
    "notaEn": "You must be enrolled in all the credits you have left. To defend it, the credits still pending cannot exceed half of those of the final year, counting the project itself.",
    "faltaEn": null

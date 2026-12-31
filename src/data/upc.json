@@ -190,6 +190,7 @@
    "falta": null,
    "explicacion": "La física que hay debajo de un ordenador. Se resuelven circuitos con pilas, resistencias y condensadores, se ve cómo un transistor forma una puerta lógica y se estudian las ondas que transportan los datos.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/F",
+   "paraQue": [],
    "explicacionEn": "The physics underneath a computer. You solve circuits with batteries, resistors and capacitors, see how a transistor makes a logic gate and study the waves that carry data.",
    "faltaEn": null,
    "notaEn": null
@@ -222,6 +223,16 @@
    "falta": "Los conjuntos, las relaciones de equivalencia, la divisibilidad y las congruencias.",
    "explicacion": "Aprender a razonar sin dejar huecos: qué es una demostración, cómo se combinan las afirmaciones y qué es un conjunto. La segunda parte trata de los números enteros, los primos y los restos.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/FM",
+   "paraQue": [
+    {
+     "es": "las proposiciones, los predicados y la deducción",
+     "en": "propositions, predicates and deduction"
+    },
+    {
+     "es": "la demostración por inducción, en el tema 1",
+     "en": "proof by induction, in topic 1"
+    }
+   ],
    "explicacionEn": "Learning to reason without leaving gaps: what a proof is, how statements are combined and what a set is. The second part deals with whole numbers, primes and remainders.",
    "faltaEn": "Sets, equivalence relations, divisibility and congruences.",
    "notaEn": "It is not required for Matemáticas I, but that guide advises against enrolling in Matemáticas I with a mark below 4 in this one."
@@ -253,6 +264,7 @@
    "falta": null,
    "explicacion": "Construir un ordenador sencillo desde cero, sobre el papel. Se empieza por los ceros y unos, se sigue con las puertas lógicas y se acaba con un procesador que ejecuta sus propias instrucciones.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/IC",
+   "paraQue": [],
    "explicacionEn": "Building a simple computer from scratch, on paper. You start with zeros and ones, move on to logic gates and end with a processor that runs its own instructions.",
    "faltaEn": null,
    "notaEn": null
@@ -284,6 +296,7 @@
    "falta": "El lenguaje C++: la nuestra usa C.",
    "explicacion": "Los primeros programas, sin saber nada antes. Se aprende a guardar datos, a decidir, a repetir y a partir un problema en funciones, y se resuelven tareas clásicas como buscar y ordenar.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/PRO1",
+   "paraQue": [],
    "explicacionEn": "Your first programs, without knowing anything beforehand. You learn to store data, make decisions, repeat steps and split a problem into functions, and you solve classic tasks such as searching and sorting.",
    "faltaEn": "The C++ language: ours uses C.",
    "notaEn": null
@@ -318,6 +331,7 @@
    "falta": "La programación en ensamblador de MIPS, la memoria caché, la memoria virtual y las excepciones.",
    "explicacion": "Qué hace la máquina cuando ejecuta un programa. Se traducen bucles y funciones a las instrucciones del procesador, y se estudia cómo se guardan los datos y por qué la memoria se organiza en niveles.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/EC",
+   "paraQue": [],
    "explicacionEn": "What the machine does when it runs a program. You translate loops and functions into processor instructions, and study how data is stored and why memory is organised in levels.",
    "faltaEn": "Programming in MIPS assembly language, cache memory, virtual memory and exceptions.",
    "notaEn": null
@@ -352,6 +366,16 @@
    "falta": "El teorema de Cayley, que cuenta los árboles posibles.",
    "explicacion": "Dos herramientas muy usadas en informática. Los grafos dibujan conexiones con puntos y líneas, como un mapa de metro; el álgebra lineal trabaja con matrices, vectores y sistemas de ecuaciones.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/M1",
+   "paraQue": [
+    {
+     "es": "los grafos y los árboles",
+     "en": "graphs and trees"
+    },
+    {
+     "es": "las matrices, los sistemas de ecuaciones y los espacios vectoriales",
+     "en": "matrices, systems of equations and vector spaces"
+    }
+   ],
    "explicacionEn": "Two tools that computing uses a great deal. Graphs draw connections with points and lines, like an underground map; linear algebra works with matrices, vectors and systems of equations.",
    "faltaEn": "Cayley's theorem, which counts the possible trees.",
    "notaEn": "It covers graphs and linear algebra, not calculus. Calculus is in Matemáticas II."
@@ -383,6 +407,7 @@
    "falta": "Las funciones de varias variables: derivadas parciales, gradiente y optimización.",
    "explicacion": "El cálculo: sucesiones, límites, derivadas e integrales. También se ve cómo aproximar una solución cuando no hay fórmula exacta, y cómo encontrar el máximo o el mínimo cuando intervienen varias variables.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/M2",
+   "paraQue": [],
    "explicacionEn": "Calculus: sequences, limits, derivatives and integrals. You also see how to approximate a solution when there is no exact formula, and how to find the maximum or minimum when several variables are involved.",
    "faltaEn": "Functions of several variables: partial derivatives, gradient and optimisation.",
    "notaEn": null
@@ -416,6 +441,7 @@
    "falta": "El lenguaje C++, los árboles binarios y los diccionarios.",
    "explicacion": "Programas más grandes, divididos en piezas que se reutilizan. Se usan pilas, colas, listas y árboles, y se aprende a justificar que un programa da siempre el resultado correcto.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/PRO2",
+   "paraQue": [],
    "explicacionEn": "Larger programs, divided into pieces that can be reused. You use stacks, queues, lists and trees, and learn to justify that a program always gives the right result.",
    "faltaEn": "The C++ language, binary trees and dictionaries.",
    "notaEn": null
@@ -444,13 +470,13 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "bases-datos",
-    "diseno-bases-datos"
+    "bases-datos"
    ],
    "cobertura": "completa",
    "falta": null,
    "explicacion": "Guardar datos en tablas y sacarlos con el lenguaje SQL. Se escriben consultas, se programan reglas dentro de la base de datos y se conecta con programas en Java sin que varios usuarios se estorben.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/BD",
+   "paraQue": [],
    "explicacionEn": "Storing data in tables and getting it out with the SQL language. You write queries, program rules inside the database and connect it to Java programs without several users getting in each other's way.",
    "faltaEn": null,
    "notaEn": null
@@ -486,6 +512,7 @@
    "falta": null,
    "explicacion": "Cómo habla un ordenador con lo que tiene fuera. Se programa un chip pequeño para que lea botones y sensores, encienda pantallas, mida el tiempo y se comunique con otros aparatos.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/CI",
+   "paraQue": [],
    "explicacionEn": "How a computer talks to what is outside it. You program a small chip to read buttons and sensors, light up displays, measure time and communicate with other devices.",
    "faltaEn": null,
    "notaEn": null
@@ -521,6 +548,16 @@
    "falta": "Las tablas de dispersión, los árboles de búsqueda y los AVL, los montículos, la ordenación topológica y la búsqueda exhaustiva.",
    "explicacion": "Elegir bien cómo guardar los datos y cómo recorrerlos para que un programa sea rápido. Se calcula lo que tarda cada método y se estudian los árboles, las tablas de búsqueda y los grafos.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/EDA",
+   "paraQue": [
+    {
+     "es": "el coste, la recursividad y las listas",
+     "en": "cost, recursion and lists"
+    },
+    {
+     "es": "los árboles y los grafos",
+     "en": "trees and graphs"
+    }
+   ],
    "explicacionEn": "Choosing well how to store data and how to go through it so that a program is fast. You work out how long each method takes and study trees, lookup tables and graphs.",
    "faltaEn": "Hash tables, search trees and AVL trees, heaps, topological sorting and exhaustive search.",
    "notaEn": null
@@ -555,6 +592,7 @@
    "falta": "Las distribuciones conjuntas de dos variables.",
    "explicacion": "Sacar conclusiones cuando hay azar de por medio. Se calcula lo probable, se generaliza a partir de una muestra y se comprueba con datos si un cambio en un programa es de verdad una mejora.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/PE",
+   "paraQue": [],
    "explicacionEn": "Drawing conclusions when chance is involved. You work out what is likely, generalise from a sample and use data to check whether a change to a program is really an improvement.",
    "faltaEn": "Joint distributions of two variables.",
    "notaEn": null
@@ -587,6 +625,7 @@
    "falta": null,
    "explicacion": "El programa que reparte el ordenador entre todos los demás. Se ve cómo decide a quién le toca usar el procesador, cómo reparte la memoria y cómo guarda los ficheros en el disco.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/SO",
+   "paraQue": [],
    "explicacionEn": "The program that shares the computer out among all the others. You see how it decides whose turn it is to use the processor, how it allocates memory and how it stores files on disk.",
    "faltaEn": null,
    "notaEn": null
@@ -622,6 +661,7 @@
    "falta": null,
    "explicacion": "Por qué un ordenador es más rápido que otro. Se miden la velocidad, el consumo y el coste, y se estudian las decisiones de diseño de la memoria, los discos y el procesador que los cambian.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/AC",
+   "paraQue": [],
    "explicacionEn": "Why one computer is faster than another. You measure speed, power consumption and cost, and study the design decisions about memory, disks and the processor that change them.",
    "faltaEn": null,
    "notaEn": null
@@ -653,6 +693,7 @@
    "falta": "De la primera mitad, que es de economía general, el origen del dinero, el sistema financiero y la política fiscal y monetaria.",
    "explicacion": "Primero, cómo funciona la economía de un país: los precios, el paro, el dinero y los impuestos. Después, cómo es una empresa por dentro y cómo se lee si gana o pierde dinero.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/EEE",
+   "paraQue": [],
    "explicacionEn": "First, how a country's economy works: prices, unemployment, money and taxes. Then, what a company is like on the inside and how to read whether it is making or losing money.",
    "faltaEn": "From the first half, which is general economics: the origin of money, the financial system, and fiscal and monetary policy.",
    "notaEn": null
@@ -687,6 +728,7 @@
    "falta": null,
    "explicacion": "Diseñar pantallas que la gente entienda a la primera y comprobar que funcionan con usuarios reales. También se programan ventanas y se dibujan objetos en tres dimensiones.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/IDI",
+   "paraQue": [],
    "explicacionEn": "Designing screens that people understand first time and checking that they work with real users. You also program windows and draw objects in three dimensions.",
    "notaEn": "Its guide asks for what is learnt in Matemáticas II, but the linear algebra it needs is taught in Matemáticas I.",
    "faltaEn": null
@@ -724,6 +766,16 @@
    "falta": null,
    "explicacion": "Pensar un programa antes de escribirlo. Se recoge lo que tiene que hacer, se describe con diagramas que entiende todo el equipo y se decide qué piezas tendrá y cómo se reparten el trabajo.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/IES",
+   "paraQue": [
+    {
+     "es": "las etapas, los requisitos y los diagramas",
+     "en": "the stages, requirements and diagrams"
+    },
+    {
+     "es": "el diseño y los patrones",
+     "en": "design and patterns"
+    }
+   ],
    "explicacionEn": "Thinking a program through before writing it. You gather what it has to do, describe it with diagrams the whole team understands and decide which parts it will have and how they share the work.",
    "faltaEn": null,
    "notaEn": null
@@ -759,6 +811,7 @@
    "falta": "El control de errores y de la congestión con detalle, el acceso al medio, Ethernet por dentro, las redes locales virtuales (VLAN) y los algoritmos de encaminamiento.",
    "explicacion": "Cómo llega un mensaje de un ordenador a otro a través de Internet. Se estudian las direcciones, el camino que sigue cada paquete, qué pasa cuando se pierde uno y cómo funcionan la web y el correo.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/XC",
+   "paraQue": [],
    "explicacionEn": "How a message gets from one computer to another across the Internet. You study addresses, the path each packet follows, what happens when one is lost and how the web and email work.",
    "faltaEn": "Error and congestion control in detail, medium access, the inner workings of Ethernet, virtual local area networks (VLANs) and routing algorithms.",
    "notaEn": null
@@ -790,6 +843,7 @@
    "falta": null,
    "explicacion": "Repartir un programa entre los muchos núcleos que tiene un procesador actual para que acabe antes. Se aprende a dividir el trabajo, a evitar que las partes se estorben y a medir lo que se gana.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/PAR",
+   "paraQue": [],
    "explicacionEn": "Sharing a program out among the many cores a modern processor has so that it finishes sooner. You learn to divide up the work, stop the parts getting in each other's way and measure what is gained.",
    "faltaEn": null,
    "notaEn": null
@@ -823,13 +877,22 @@
    "nota": null,
    "nuestras": [
     "programacion-orientada-objetos",
-    "ingenieria-software",
     "diseno-software"
    ],
    "cobertura": "parte",
    "falta": "El proyecto en equipo, las ventanas en Java y el control de versiones con Git.",
    "explicacion": "Hacer en equipo una aplicación completa en Java, de la idea a las pruebas. Se separa en capas, una para la pantalla, otra para las reglas y otra para los datos, y se corrige hasta que funciona.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/PROP",
+   "paraQue": [
+    {
+     "es": "los objetos en Java",
+     "en": "objects in Java"
+    },
+    {
+     "es": "la arquitectura en capas, en el tema 13",
+     "en": "layered architecture, in topic 13"
+    }
+   ],
    "explicacionEn": "Building a complete Java application as a team, from the idea to the tests. It is separated into layers, one for the screen, one for the rules and one for the data, and corrected until it works.",
    "faltaEn": "The team project, windows in Java and version control with Git.",
    "notaEn": null
@@ -864,6 +927,7 @@
    "falta": null,
    "explicacion": "Estudiar programas dañinos, como los virus, para saber qué hacen y cómo frenarlos. Se desmontan sin poner en peligro el equipo y se buscan las huellas que dejan.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/especialidades/ciberseguridad",
+   "paraQue": [],
    "explicacionEn": "Studying harmful programs, such as viruses, to find out what they do and how to stop them. They are taken apart without putting the computer at risk and you look for the traces they leave.",
    "notaEn": "It is compulsory in Ciberseguridad, but the website does not say which semester it is offered in this year. It has no guide yet: the explanation is based only on its name.",
    "faltaEn": null
@@ -901,6 +965,7 @@
    "falta": null,
    "explicacion": "Darse cuenta de que alguien está atacando un sistema, cuanto antes mejor. Se buscan señales en los registros de actividad, se escriben reglas que dan la alarma y se ve cómo trabaja un antivirus.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/DA",
+   "paraQue": [],
    "explicacionEn": "Noticing that someone is attacking a system, the sooner the better. You look for signs in activity logs, write rules that raise the alarm and see how antivirus software works.",
    "faltaEn": null,
    "notaEn": null
@@ -935,6 +1000,7 @@
    "falta": null,
    "explicacion": "Cómo está montada Internet por dentro, más allá de la red de casa. Se diseña la red de una empresa, la de un proveedor de Internet y la de un centro de datos, y se eligen los caminos entre ellas.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/PI",
+   "paraQue": [],
    "explicacionEn": "How the Internet is put together on the inside, beyond your home network. You design the network of a company, an Internet provider and a data centre, and choose the routes between them.",
    "faltaEn": null,
    "notaEn": null
@@ -971,6 +1037,7 @@
    "falta": null,
    "explicacion": "Un proyecto en grupo que une máquinas, programas y redes. Se propone una idea, se planifica, se construye con tecnologías que se han comparado antes y se presenta a toda la clase.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/PTI",
+   "paraQue": [],
    "explicacionEn": "A group project that brings together machines, programs and networks. You propose an idea, plan it, build it with technologies you have compared beforehand and present it to the whole class.",
    "faltaEn": null,
    "notaEn": null
@@ -1011,6 +1078,7 @@
    "falta": "La seguridad de los programas, la búsqueda en fuentes abiertas y la investigación de un ataque.",
    "explicacion": "Lo que cualquier informático debería saber para no poner en peligro los sistemas que maneja. Se ven las amenazas más comunes, el cifrado, los certificados y cómo se protegen una red y una web.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/SI",
+   "paraQue": [],
    "explicacionEn": "What anyone working in computing should know so as not to put the systems they handle at risk. It covers the most common threats, encryption, certificates and how to protect a network and a website.",
    "faltaEn": "Program security, searching open sources and investigating an attack.",
    "notaEn": null
@@ -1045,6 +1113,7 @@
    "falta": null,
    "explicacion": "La seguridad de los programas que aprenden de los datos. Se ve de qué maneras se los puede engañar o manipular, y qué se hace para que sus respuestas sean de fiar.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/especialidades/ciberseguridad",
+   "paraQue": [],
    "explicacionEn": "The security of programs that learn from data. You see the ways in which they can be deceived or manipulated, and what is done so that their answers can be trusted.",
    "notaEn": "It has no guide yet: the explanation is based only on its name.",
    "faltaEn": null
@@ -1076,6 +1145,7 @@
    "falta": null,
    "explicacion": "Investigar un ordenador después de un incidente, como quien examina el lugar de los hechos. Se recuperan datos sin alterarlos y se reconstruye qué pasó y en qué orden.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/especialidades/ciberseguridad",
+   "paraQue": [],
    "explicacionEn": "Investigating a computer after an incident, like someone examining the scene. Data is recovered without altering it and you reconstruct what happened and in what order.",
    "notaEn": "The website does not say which semester it is offered in this year. It has no guide yet: the explanation is based only on its name.",
    "faltaEn": null
@@ -1103,13 +1173,13 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "seguridad-redes",
-    "redes-computadores"
+    "seguridad-redes"
    ],
    "cobertura": "parte",
    "falta": "Los algoritmos por dentro, su base matemática y las formas de atacarlos.",
    "explicacion": "Las matemáticas y los métodos que mantienen un mensaje en secreto y demuestran quién lo ha escrito. Se estudian los cifrados de hoy por dentro, la firma digital y cómo se intenta romperlos.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/C",
+   "paraQue": [],
    "explicacionEn": "The mathematics and methods that keep a message secret and prove who wrote it. You study today's ciphers from the inside, digital signatures and how people try to break them.",
    "faltaEn": "The inner workings of the algorithms, their mathematical basis and the ways of attacking them.",
    "notaEn": null
@@ -1145,6 +1215,7 @@
    "falta": null,
    "explicacion": "Ordenadores que usan las reglas de las partículas más pequeñas, donde un bit puede ser cero y uno a la vez. Se parte de la física necesaria y se llega a sus algoritmos y a enviar claves imposibles de espiar sin que se note.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/CCQ",
+   "paraQue": [],
    "explicacionEn": "Computers that use the rules of the smallest particles, where a bit can be zero and one at once. You start with the physics you need and get to their algorithms and to sending keys that cannot be spied on unnoticed.",
    "faltaEn": null,
    "notaEn": null
@@ -1182,6 +1253,7 @@
    "falta": null,
    "explicacion": "Diseñar aparatos que llevan un pequeño ordenador dentro, desde el circuito hasta el programa. Se conectan sensores y otros componentes, y se cuida que gasten poca energía y respondan a tiempo.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/DSBM",
+   "paraQue": [],
    "explicacionEn": "Designing devices with a small computer inside, from the circuit to the program. You connect sensors and other components, and make sure they use little power and respond in time.",
    "faltaEn": null,
    "notaEn": null
@@ -1216,6 +1288,7 @@
    "falta": null,
    "explicacion": "Escribir programas pensando desde el principio en quien intentará atacarlos. Se conocen los fallos de seguridad más habituales al programar, cómo evitarlos y cómo encontrarlos antes de publicar.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/especialidades/ciberseguridad",
+   "paraQue": [],
    "explicacionEn": "Writing programs with those who will try to attack them in mind from the start. You get to know the most common security mistakes in programming, how to avoid them and how to find them before release.",
    "notaEn": "It has no guide yet: the explanation is based only on its name.",
    "faltaEn": null
@@ -1253,6 +1326,7 @@
    "falta": "La legislación con detalle, la cadena de bloques, la inteligencia artificial y otras tecnologías emergentes.",
    "explicacion": "Organizar la seguridad informática de una empresa. Se estudian los tipos de ataque, se decide qué riesgos son más graves y qué hacer si algo pasa, y se mira hacia lo que viene con la inteligencia artificial.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/GCS",
+   "paraQue": [],
    "explicacionEn": "Organising the computer security of a company. You study the types of attack, decide which risks are most serious and what to do if something happens, and look at what is coming with artificial intelligence.",
    "faltaEn": "Legislation in detail, blockchain, artificial intelligence and other emerging technologies.",
    "notaEn": null
@@ -1288,6 +1362,7 @@
    "falta": null,
    "explicacion": "Mirar dentro del núcleo del sistema operativo y modificar su código. Se ve cómo protege la máquina, cómo reparte la memoria y cómo salta de un programa a otro sin que se note.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/SOA",
+   "paraQue": [],
    "explicacionEn": "Looking inside the core of the operating system and modifying its code. You see how it protects the machine, how it shares out memory and how it jumps from one program to another without anyone noticing.",
    "faltaEn": null,
    "notaEn": null
@@ -1329,6 +1404,7 @@
    "falta": "Las redes troncales, la calidad de servicio y las redes de acceso.",
    "explicacion": "Las redes que unen ciudades y países, y las que llegan hasta casa por fibra o por el aire. Se ve cómo se protegen y cómo se da prioridad a una videollamada frente a una descarga.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/TXC",
+   "paraQue": [],
    "explicacionEn": "The networks that link cities and countries, and those that reach your home by fibre or through the air. You see how they are protected and how a video call is given priority over a download.",
    "faltaEn": "Backbone networks, quality of service and access networks.",
    "notaEn": null
@@ -1372,6 +1448,7 @@
    "falta": "La programación dinámica, los flujos, los códigos de Huffman y los algoritmos aleatorios.",
    "explicacion": "Técnicas para inventar métodos rápidos que resuelvan problemas difíciles. Se aprende a decidir paso a paso, a aprovechar resultados ya calculados y a repartir un flujo por una red.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/A",
+   "paraQue": [],
    "explicacionEn": "Techniques for coming up with fast methods that solve hard problems. You learn to decide step by step, to reuse results already worked out and to distribute a flow across a network.",
    "faltaEn": "Dynamic programming, flows, Huffman codes and randomised algorithms.",
    "notaEn": null
@@ -1408,6 +1485,7 @@
    "falta": null,
    "explicacion": "Programar imágenes en tres dimensiones que se mueven y responden al usuario. Se simulan la luz, las sombras y los materiales, y se escriben programas para la tarjeta gráfica.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/G",
+   "paraQue": [],
    "explicacionEn": "Programming three-dimensional images that move and respond to the user. You simulate light, shadows and materials, and write programs for the graphics card.",
    "faltaEn": null,
    "notaEn": null
@@ -1448,6 +1526,7 @@
    "falta": "La planificación jerárquica y las aplicaciones del final: el habla, la visión y los tutores automáticos.",
    "explicacion": "Programas que resuelven problemas que parecen pedir inteligencia. Se busca la mejor solución entre muchísimas posibles, se planifican acciones y se representa lo que sabe un experto.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/IA",
+   "paraQue": [],
    "explicacionEn": "Programs that solve problems that seem to call for intelligence. You search for the best solution among a huge number of possible ones, plan actions and represent what an expert knows.",
    "faltaEn": "Hierarchical planning and the applications at the end: speech, vision and automatic tutors.",
    "notaEn": null
@@ -1489,6 +1568,7 @@
    "falta": "Los programas que resuelven problemas lógicos muy grandes (SAT) y la programación con restricciones.",
    "explicacion": "Usar la lógica como herramienta de programación. Un problema, como hacer un horario, se escribe en forma de reglas y restricciones, y un programa encuentra las soluciones que las cumplen todas.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/LI",
+   "paraQue": [],
    "explicacionEn": "Using logic as a programming tool. A problem, such as drawing up a timetable, is written as rules and constraints, and a program finds the solutions that meet them all.",
    "faltaEn": "Programs that solve very large logic problems (SAT) and constraint programming.",
    "notaEn": "Its guide leaves the syllabus blank: the explanation is based on its introduction and its bibliography."
@@ -1527,6 +1607,7 @@
    "falta": null,
    "explicacion": "Por qué hay tantos lenguajes de programación y en qué se diferencian. Se prueba uno muy distinto a los habituales, en el que todo son funciones, y se ve cómo se traduce un programa.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/LP",
+   "paraQue": [],
    "explicacionEn": "Why there are so many programming languages and how they differ. You try one that is very different from the usual ones, in which everything is a function, and see how a program is translated.",
    "faltaEn": null,
    "notaEn": null
@@ -1565,6 +1646,7 @@
    "falta": null,
    "explicacion": "Qué puede hacer un ordenador y qué no podrá hacer nunca. Se estudian máquinas imaginarias muy simples, los lenguajes que reconocen y los problemas que ningún programa sabrá resolver.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/TC",
+   "paraQue": [],
    "explicacionEn": "What a computer can do and what it will never be able to do. You study very simple imaginary machines, the languages they recognise and the problems that no program will be able to solve.",
    "faltaEn": null,
    "notaEn": null
@@ -1602,6 +1684,7 @@
    "falta": "Las clases PSPACE y EXP, los algoritmos aleatorios, los de aproximación, los de parámetro fijo y los de flujos de datos, y la teoría de juegos.",
    "explicacion": "Problemas tan difíciles que ni el ordenador más rápido los resuelve en un tiempo razonable, y qué hacer con ellos. También se ve cómo ayuda el azar y qué pasa cuando cada participante mira solo por sí mismo.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/AA",
+   "paraQue": [],
    "explicacionEn": "Problems so hard that not even the fastest computer solves them in a reasonable time, and what to do about them. You also see how chance helps and what happens when each participant looks out only for themselves.",
    "faltaEn": "The PSPACE and EXP classes; randomised, approximation, fixed-parameter and data-stream algorithms; and game theory.",
    "notaEn": null
@@ -1640,6 +1723,7 @@
    "falta": "La reducción de dimensiones, la regularización, la regresión y los modelos discriminantes.",
    "explicacion": "Programas que aprenden a partir de ejemplos, en vez de seguir reglas escritas a mano. Se prueban varios métodos para predecir un valor o clasificar un caso, y se comprueba cuánto se equivocan.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/APA",
+   "paraQue": [],
    "explicacionEn": "Programs that learn from examples instead of following rules written by hand. You try several methods for predicting a value or classifying a case, and check how often they get it wrong.",
    "faltaEn": "Dimensionality reduction, regularisation, regression and discriminant models.",
    "notaEn": null
@@ -1678,6 +1762,7 @@
    "falta": null,
    "explicacion": "Cómo encuentra un buscador lo que se le pide entre millones de páginas. Se aprende a ordenar los resultados por importancia y a sacar información de textos y redes sociales enormes.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/CAIM",
+   "paraQue": [],
    "explicacionEn": "How a search engine finds what it is asked for among millions of pages. You learn to rank results by importance and to extract information from huge collections of text and social networks.",
    "faltaEn": null,
    "notaEn": null
@@ -1714,6 +1799,7 @@
    "falta": null,
    "explicacion": "Construir un compilador: el programa que traduce lo que escribe una persona a lo que entiende la máquina. Se reconocen las palabras y las frases del lenguaje, se detectan errores y se genera el código.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/CL",
+   "paraQue": [],
    "explicacionEn": "Building a compiler: the program that translates what a person writes into what the machine understands. You recognise the words and sentences of the language, detect errors and generate the code.",
    "faltaEn": null,
    "notaEn": null
@@ -1744,13 +1830,13 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "calculo",
-    "algebra"
+    "calculo"
    ],
    "cobertura": "parte",
    "falta": "La interpolación, los métodos numéricos para sistemas y valores propios, la transformada de Fourier y las ecuaciones diferenciales.",
    "explicacion": "Resolver con el ordenador problemas de matemáticas que a mano serían imposibles. Se obtienen soluciones aproximadas y, sobre todo, se aprende a saber cuánto error llevan.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/CN",
+   "paraQue": [],
    "explicacionEn": "Using the computer to solve mathematical problems that would be impossible by hand. You obtain approximate solutions and, above all, learn to know how much error they carry.",
    "faltaEn": "Interpolation, numerical methods for systems and eigenvalues, the Fourier transform and differential equations.",
    "notaEn": null
@@ -1785,6 +1871,7 @@
    "falta": null,
    "explicacion": "Usar las matemáticas para decidir mejor: cuánto fabricar, por dónde repartir o cómo organizar turnos. Se escribe el problema con ecuaciones, se busca la mejor solución y se ve qué pasa si cambian los datos.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/IO",
+   "paraQue": [],
    "explicacionEn": "Using mathematics to make better decisions: how much to manufacture, which delivery routes to take or how to organise shifts. You write the problem as equations, look for the best solution and see what happens if the data changes.",
    "faltaEn": null,
    "notaEn": null
@@ -1820,6 +1907,7 @@
    "falta": "La lógica modal de los agentes, los sistemas de varios agentes y la teoría de juegos.",
    "explicacion": "Programas que actúan por su cuenta para conseguir un objetivo y que conviven con otros. Aprenden a base de premios, y se estudia cuándo les conviene cooperar y cuándo competir.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/SID",
+   "paraQue": [],
    "explicacionEn": "Programs that act on their own to achieve a goal and that live alongside others. They learn through rewards, and you study when it suits them to cooperate and when to compete.",
    "faltaEn": "The modal logic of agents, multi-agent systems and game theory.",
    "notaEn": null
@@ -1853,6 +1941,7 @@
    "falta": null,
    "explicacion": "Cómo trabaja un procesador por dentro para hacer varias cosas a la vez. Se organiza como una cadena de montaje y se estudian los trucos que evitan que se quede parado esperando un dato.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/AC2",
+   "paraQue": [],
    "explicacionEn": "How a processor works on the inside to do several things at once. It is organised like an assembly line, and you study the tricks that stop it standing idle waiting for a piece of data.",
    "faltaEn": null,
    "notaEn": null
@@ -1892,6 +1981,7 @@
    "falta": null,
    "explicacion": "Ordenadores con muchos procesadores que comparten la memoria. El reto es que todos vean siempre el mismo dato, aunque cada uno guarde su propia copia, y que se pongan de acuerdo sin perder tiempo.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/MP",
+   "paraQue": [],
    "explicacionEn": "Computers with many processors that share memory. The challenge is for all of them always to see the same data, even though each keeps its own copy, and to reach agreement without wasting time.",
    "faltaEn": null,
    "notaEn": null
@@ -1931,6 +2021,7 @@
    "falta": null,
    "explicacion": "Construir en equipo un aparato que funcione de verdad. Según el semestre, se hace un prototipo con un pequeño ordenador dentro o se diseña el propio procesador en un chip que se puede configurar.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/PEC",
+   "paraQue": [],
    "explicacionEn": "Building a device that really works, as a team. Depending on the semester, you make a prototype with a small computer inside or design the processor itself on a configurable chip.",
    "faltaEn": null,
    "notaEn": null
@@ -1964,6 +2055,7 @@
    "falta": null,
    "explicacion": "Escribir partes de un sistema operativo propio. Se programa cómo arranca la máquina, cómo atiende las peticiones de los programas y cómo reparte la memoria, y se mide lo bien que funciona.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/SO2",
+   "paraQue": [],
    "explicacionEn": "Writing parts of your own operating system. You program how the machine starts up, how it deals with requests from programs and how it shares out memory, and measure how well it works.",
    "faltaEn": null,
    "notaEn": null
@@ -1997,6 +2089,7 @@
    "falta": null,
    "explicacion": "Cómo se organiza Internet a gran escala, con miles de redes que se ponen de acuerdo para llevar los mensajes. También se ven las redes que se controlan con programas, sin tocar cada aparato.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/XC2",
+   "paraQue": [],
    "explicacionEn": "How the Internet is organised on a large scale, with thousands of networks that agree among themselves to carry messages. You also look at networks controlled by programs, without touching each device.",
    "faltaEn": null,
    "notaEn": null
@@ -2037,6 +2130,7 @@
    "falta": null,
    "explicacion": "Ideas avanzadas para quien ya conoce un sistema operativo por dentro. Se comparan distintas formas de construirlo y de coordinar programas que se ejecutan a la vez, y se mide su calidad.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/CASO",
+   "paraQue": [],
    "explicacionEn": "Advanced ideas for those who already know an operating system from the inside. You compare different ways of building one and of coordinating programs that run at the same time, and measure their quality.",
    "notaEn": "One of the two is enough: Sistemas operativos II or Sistemas operativos avanzados.",
    "faltaEn": null
@@ -2074,6 +2168,7 @@
    "falta": null,
    "explicacion": "Los edificios llenos de ordenadores que mantienen en marcha Internet. Se estudia dónde ponerlos, cuánta energía gastan, cómo se guardan los datos y cómo se conectan miles de máquinas.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/CPD",
+   "paraQue": [],
    "explicacionEn": "The buildings full of computers that keep the Internet running. You study where to put them, how much energy they use, how data is stored and how thousands of machines are connected.",
    "faltaEn": null,
    "notaEn": null
@@ -2107,6 +2202,7 @@
    "falta": null,
    "explicacion": "Ir más lejos al repartir un programa entre muchos procesadores. Se programan ordenadores que cooperan enviándose mensajes y se construye por dentro la herramienta que reparte el trabajo.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/PAP",
+   "paraQue": [],
    "explicacionEn": "Going further in sharing a program out among many processors. You program computers that cooperate by sending each other messages, and build the inside of the tool that distributes the work.",
    "faltaEn": null,
    "notaEn": null
@@ -2140,6 +2236,7 @@
    "falta": null,
    "explicacion": "Hacer que un programa tarde mucho menos sin cambiar lo que hace. Se mide dónde pierde el tiempo y se reescribe esa parte para aprovechar mejor el procesador y la memoria.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/PCA",
+   "paraQue": [],
    "explicacionEn": "Making a program take much less time without changing what it does. You measure where it wastes time and rewrite that part to make better use of the processor and memory.",
    "faltaEn": null,
    "notaEn": null
@@ -2173,6 +2270,7 @@
    "falta": null,
    "explicacion": "Cómo se convierte un sonido o una imagen en números y qué se puede hacer con ellos. Se aprende a quitar ruido, a resaltar unas frecuencias y a programar los chips especializados en esa tarea.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/PDS",
+   "paraQue": [],
    "explicacionEn": "How a sound or an image is turned into numbers and what can be done with them. You learn to remove noise, to boost certain frequencies and to program the chips that specialise in that task.",
    "faltaEn": null,
    "notaEn": null
@@ -2209,6 +2307,7 @@
    "falta": null,
    "explicacion": "Sistemas que no solo tienen que acertar, sino hacerlo a tiempo, como el airbag o los frenos de un coche. Se aprende a organizar las tareas para garantizar que ninguna llega tarde.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/STR",
+   "paraQue": [],
    "explicacionEn": "Systems that must not only be right but also be on time, such as a car's airbag or brakes. You learn to organise tasks so as to guarantee that none of them is late.",
    "faltaEn": null,
    "notaEn": null
@@ -2246,6 +2345,7 @@
    "falta": null,
    "explicacion": "Cómo se diseña un chip con millones de transistores. Se describe el circuito con un lenguaje, se convierte en piezas que se puedan fabricar y se comprueba que no tiene fallos antes de hacerlo.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/VLSI",
+   "paraQue": [],
    "explicacionEn": "How a chip with millions of transistors is designed. You describe the circuit with a language, turn it into parts that can be manufactured and check that it has no faults before it is made.",
    "faltaEn": null,
    "notaEn": null
@@ -2275,13 +2375,23 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "diseno-software",
-    "arquitectura-software"
+    "arquitectura-software",
+    "diseno-software"
    ],
    "cobertura": "parte",
    "falta": "Las arquitecturas de agentes.",
    "explicacion": "Decidir la forma de un programa grande para que se pueda cambiar sin romperlo. Se comparan maneras de dividirlo en partes y se usan soluciones conocidas para problemas que se repiten.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/AS",
+   "paraQue": [
+    {
+     "es": "los estilos: hexagonal, microservicios y eventos",
+     "en": "the styles: hexagonal, microservices and events"
+    },
+    {
+     "es": "las capas, los patrones y cómo se guardan los datos",
+     "en": "layers, patterns and how data is stored"
+    }
+   ],
    "explicacionEn": "Deciding the shape of a large program so that it can be changed without breaking it. You compare ways of dividing it into parts and use well-known solutions to recurring problems.",
    "faltaEn": "Agent-based architectures.",
    "notaEn": null
@@ -2317,6 +2427,7 @@
    "falta": "Casi todo: la programación de la web, por el lado del servidor y por el del navegador. La nuestra sirve para REST y la seguridad.",
    "explicacion": "Crear aplicaciones web y servicios que usan otros programas. Se trabaja lo que ve el usuario en el navegador, lo que pasa en el servidor y la forma de comunicar ambos lados.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/ASW",
+   "paraQue": [],
    "explicacionEn": "Creating web applications and services that other programs use. You work on what the user sees in the browser, what happens on the server and how the two sides communicate.",
    "faltaEn": "Almost everything: web programming, on both the server and the browser side. Ours is useful for REST and security.",
    "notaEn": null
@@ -2356,6 +2467,16 @@
    "falta": "Las bases de datos multidimensionales, los algoritmos de cada operación y los índices avanzados.",
    "explicacion": "Diseñar una base de datos que funcione bien y siga siendo rápida cuando crece. Se comprueba que las tablas están bien pensadas, se eligen índices y se prepara la información para tomar decisiones.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/DBD",
+   "paraQue": [
+    {
+     "es": "el diseño, los índices y cómo se ejecuta una consulta",
+     "en": "design, indexes and how a query is executed"
+    },
+    {
+     "es": "las transacciones y la recuperación tras un fallo",
+     "en": "transactions and recovery after a failure"
+    }
+   ],
    "explicacionEn": "Designing a database that works well and stays fast as it grows. You check that the tables are well thought out, choose indexes and prepare the information for making decisions.",
    "faltaEn": "Multidimensional databases, the algorithms behind each operation and advanced indexes.",
    "notaEn": null
@@ -2393,6 +2514,7 @@
    "falta": "La negociación, la trazabilidad y la validación de los requisitos con detalle.",
    "explicacion": "Averiguar qué necesita de verdad el cliente antes de construir nada, porque ahí nacen muchos fracasos. Se pregunta, se negocia, se escribe con claridad y se comprueba que todos entienden lo mismo.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/ER",
+   "paraQue": [],
    "explicacionEn": "Finding out what the client really needs before building anything, because that is where many failures start. You ask, negotiate, write it down clearly and check that everyone understands the same thing.",
    "faltaEn": "Requirements negotiation, traceability and validation in detail.",
    "notaEn": null
@@ -2429,6 +2551,7 @@
    "falta": "La planificación y el seguimiento con detalle, y casos como el código abierto, los concursos públicos y la externalización.",
    "explicacion": "Llevar un proyecto de software a buen puerto. Se calcula el tiempo y el dinero, se reparten las tareas y se compara el plan cerrado desde el principio con el que se revisa cada pocas semanas.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/GPS",
+   "paraQue": [],
    "explicacionEn": "Bringing a software project to a successful end. You work out the time and money, share out the tasks and compare a plan fixed from the start with one that is reviewed every few weeks.",
    "faltaEn": "Planning and monitoring in detail, and cases such as open source, public tenders and outsourcing.",
    "notaEn": null
@@ -2464,6 +2587,7 @@
    "falta": null,
    "explicacion": "Un proyecto de software en equipo, parecido a los de una empresa. Se decide qué hacer, se construye por etapas y al final de cada una se enseña lo que ya funciona.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/PES",
+   "paraQue": [],
    "explicacionEn": "A team software project, similar to those in a company. You decide what to do, build it in stages and at the end of each one show what already works.",
    "faltaEn": null,
    "notaEn": null
@@ -2498,6 +2622,7 @@
    "falta": null,
    "explicacion": "Otra manera de programar, en la que las funciones se guardan, se combinan y se pasan como cualquier otro dato. Se aprende con un lenguaje pensado para ello y cambia la forma de ver los demás.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/CAP",
+   "paraQue": [],
    "explicacionEn": "Another way of programming, in which functions are stored, combined and passed around like any other piece of data. You learn it with a language designed for it, and it changes how you see the others.",
    "faltaEn": null,
    "notaEn": null
@@ -2534,6 +2659,7 @@
    "falta": null,
    "explicacion": "Qué usar cuando las tablas de siempre se quedan cortas por la cantidad o la forma de los datos. Se estudian bases de datos repartidas entre muchas máquinas y se aprende a elegir la adecuada.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/CBDE",
+   "paraQue": [],
    "explicacionEn": "What to use when the usual tables fall short because of the amount or shape of the data. You study databases spread across many machines and learn to choose the right one.",
    "faltaEn": null,
    "notaEn": null
@@ -2568,6 +2694,7 @@
    "falta": null,
    "explicacion": "Para qué necesita información una organización y cómo la hace circular. Se ven los programas que usa cada departamento y cómo ayudan a trabajar, a coordinarse y a decidir.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/CSI",
+   "paraQue": [],
    "explicacionEn": "What an organisation needs information for and how it makes it circulate. You see the programs each department uses and how they help people work, coordinate and decide.",
    "faltaEn": null,
    "notaEn": null
@@ -2603,11 +2730,21 @@
     "arquitectura-software"
    ],
    "cobertura": "parte",
-   "falta": "Casi todo: los grupos de agentes, cómo se comunican y cómo se programan. Las nuestras sirven para las ontologías y la arquitectura orientada a servicios.",
+   "falta": "Casi todo: los grupos de agentes, cómo se comunican y cómo se programan.",
    "explicacion": "Programas repartidos por la red que se entienden entre ellos y se reparten el trabajo con cierta inteligencia. Se les da un vocabulario común y se construye un sistema donde varios colaboran.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/ECSDI",
+   "paraQue": [
+    {
+     "es": "las ontologías, en el tema 11",
+     "en": "ontologies, in topic 11"
+    },
+    {
+     "es": "la arquitectura orientada a servicios, en el tema 10",
+     "en": "service-oriented architecture, in topic 10"
+    }
+   ],
    "explicacionEn": "Programs spread across the network that understand each other and share out the work with a degree of intelligence. You give them a common vocabulary and build a system in which several work together.",
-   "faltaEn": "Almost everything: groups of agents, how they communicate and how they are programmed. Ours are useful for ontologies and service-oriented architecture.",
+   "faltaEn": "Almost everything: groups of agents, how they communicate and how they are programmed.",
    "notaEn": null
   },
   {
@@ -2639,6 +2776,7 @@
    "falta": null,
    "explicacion": "Imitar en el ordenador algo real, como una cola o el tráfico, para ver qué pasaría sin tener que probarlo. Se construye el modelo, se le añade azar y se analizan los resultados.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/SIM",
+   "paraQue": [],
    "explicacionEn": "Imitating something real on the computer, such as a queue or traffic, to see what would happen without having to try it. You build the model, add chance to it and analyse the results.",
    "faltaEn": null,
    "notaEn": null
@@ -2677,6 +2815,7 @@
    "falta": null,
    "explicacion": "Por qué una aplicación que atiende a mucha gente va lenta, y qué tiene que ver el sistema operativo. Se estudia cómo reparte el procesador, la memoria y los discos, y cómo aprovecharlo.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/SOAD",
+   "paraQue": [],
    "explicacionEn": "Why an application that serves many people is slow, and what the operating system has to do with it. You study how it shares out the processor, memory and disks, and how to take advantage of it.",
    "faltaEn": null,
    "notaEn": null
@@ -2714,6 +2853,7 @@
    "falta": "El análisis de muchas variables a la vez y la formación de grupos.",
    "explicacion": "Sacar provecho de los datos que guarda una empresa. Se comprueba si son de fiar, se buscan relaciones entre ellos y se forman grupos parecidos, por ejemplo de clientes, para decidir mejor.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/ADEI",
+   "paraQue": [],
    "explicacionEn": "Making the most of the data a company stores. You check whether it can be trusted, look for relationships in it and form similar groups, for example of customers, in order to decide better.",
    "faltaEn": "The analysis of many variables at once and the forming of groups.",
    "notaEn": null
@@ -2747,6 +2887,7 @@
    "falta": null,
    "explicacion": "Cómo consigue una empresa los programas que necesita: hacerlos, comprarlos o encargarlos a otra. Se comparan las opciones y se ve cómo lograr que lo nuevo funcione con lo que ya había.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/DSI",
+   "paraQue": [],
    "explicacionEn": "How a company gets the programs it needs: making them, buying them or commissioning them from another company. You compare the options and see how to make the new work with what was already there.",
    "faltaEn": null,
    "notaEn": null
@@ -2781,6 +2922,7 @@
    "falta": null,
    "explicacion": "Hacer negocios por Internet, desde vender en una tienda hasta entenderse con proveedores. Se ven los programas que lo permiten, los modelos que funcionan y lo que cambia dentro de la empresa.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/NE",
+   "paraQue": [],
    "explicacionEn": "Doing business over the Internet, from selling in a shop to dealing with suppliers. You see the programs that make it possible, the models that work and what changes inside the company.",
    "faltaEn": null,
    "notaEn": null
@@ -2820,6 +2962,7 @@
    "falta": null,
    "explicacion": "Preparar el plan informático de una empresa a partir de un caso. Se analiza cómo trabaja hoy, se detecta qué falla y se proponen proyectos ordenados por importancia para mejorarlo.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/PSI",
+   "paraQue": [],
    "explicacionEn": "Preparing a company's computing plan from a case study. You analyse how it works today, spot what is failing and propose projects in order of importance to improve it.",
    "faltaEn": null,
    "notaEn": null
@@ -2854,6 +2997,7 @@
    "falta": null,
    "explicacion": "El papel de la información dentro de una organización, explicado con el caso de una empresa. Se ve quién la necesita, qué programas la manejan y cómo se ponen en marcha sin que nadie quede fuera.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/SIO",
+   "paraQue": [],
    "explicacionEn": "The role of information within an organisation, explained through the case of a company. You see who needs it, which programs handle it and how they are put into operation without leaving anyone out.",
    "faltaEn": null,
    "notaEn": null
@@ -2890,6 +3034,16 @@
    "falta": "Las bases de datos distribuidas, los almacenes de datos y el ajuste del rendimiento.",
    "explicacion": "El trabajo de quien cuida las bases de datos de una empresa. Se corrigen diseños que han salido mal, se reúnen datos de varios sitios y se ajusta todo para que las consultas sean rápidas.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/ABD",
+   "paraQue": [
+    {
+     "es": "el diseño, los índices y cómo se ejecuta una consulta",
+     "en": "design, indexes and how a query is executed"
+    },
+    {
+     "es": "las transacciones y la recuperación tras un fallo",
+     "en": "transactions and recovery after a failure"
+    }
+   ],
    "explicacionEn": "The work of the person who looks after a company's databases. You correct designs that have gone wrong, bring together data from several places and adjust everything so that queries are fast.",
    "faltaEn": "Distributed databases, data warehouses and performance tuning.",
    "notaEn": null
@@ -2927,6 +3081,7 @@
    "falta": null,
    "explicacion": "Decidir qué tecnología le conviene a una empresa según lo que quiere conseguir. Se recorren sus departamentos, de las ventas al almacén, y se ve qué programas ayudan en cada uno.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/EDO",
+   "paraQue": [],
    "explicacionEn": "Deciding which technology suits a company according to what it wants to achieve. You go through its departments, from sales to the warehouse, and see which programs help in each one.",
    "faltaEn": null,
    "notaEn": null
@@ -2960,6 +3115,7 @@
    "falta": null,
    "explicacion": "Conseguir que una web atraiga visitas y que esas visitas se conviertan en clientes. Se trabaja la posición en los buscadores, los anuncios y las redes sociales, y se mide qué funciona.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/MI",
+   "paraQue": [],
    "explicacionEn": "Getting a website to attract visits and turning those visits into customers. You work on search engine ranking, advertisements and social networks, and measure what works.",
    "faltaEn": null,
    "notaEn": null
@@ -2989,13 +3145,13 @@
    "bloques": [],
    "nota": "Su guía aconseja dejarla para el final de la carrera.",
    "nuestras": [
-    "creacion-empresas",
-    "organizaciones"
+    "creacion-empresas"
    ],
    "cobertura": "completa",
    "falta": null,
    "explicacion": "Pasar de una idea de negocio a saber si puede funcionar. Se estudian los clientes y la competencia, se hacen las cuentas y se escribe un plan que se pueda enseñar a quien ponga el dinero.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/VPE",
+   "paraQue": [],
    "explicacionEn": "Going from a business idea to knowing whether it can work. You study customers and competitors, do the sums and write a plan that can be shown to whoever puts up the money.",
    "notaEn": "Its guide advises leaving it until the end of the degree.",
    "faltaEn": null
@@ -3032,6 +3188,7 @@
    "falta": null,
    "explicacion": "Ocuparse de los ordenadores que usa mucha gente. Se instala el sistema, se dan permisos a cada usuario, se vigila que todo vaya bien y se automatizan las tareas que se repiten.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/ASO",
+   "paraQue": [],
    "explicacionEn": "Looking after computers used by many people. You install the system, give each user permissions, monitor that everything is going well and automate repetitive tasks.",
    "faltaEn": null,
    "notaEn": null
@@ -3064,15 +3221,15 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "redes-computadores",
-    "arquitectura-software"
+    "redes-computadores"
    ],
    "cobertura": "parte",
-   "falta": "Casi todo: los portales web, las aplicaciones para móviles y los formatos multimedia. Las nuestras sirven para la comunicación entre programas y los servicios web.",
+   "falta": "Casi todo: los portales web, las aplicaciones para móviles y los formatos multimedia. La nuestra sirve para la comunicación entre programas y los servicios web.",
    "explicacion": "Aplicaciones cuyas partes están en máquinas distintas y se hablan por Internet. Se crean páginas y servicios web, se ve cómo se envía un vídeo por la red y cómo se protege todo ello.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/AD",
+   "paraQue": [],
    "explicacionEn": "Applications whose parts are on different machines and talk over the Internet. You create websites and web services, see how a video is sent over the network and how all of it is protected.",
-   "faltaEn": "Almost everything: web portals, mobile applications and multimedia formats. Ours are useful for communication between programs and web services.",
+   "faltaEn": "Almost everything: web portals, mobile applications and multimedia formats. Ours is useful for communication between programs and web services.",
    "notaEn": null
   },
   {
@@ -3106,6 +3263,7 @@
    "falta": null,
    "explicacion": "Objetos corrientes conectados a Internet, como un sensor de temperatura o una pulsera. Se ve cómo se comunican gastando muy poca batería, y cada equipo desarrolla una idea con inteligencia artificial.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/IM",
+   "paraQue": [],
    "explicacionEn": "Everyday objects connected to the Internet, such as a temperature sensor or a wristband. You see how they communicate using very little battery, and each team develops an idea with artificial intelligence.",
    "faltaEn": null,
    "notaEn": null
@@ -3143,6 +3301,7 @@
    "falta": null,
    "explicacion": "Muchos ordenadores que trabajan como si fueran uno solo. Se estudia cómo se coordinan sin un reloj común, cómo guardan copias de los datos y cómo siguen adelante cuando uno falla.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/SDX",
+   "paraQue": [],
    "explicacionEn": "Many computers that work as if they were just one. You study how they coordinate without a shared clock, how they keep copies of the data and how they carry on when one of them fails.",
    "faltaEn": null,
    "notaEn": null
@@ -3180,6 +3339,7 @@
    "falta": null,
    "explicacion": "Cómo enviar datos por un canal con ruido y que lleguen bien. Se mide cuánta información hay en un mensaje y se añaden cifras de más que permiten descubrir los errores y corregirlos.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/TCI",
+   "paraQue": [],
    "explicacionEn": "How to send data over a noisy channel and have it arrive correctly. You measure how much information a message contains and add extra digits that make it possible to find errors and correct them.",
    "faltaEn": null,
    "notaEn": null
@@ -3211,6 +3371,7 @@
    "falta": null,
    "explicacion": "Las piezas de un ordenador de sobremesa, una a una: procesador, memoria, placa, tarjeta gráfica y discos. Se compara lo que ofrecen y se piensa en su efecto sobre el medio ambiente.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/APC",
+   "paraQue": [],
    "explicacionEn": "The parts of a desktop computer, one by one: processor, memory, motherboard, graphics card and disks. You compare what they offer and think about their effect on the environment.",
    "faltaEn": null,
    "notaEn": null
@@ -3240,6 +3401,7 @@
    "falta": null,
    "explicacion": "Hablar en inglés en clase y en el trabajo con más seguridad. Se practica la pronunciación, se aprende a seguir una charla tomando notas y se preparan presentaciones sobre informática.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/APSS",
+   "paraQue": [],
    "explicacionEn": "Speaking English in class and at work with more confidence. You practise pronunciation, learn to follow a talk while taking notes and prepare presentations about computing.",
    "faltaEn": null,
    "notaEn": null
@@ -3269,6 +3431,7 @@
    "falta": null,
    "explicacion": "El inglés que hace falta para sacar adelante un proyecto en grupo. Se busca y se resume información, se escribe una propuesta y se defiende en voz alta ante los demás.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/ASDP",
+   "paraQue": [],
    "explicacionEn": "The English needed to carry a group project through. You look for information and summarise it, write a proposal and defend it out loud in front of the others.",
    "faltaEn": null,
    "notaEn": null
@@ -3298,6 +3461,7 @@
    "falta": null,
    "explicacion": "Cómo cambia la informática la sociedad y el planeta. Se habla del trabajo, la privacidad, los residuos y las leyes, y se discuten textos para formarse una opinión propia y razonada.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/ASMI",
+   "paraQue": [],
    "explicacionEn": "How computing changes society and the planet. It covers work, privacy, waste and the law, and texts are discussed so that you can form a reasoned opinion of your own.",
    "faltaEn": null,
    "notaEn": null
@@ -3331,6 +3495,7 @@
    "falta": null,
    "explicacion": "Por qué una foto o una canción ocupan tan poco sin que se note. Se estudian los métodos que reducen un fichero sin perder nada y los que descartan lo que no se percibe, como el formato JPEG.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/CDI",
+   "paraQue": [],
    "explicacionEn": "Why a photo or a song takes up so little space without anyone noticing. You study methods that shrink a file without losing anything and those that discard what we do not perceive, such as the JPEG format.",
    "faltaEn": null,
    "notaEn": null
@@ -3360,6 +3525,7 @@
    "falta": null,
    "explicacion": "Las matemáticas que hay detrás de una curva suave en la pantalla, como la silueta de un coche. Se aprende a definirla con unos pocos puntos, a deformarla a voluntad y a pasar de curvas a superficies.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/DCS",
+   "paraQue": [],
    "explicacionEn": "The mathematics behind a smooth curve on the screen, such as the outline of a car. You learn to define it with a few points, to reshape it at will and to go from curves to surfaces.",
    "faltaEn": null,
    "notaEn": null
@@ -3389,6 +3555,7 @@
    "falta": null,
    "explicacion": "Aprender a enseñar informática, una salida profesional cada vez más buscada. Se ve cómo aprende la gente, cómo se prepara un curso, presencial o en línea, y cómo se evalúa a los alumnos.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/EET",
+   "paraQue": [],
    "explicacionEn": "Learning to teach computing, a career option that is increasingly in demand. You see how people learn, how to prepare a course, face to face or online, and how to assess students.",
    "notaEn": "Its guide advises having taken the first two years.",
    "faltaEn": null
@@ -3422,6 +3589,7 @@
    "falta": null,
    "explicacion": "La física que permite guardar datos en un disco o en una memoria. Se estudian los imanes, la luz y las reglas de lo muy pequeño, y cómo se usan para escribir y leer cada bit.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/FDM",
+   "paraQue": [],
    "explicacionEn": "The physics that makes it possible to store data on a disk or in a memory chip. You study magnets, light and the rules of the very small, and how they are used to write and read each bit.",
    "faltaEn": null,
    "notaEn": null
@@ -3451,6 +3619,7 @@
    "falta": null,
    "explicacion": "Hacer que un personaje o un robot se muevan en la pantalla como lo harían en la realidad. Se aprende la mecánica del movimiento, los choques y las fuerzas, y se convierte en un programa.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/FOMAR",
+   "paraQue": [],
    "explicacionEn": "Making a character or a robot move on the screen as they would in real life. You learn the mechanics of motion, collisions and forces, and turn it into a program.",
    "faltaEn": null,
    "notaEn": null
@@ -3482,6 +3651,7 @@
    "falta": null,
    "explicacion": "Resolver con rapidez problemas de puntos, rectas y polígonos, como saber qué hospital queda más cerca. Son los métodos que usan los mapas, los gráficos y los robots.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/GEOC",
+   "paraQue": [],
    "explicacionEn": "Quickly solving problems with points, lines and polygons, such as finding out which hospital is nearest. These are the methods used by maps, graphics and robots.",
    "faltaEn": null,
    "notaEn": null
@@ -3511,6 +3681,7 @@
    "falta": null,
    "explicacion": "Una primera experiencia de investigación, junto a un grupo de la universidad y con un tutor. Se elige una pregunta, se mira lo que ya se sabe, se hacen pruebas y se escribe lo que se ha encontrado.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/I2R3",
+   "paraQue": [],
    "explicacionEn": "A first taste of research, alongside a university group and with a tutor. You choose a question, look at what is already known, run tests and write up what you have found.",
    "faltaEn": null,
    "notaEn": null
@@ -3540,6 +3711,7 @@
    "falta": null,
    "explicacion": "La versión larga de la iniciación a la investigación. Hay tiempo para plantear una hipótesis, diseñar los experimentos con calma, discutir los resultados con el tutor y contarlos como en un artículo.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/I2R6",
+   "paraQue": [],
    "explicacionEn": "The long version of the introduction to research. There is time to put forward a hypothesis, design the experiments carefully, discuss the results with the tutor and present them as in a paper.",
    "faltaEn": null,
    "notaEn": null
@@ -3571,6 +3743,7 @@
    "falta": "El desarrollo de la carrera profesional y el liderazgo.",
    "explicacion": "El paso de la universidad al trabajo. Se piensa en qué carrera profesional se quiere, qué se espera de quien empieza y cómo se aprende a organizarse, a comunicarse y, con el tiempo, a dirigir a otros.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/LDPE",
+   "paraQue": [],
    "explicacionEn": "The step from university to work. You think about what career you want, what is expected of someone starting out and how to learn to organise yourself, communicate and, in time, lead others.",
    "faltaEn": "Career development and leadership.",
    "notaEn": "The website does not say which semester it is offered in this year."
@@ -3603,6 +3776,7 @@
    "falta": null,
    "explicacion": "Encontrar algo útil dentro de una montaña de datos. Se preparan y se dibujan, se forman grupos, se buscan cosas que suelen ir juntas y se construyen modelos que predicen casos nuevos.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/MD",
+   "paraQue": [],
    "explicacionEn": "Finding something useful inside a mountain of data. You prepare it and plot it, form groups, look for things that tend to go together and build models that predict new cases.",
    "faltaEn": null,
    "notaEn": null
@@ -3632,6 +3806,7 @@
    "falta": null,
    "explicacion": "Una empresa plantea un reto real y un equipo de estudiantes busca la solución. Se inventa el producto, se negocia, se planifica y se construye con la ayuda de alguien de la empresa.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/PAE",
+   "paraQue": [],
    "explicacionEn": "A company sets a real challenge and a team of students looks for the solution. You come up with the product, negotiate it, plan it and build it with help from someone at the company.",
    "faltaEn": null,
    "notaEn": null
@@ -3667,6 +3842,7 @@
    "falta": null,
    "explicacion": "Cómo saber dónde está el brazo de un robot y cómo llevarlo a donde se quiere. También se estudian los robots que se desplazan: cómo perciben lo que tienen alrededor y cómo eligen el camino.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/ROB",
+   "paraQue": [],
    "explicacionEn": "How to know where a robot's arm is and how to take it where you want. You also study robots that move around: how they perceive their surroundings and how they choose their path.",
    "faltaEn": null,
    "notaEn": null
@@ -3699,6 +3875,7 @@
    "falta": null,
    "explicacion": "La historia de los programas que cualquiera puede usar, estudiar y mejorar, y lo que han cambiado en la sociedad. Se aprende a manejar y a cuidar un sistema Linux y a hacer una presentación oral.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/SLDS",
+   "paraQue": [],
    "explicacionEn": "The history of programs that anyone can use, study and improve, and what they have changed in society. You learn to use and look after a Linux system and to give an oral presentation.",
    "faltaEn": null,
    "notaEn": null
@@ -3731,6 +3908,7 @@
    "falta": null,
    "explicacion": "Qué hay dentro de una tarjeta gráfica y por qué ya no sirve solo para jugar. Se ve cómo dibuja una escena y cómo se programa para hacer miles de cálculos a la vez.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/TGA",
+   "paraQue": [],
    "explicacionEn": "What is inside a graphics card and why it is no longer just for playing games. You see how it draws a scene and how it is programmed to do thousands of calculations at once.",
    "faltaEn": null,
    "notaEn": null
@@ -3763,6 +3941,7 @@
    "falta": null,
    "explicacion": "Enseñar a un ordenador a entender lo que hay en una foto o en un vídeo. Se limpia la imagen, se separan los objetos del fondo y se reconocen caras, piezas o señales.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/VC",
+   "paraQue": [],
    "explicacionEn": "Teaching a computer to understand what is in a photo or a video. You clean up the image, separate objects from the background and recognise faces, parts or signs.",
    "faltaEn": null,
    "notaEn": null
@@ -3794,6 +3973,7 @@
    "falta": null,
    "explicacion": "Diseñar y programar videojuegos, primero en dos dimensiones y luego en tres. Se ve cómo se organiza el equipo, qué hace un motor de juego y cómo se mueven los personajes y la cámara.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/VJ",
+   "paraQue": [],
    "explicacionEn": "Designing and programming video games, first in two dimensions and then in three. You see how the team is organised, what a game engine does and how the characters and the camera move.",
    "faltaEn": null,
    "notaEn": null
@@ -3823,6 +4003,7 @@
    "falta": null,
    "explicacion": "Escribir en inglés textos técnicos que se entiendan bien. Se planifica el documento, se hace un borrador, se ordenan los párrafos y se corrige, desde un correo hasta un informe.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/WSE",
+   "paraQue": [],
    "explicacionEn": "Writing technical texts in English that are easy to understand. You plan the document, write a draft, put the paragraphs in order and correct it, from an email to a report.",
    "faltaEn": null,
    "notaEn": null
@@ -3852,6 +4033,7 @@
    "falta": null,
    "explicacion": "El proyecto que cierra la carrera, hecho en solitario y con un tutor. Se elige un tema de la especialidad, se desarrolla durante meses y se defiende ante un tribunal.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/trabajo-de-fin-de-grado",
+   "paraQue": [],
    "explicacionEn": "The project that closes the degree, done individually and with a tutor. You choose a topic from the specialisation, develop it over several months and defend it before a panel.",
    "notaEn": "It is done within the specialisation. To enrol you must have passed all the compulsory subjects, both the common ones and those of the specialisation.",
    "faltaEn": null

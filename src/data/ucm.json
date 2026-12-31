@@ -55,6 +55,7 @@
    "falta": null,
    "explicacion": "Los ladrillos de cualquier ordenador. Se aprende a escribir números y letras con ceros y unos, y a unir puertas lógicas hasta conseguir circuitos que suman, cuentan y recuerdan.",
    "fuente": "https://fichas.fdi.ucm.es/fichas/5?cod=081W&asignatura=44",
+   "paraQue": [],
    "explicacionEn": "The building blocks of any computer. You learn to write numbers and letters with zeros and ones, and to join logic gates until you have circuits that add, count and remember.",
    "faltaEn": null,
    "notaEn": null
@@ -86,6 +87,7 @@
    "falta": "El lenguaje C++ y los ficheros de texto: la nuestra usa C.",
    "explicacion": "Los primeros pasos para programar, sin experiencia previa. Se aprende a guardar datos, a tomar decisiones, a repetir tareas y a dividir un programa en trozos pequeños que se entienden solos.",
    "fuente": "https://fichas.fdi.ucm.es/fichas/3?cod=081W&asignatura=42",
+   "paraQue": [],
    "explicacionEn": "First steps in programming, with no previous experience. You learn to store data, make decisions, repeat tasks and divide a program into small pieces that are easy to understand on their own.",
    "faltaEn": "The C++ language and text files: ours uses C.",
    "notaEn": null
@@ -112,13 +114,22 @@
    "nota": null,
    "nuestras": [
     "grafos",
-    "algebra",
-    "estadistica"
+    "algebra"
    ],
    "cobertura": "parte",
    "falta": "Las relaciones de equivalencia y de orden, la divisibilidad y el principio de inclusión y exclusión.",
    "explicacion": "Las matemáticas de lo que se puede contar de uno en uno. Se demuestra que algo se cumple siempre, se cuentan combinaciones y se dibujan relaciones con puntos y líneas.",
    "fuente": "https://fichas.fdi.ucm.es/fichas/4?cod=081W&asignatura=40",
+   "paraQue": [
+    {
+     "es": "las técnicas de contar, los grafos y los árboles",
+     "en": "counting techniques, graphs and trees"
+    },
+    {
+     "es": "la demostración por inducción, en el tema 1",
+     "en": "proof by induction, in topic 1"
+    }
+   ],
    "explicacionEn": "The mathematics of things that can be counted one by one. You prove that something always holds, count combinations and draw relationships with points and lines.",
    "faltaEn": "Equivalence and order relations, divisibility and the inclusion-exclusion principle.",
    "notaEn": null
@@ -150,6 +161,7 @@
    "falta": null,
    "explicacion": "Resolver muchas ecuaciones a la vez y entender qué dibujan. Se trabaja con matrices y vectores, que después sirven para los gráficos, los datos y la inteligencia artificial.",
    "fuente": "https://fichas.fdi.ucm.es/fichas/2?cod=081W&asignatura=38",
+   "paraQue": [],
    "explicacionEn": "Solving many equations at once and understanding what they draw. You work with matrices and vectors, which are later useful for graphics, data and artificial intelligence.",
    "faltaEn": null,
    "notaEn": null
@@ -181,6 +193,7 @@
    "falta": "Las series de funciones, las funciones de varias variables y la interpolación.",
    "explicacion": "El estudio de cómo cambian las cosas y de cómo se acumulan. Se usan límites, derivadas e integrales para dibujar funciones, encontrar el mejor valor posible y calcular áreas y volúmenes.",
    "fuente": "https://fichas.fdi.ucm.es/fichas/1?cod=081W&asignatura=37",
+   "paraQue": [],
    "explicacionEn": "The study of how things change and how they accumulate. You use limits, derivatives and integrals to draw functions, find the best possible value and calculate areas and volumes.",
    "faltaEn": "Series of functions, functions of several variables and interpolation.",
    "notaEn": null
@@ -216,6 +229,7 @@
    "falta": "El ensamblador de RISC-V, el procesador segmentado, las excepciones y la línea de comandos.",
    "explicacion": "De los circuitos al procesador completo. Se escribe en el lenguaje de la propia máquina, se diseña un procesador sencillo y se ve cómo acelerarlo para que empiece una orden antes de acabar la anterior.",
    "fuente": "https://fichas.fdi.ucm.es/fichas/6?cod=081W&asignatura=45",
+   "paraQue": [],
    "explicacionEn": "From circuits to a complete processor. You write in the machine's own language, design a simple processor and see how to speed it up so that it starts one instruction before finishing the last.",
    "faltaEn": "RISC-V assembly language, the pipelined processor, exceptions and the command line.",
    "notaEn": null
@@ -247,13 +261,13 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "fundamentos-programacion",
     "fundamentos-programacion-2"
    ],
    "cobertura": "parte",
    "falta": "El lenguaje C++, los repositorios Git y las técnicas de ventana deslizante, partición y acumulados.",
    "explicacion": "Pasar de programas que funcionan a programas que además son rápidos. Se compara lo que tardan varias soluciones, se practica la recursión, se ordenan datos y se reparte el código en módulos.",
    "fuente": "https://fichas.fdi.ucm.es/fichas/7?cod=081W&asignatura=43",
+   "paraQue": [],
    "explicacionEn": "Going from programs that work to programs that are also fast. You compare how long several solutions take, practise recursion, sort data and split the code into modules.",
    "faltaEn": "The C++ language, Git repositories and the sliding window, partition and running total techniques.",
    "notaEn": null
@@ -289,6 +303,7 @@
    "falta": "La especificación de programas con lógica.",
    "explicacion": "Las reglas para razonar bien, escritas con símbolos. Se traducen frases a fórmulas, se comprueba si una conclusión se deduce de lo anterior y se usa todo ello para decir con exactitud qué debe hacer un programa.",
    "fuente": "https://fichas.fdi.ucm.es/fichas/8?cod=081W&asignatura=41",
+   "paraQue": [],
    "explicacionEn": "The rules of sound reasoning, written with symbols. You translate sentences into formulas, check whether a conclusion follows from what came before and use it all to say exactly what a program must do.",
    "faltaEn": "Specifying programs with logic.",
    "notaEn": null
@@ -324,6 +339,7 @@
    "falta": "Los detalles de diseño de las puertas: márgenes de ruido, inversores NMOS, puertas de transmisión y cálculo de los retardos.",
    "explicacion": "Qué pasa dentro de un chip cuando un cero se convierte en uno. Se analizan circuitos sencillos, se estudia el transistor y se ve por qué cada cambio gasta energía y tarda un poco.",
    "fuente": "https://fichas.fdi.ucm.es/fichas/9?cod=081W&asignatura=39",
+   "paraQue": [],
    "explicacionEn": "What happens inside a chip when a zero turns into a one. You analyse simple circuits, study the transistor and see why each change uses energy and takes a little time.",
    "faltaEn": "The design details of gates: noise margins, NMOS inverters, transmission gates and calculating delays.",
    "notaEn": null
@@ -355,6 +371,7 @@
    "falta": null,
    "explicacion": "Lo que rodea al procesador y decide si un ordenador va rápido. Se ve cómo se comunica con los aparatos, cómo la memoria guarda cerca lo que más se usa y cómo se ejecutan varias órdenes a la vez.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "What surrounds the processor and decides whether a computer is fast. You see how it communicates with devices, how memory keeps what is used most close at hand and how several instructions run at once.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -382,13 +399,23 @@
    "bloques": [],
    "nota": "El plan nuevo aún no publica su guía: la explicación se basa en la de una asignatura igual o parecida del plan anterior.",
    "nuestras": [
-    "bases-datos",
-    "diseno-bases-datos"
+    "diseno-bases-datos",
+    "bases-datos"
    ],
    "cobertura": "completa",
    "falta": null,
    "explicacion": "Guardar información de forma que no se pierda ni se contradiga. Se dibuja qué datos hacen falta, se convierten en tablas y se aprende SQL, el lenguaje para consultarlas y cambiarlas.",
    "fuente": null,
+   "paraQue": [
+    {
+     "es": "el diseño, del diagrama a las tablas",
+     "en": "design, from the diagram to the tables"
+    },
+    {
+     "es": "las consultas y la programación en SQL",
+     "en": "queries and programming in SQL"
+    }
+   ],
    "explicacionEn": "Storing information so that it is neither lost nor contradictory. You draw up which data is needed, turn it into tables and learn SQL, the language for querying and changing them.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -418,6 +445,7 @@
    "falta": null,
    "explicacion": "Por qué unas aplicaciones se usan sin pensar y otras desesperan. Se estudian los principios de un buen diseño, para que cualquiera pueda usarlo, también las personas con discapacidad.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Why some applications can be used without thinking and others drive you mad. You study the principles of good design, so that anyone can use it, including people with disabilities.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -453,6 +481,7 @@
    "falta": "Los árboles y los diccionarios por dentro.",
    "explicacion": "Las formas de organizar datos en la memoria: pilas, colas, listas, árboles y diccionarios. Se programan, se comparan y se aprende a elegir la que mejor va para cada problema.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "The ways of organising data in memory: stacks, queues, lists, trees and dictionaries. You program them, compare them and learn to choose the best one for each problem.",
    "faltaEn": "The inner workings of trees and dictionaries.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
@@ -487,6 +516,16 @@
    "falta": "Las ventanas y la programación con hilos.",
    "explicacion": "Programar con objetos: piezas que reúnen unos datos y lo que se puede hacer con ellos. Se construyen aplicaciones con ventanas y se aplican soluciones de diseño que ya han demostrado que funcionan.",
    "fuente": null,
+   "paraQue": [
+    {
+     "es": "los objetos en Java",
+     "en": "objects in Java"
+    },
+    {
+     "es": "los patrones de diseño",
+     "en": "design patterns"
+    }
+   ],
    "explicacionEn": "Programming with objects: parts that bring together some data and what can be done with it. You build applications with windows and apply design solutions that have already proved themselves.",
    "faltaEn": "Windows and programming with threads.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
@@ -524,6 +563,7 @@
    "falta": null,
    "explicacion": "Crear una aplicación web completa. Se construye la página que ve el usuario, el programa que responde desde el servidor y la conexión con la base de datos donde se guarda todo.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Creating a complete web application. You build the page the user sees, the program that responds from the server and the connection to the database where everything is stored.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -559,6 +599,7 @@
    "falta": null,
    "explicacion": "Entender un montón de datos y saber cuánto fiarse de ellos. Se resumen, se buscan relaciones, se mide lo probable y se decide si una idea se sostiene con lo observado.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Understanding a mass of data and knowing how far to trust it. You summarise it, look for relationships, measure what is likely and decide whether an idea stands up to what has been observed.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -594,6 +635,7 @@
    "falta": null,
    "explicacion": "Lo que hay entre los programas y la máquina, como Linux o Windows. Se ve cómo reparte el procesador y la memoria, cómo organiza los ficheros y cómo darle órdenes escritas.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "What lies between programs and the machine, such as Linux or Windows. You see how it shares out the processor and memory, how it organises files and how to give it written commands.",
    "notaEn": "The official graph advises taking it at the same time as Programación concurrente, and vice versa. The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -629,6 +671,7 @@
    "falta": "Los árboles de búsqueda, los montículos, las particiones y el análisis amortizado.",
    "explicacion": "Métodos rápidos para problemas con muchos datos, como encontrar el camino más corto. Se estudian estructuras que siempre tienen a mano el dato más urgente y se aprende cuándo basta con elegir lo mejor en cada paso.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Fast methods for problems with a lot of data, such as finding the shortest route. You study structures that always have the most urgent item to hand and learn when it is enough to choose the best at each step.",
    "faltaEn": "Search trees, heaps, partitions and amortised analysis.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
@@ -664,6 +707,7 @@
    "falta": null,
    "explicacion": "Programas que hacen varias cosas a la vez y tienen que ponerse de acuerdo. Se aprende a evitar que dos partes cambien el mismo dato o que se queden esperándose para siempre.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Programs that do several things at once and have to reach agreement. You learn to stop two parts changing the same piece of data or waiting for each other for ever.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -698,6 +742,16 @@
    "falta": "La programación dinámica, la ramificación y poda, y los algoritmos probabilistas.",
    "explicacion": "Problemas en los que probar todo tardaría siglos. Se aprende a guardar resultados ya calculados, a descartar caminos que no llevan a nada y a aceptar una buena solución cuando la mejor es inalcanzable.",
    "fuente": null,
+   "paraQue": [
+    {
+     "es": "los problemas que nadie sabe resolver deprisa, en los temas 10 y 11",
+     "en": "problems nobody knows how to solve quickly, in topics 10 and 11"
+    },
+    {
+     "es": "los árboles de juego, en los temas 7 y 8",
+     "en": "game trees, in topics 7 and 8"
+    }
+   ],
    "explicacionEn": "Problems in which trying everything would take centuries. You learn to store results already worked out, to discard paths that lead nowhere and to accept a good solution when the best is out of reach.",
    "faltaEn": "Dynamic programming, branch and bound, and probabilistic algorithms.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
@@ -725,13 +779,13 @@
    "bloques": [],
    "nota": "El plan nuevo aún no publica su guía: la explicación se basa en la de una asignatura igual o parecida del plan anterior.",
    "nuestras": [
-    "ingenieria-software",
     "diseno-software"
    ],
    "cobertura": "parte",
    "falta": "Las pruebas y el mantenimiento con detalle.",
    "explicacion": "Planear un programa grande antes de escribirlo, como quien dibuja los planos de una casa. Se representan sus partes con diagramas y se usan soluciones conocidas para que después sea fácil cambiarlo.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Planning a large program before writing it, like someone drawing up the plans of a house. You represent its parts with diagrams and use well-known solutions so that it is easy to change later.",
    "faltaEn": "Testing and maintenance in detail.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
@@ -765,6 +819,7 @@
    "falta": "La transmisión de las señales con detalle y las redes locales virtuales (VLAN).",
    "explicacion": "El viaje de los datos desde un ordenador hasta otro. Se empieza por los cables y las ondas, se sigue con las redes de una casa o una oficina y se llega a las reglas que hacen funcionar Internet.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "The journey of data from one computer to another. You start with cables and waves, continue with the networks of a home or office and arrive at the rules that make the Internet work.",
    "faltaEn": "Signal transmission in detail and virtual local area networks (VLANs).",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
@@ -800,6 +855,7 @@
    "falta": "La regresión lineal y la logística, la limpieza de los datos y el diseño de un sistema completo.",
    "explicacion": "Enseñar a un programa con ejemplos en vez de con reglas. Se preparan los datos, se entrenan modelos que predicen o clasifican, entre ellos las redes neuronales, y se mide si aciertan con casos nuevos.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Teaching a program with examples rather than rules. You prepare the data, train models that predict or classify, neural networks among them, and measure whether they get new cases right.",
    "faltaEn": "Linear and logistic regression, data cleaning and designing a complete system.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
@@ -835,6 +891,7 @@
    "falta": "La visión artificial, la robótica, los grupos de agentes y el trabajo con el lenguaje de las personas.",
    "explicacion": "Hacer que un programa razone y busque soluciones por su cuenta. Se exploran caminos posibles, se guarda lo que sabe un experto en forma de reglas y se trabaja con el lenguaje de las personas.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Making a program reason and look for solutions on its own. You explore possible paths, store what an expert knows as rules and work with human language.",
    "faltaEn": "Computer vision, robotics, groups of agents and working with human language.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
@@ -866,6 +923,7 @@
    "falta": null,
    "explicacion": "Cómo consiguen los ordenadores actuales hacer tantas cosas a la vez. Se estudian los procesadores con varios núcleos, las tarjetas gráficas y los grupos de máquinas que trabajan juntas.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "How today's computers manage to do so many things at once. You study processors with several cores, graphics cards and groups of machines that work together.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -901,6 +959,7 @@
    "falta": "La planificación con detalle, los riesgos y el seguimiento del proyecto.",
    "explicacion": "Dirigir la creación de un programa para que llegue a tiempo y sin gastar de más. Se calcula el esfuerzo, se reparten las tareas y se corrige el rumbo cuando algo se tuerce.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Managing the creation of a program so that it arrives on time and without overspending. You estimate the effort, share out the tasks and correct course when something goes wrong.",
    "faltaEn": "Detailed planning, risks and project monitoring.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based only on its name."
@@ -933,6 +992,7 @@
    "falta": null,
    "explicacion": "Cómo se describe un lenguaje con tanta exactitud que una máquina pueda reconocerlo. Se estudian modelos de máquinas cada vez más potentes, hasta llegar al límite de lo que se puede calcular.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "How to describe a language so exactly that a machine can recognise it. You study increasingly powerful models of machines, up to the limit of what can be computed.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -970,6 +1030,7 @@
    "falta": "La seguridad de cada equipo, la gestión de incidentes y la legislación.",
    "explicacion": "Proteger ordenadores y redes de quien quiere entrar sin permiso. Se conocen los ataques más frecuentes, se cifran las comunicaciones, se ponen barreras y se prepara la respuesta por si algo falla.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Protecting computers and networks from those who want to get in without permission. You get to know the most common attacks, encrypt communications, set up barriers and prepare the response in case something fails.",
    "faltaEn": "The security of each machine, incident management and legislation.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
@@ -1002,6 +1063,16 @@
    "falta": "El análisis financiero de un proyecto con detalle.",
    "explicacion": "Saber si un proyecto de empresa sale a cuenta. Se calcula lo que cuesta y lo que puede ingresar, se leen las cuentas y se compara con otras formas de usar el mismo dinero.",
    "fuente": null,
+   "paraQue": [
+    {
+     "es": "las cuentas y el análisis de inversiones, en los temas 6 a 8",
+     "en": "accounts and investment analysis, in topics 6 to 8"
+    },
+    {
+     "es": "los costes y la previsión de ingresos, en los temas 12 a 14",
+     "en": "costs and revenue forecasting, in topics 12 to 14"
+    }
+   ],
    "explicacionEn": "Knowing whether a business project pays off. You work out what it costs and what it can bring in, read the accounts and compare it with other ways of using the same money.",
    "faltaEn": "The financial analysis of a project in detail.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based only on its name."
@@ -1033,6 +1104,7 @@
    "falta": null,
    "explicacion": "Programar combinando funciones, como en matemáticas, sin ir cambiando datos por el camino. Los programas salen cortos y con menos errores, y se aprende otra manera de pensar los problemas.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Programming by combining functions, as in mathematics, without changing data along the way. The programs turn out short and with fewer errors, and you learn another way of thinking about problems.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -1066,6 +1138,7 @@
    "falta": "Los protocolos OSPF y BGP y la programación con los servicios del sistema operativo.",
    "explicacion": "Un paso más en sistemas operativos y redes. Se ajusta la conexión de varias máquinas, se estudia cómo encuentra su camino un mensaje por Internet y se escriben programas que piden servicios al sistema.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "A step further in operating systems and networks. You configure the connection between several machines, study how a message finds its way across the Internet and write programs that ask the system for services.",
    "faltaEn": "The OSPF and BGP protocols and programming with operating system services.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
@@ -1102,6 +1175,7 @@
    "falta": null,
    "explicacion": "Lo que la ley permite y lo que conviene preguntarse aunque lo permita. Se debate sobre la privacidad, los derechos de autor, los delitos informáticos y la responsabilidad de quien crea tecnología.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "What the law allows and what is worth asking yourself even if it does. You debate privacy, copyright, computer crime and the responsibility of those who create technology.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -1137,6 +1211,7 @@
    "falta": null,
    "explicacion": "Crear un programa que entiende otros programas. Se separa el texto en palabras, se comprueba que las frases están bien construidas y se traducen a órdenes que la máquina puede ejecutar.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Creating a program that understands other programs. You separate the text into words, check that the sentences are properly built and translate them into instructions the machine can run.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -1169,6 +1244,7 @@
    "falta": null,
    "explicacion": "Dividir un cálculo muy grande entre muchos procesadores para terminarlo antes. Se decide qué partes se pueden hacer a la vez, se coordinan y se mide cuánto tiempo se ha ganado.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Dividing a very large calculation among many processors to finish it sooner. You decide which parts can be done at the same time, coordinate them and measure how much time has been gained.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based only on its name.",
    "faltaEn": null
@@ -1198,6 +1274,7 @@
    "falta": null,
    "explicacion": "El gran proyecto final, con la ayuda de un tutor. Se elige un tema, se trabaja en él durante todo el último curso y se presenta explicando qué se ha hecho y por qué.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "The big final project, with the help of a tutor. You choose a topic, work on it throughout the last year and present it, explaining what you have done and why.",
    "notaEn": "To enrol you must have passed 60% of the credits and all the basic subjects. It takes up both semesters of the fourth year.",
    "faltaEn": null
@@ -1230,6 +1307,16 @@
    "falta": "La configuración avanzada del gestor y los modelos alternativos con detalle.",
    "explicacion": "Qué hace una base de datos por dentro cuando se le pide algo. Se mejora el diseño de las tablas, se ve cómo decide la forma más rápida de responder y se prueban modelos distintos de las tablas.",
    "fuente": null,
+   "paraQue": [
+    {
+     "es": "las formas normales, los índices y cómo se ejecuta una consulta",
+     "en": "normal forms, indexes and how a query is executed"
+    },
+    {
+     "es": "una primera idea de las bases de datos sin tablas, en el tema 19",
+     "en": "a first idea of databases without tables, in topic 19"
+    }
+   ],
    "explicacionEn": "What a database does internally when you ask it for something. You improve the design of the tables, see how it decides the fastest way to answer and try models other than tables.",
    "faltaEn": "Advanced configuration of the database system and alternative models in detail.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
@@ -1259,6 +1346,7 @@
    "falta": null,
    "explicacion": "Las matemáticas que no caben en primero. Se descompone una onda en otras más simples, se resuelven ecuaciones que describen cambios y se trabaja con las estructuras que usan los códigos y el cifrado.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "The mathematics that does not fit into first year. You break a wave down into simpler ones, solve equations that describe change and work with the structures used by codes and encryption.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -1288,6 +1376,7 @@
    "falta": null,
    "explicacion": "Estudiar quién se relaciona con quién en una red social y qué se puede aprender de ello. Se dibujan las conexiones, se buscan grupos y se encuentra a las personas que más influyen.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Studying who is connected to whom in a social network and what can be learnt from it. You draw the connections, look for groups and find the people with the most influence.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based only on its name.",
    "faltaEn": null
@@ -1317,6 +1406,7 @@
    "falta": null,
    "explicacion": "Abrir Linux y Android para ver cómo están hechos. Se modifica el núcleo del sistema, se escriben programas que controlan aparatos conectados y se estudia cómo se organiza un teléfono por dentro.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Opening up Linux and Android to see how they are made. You modify the core of the system, write programs that control connected devices and study how a phone is organised on the inside.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -1346,6 +1436,7 @@
    "falta": null,
    "explicacion": "Programar ordenadores cuánticos, reales o simulados. Se aprende la base matemática, se construyen circuitos con herramientas actuales y se prueban los algoritmos que los han hecho famosos.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Programming quantum computers, real or simulated. You learn the mathematical basis, build circuits with current tools and try out the algorithms that have made them famous.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -1377,6 +1468,7 @@
    "falta": "Casi todo: el proceso de auditoría y las normas internacionales. La nuestra sirve para el análisis de riesgos.",
    "explicacion": "Revisar si una empresa cuida bien su información. Se aprende a hacer una auditoría paso a paso, a medir los riesgos y a comprobar que se cumplen las normas internacionales de seguridad.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Checking whether a company takes good care of its information. You learn to carry out an audit step by step, to measure risks and to check that international security standards are met.",
    "faltaEn": "Almost everything: the audit process and the international standards. Ours is useful for risk analysis.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
@@ -1408,6 +1500,7 @@
    "falta": "Casi todo: las consultas, el diseño, los índices y el reparto entre varias máquinas. La nuestra da una primera idea de estas bases de datos.",
    "explicacion": "Bases de datos que no guardan la información en tablas, pensadas para cantidades enormes. Se aprende a diseñarlas y consultarlas, y a repartirlas y copiarlas entre varias máquinas.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Databases that do not store information in tables, designed for enormous amounts of data. You learn to design and query them, and to split and copy them across several machines.",
    "faltaEn": "Almost everything: queries, design, indexes and sharing the data among several machines. Ours gives a first idea of these databases.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
@@ -1437,6 +1530,7 @@
    "falta": null,
    "explicacion": "La informática al servicio de la biología. Se comparan cadenas de ADN para saber en qué se parecen, se reconstruye un genoma a partir de trozos y se dibuja el árbol familiar de las especies.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Computing at the service of biology. You compare strands of DNA to find out how alike they are, reconstruct a genome from fragments and draw the family tree of species.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -1466,6 +1560,7 @@
    "falta": null,
    "explicacion": "Usar ordenadores alquilados por Internet para tratar datos que no caben en uno solo. Se diseña la solución, se procesan los datos por lotes o según llegan y se controla lo que cuesta.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Using computers rented over the Internet to handle data that does not fit on a single one. You design the solution, process the data in batches or as it arrives and keep track of the cost.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -1497,6 +1592,7 @@
    "falta": "Las demostraciones de complejidad y los esquemas de aproximación con detalle.",
    "explicacion": "Por qué algunos problemas se resisten a cualquier ordenador. Se clasifican según su dificultad y se buscan métodos que den una respuesta casi perfecta en un tiempo razonable.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Why some problems resist any computer. They are classified according to their difficulty and you look for methods that give an almost perfect answer in a reasonable time.",
    "faltaEn": "Complexity proofs and approximation schemes in detail.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based only on its name."
@@ -1526,6 +1622,7 @@
    "falta": null,
    "explicacion": "La teoría de los ordenadores que funcionan con partículas en lugar de con interruptores. Se estudia qué es un bit cuántico, cómo se opera con él y qué problemas se resolverían mucho más rápido.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "The theory of computers that work with particles instead of switches. You study what a quantum bit is, how to operate on it and which problems would be solved much faster.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based only on its name.",
    "faltaEn": null
@@ -1551,13 +1648,13 @@
    "bloques": [],
    "nota": "El plan nuevo aún no publica su guía: la explicación se basa en la de una asignatura igual o parecida del plan anterior.",
    "nuestras": [
-    "creacion-empresas",
-    "organizaciones"
+    "creacion-empresas"
    ],
    "cobertura": "parte",
    "falta": "El análisis financiero del balance con detalle.",
    "explicacion": "Montar una empresa, de la idea a los papeles. Se elige el tipo de sociedad, se escribe el plan de negocio con sus clientes y sus cuentas, y se comprueba si es viable.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Setting up a company, from the idea to the paperwork. You choose the type of company, write the business plan with its customers and accounts, and check whether it is viable.",
    "faltaEn": "Financial analysis of the balance sheet in detail.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
@@ -1583,13 +1680,13 @@
    "bloques": [],
    "nota": "El plan nuevo aún no publica su guía: la explicación se basa en la de una asignatura igual o parecida del plan anterior.",
    "nuestras": [
-    "seguridad-redes",
-    "redes-computadores"
+    "seguridad-redes"
    ],
    "cobertura": "parte",
    "falta": "Los cuerpos finitos, los códigos correctores y los ataques a los cifrados.",
    "explicacion": "Dos formas de cuidar un mensaje: que nadie más lo lea y que llegue bien aunque haya ruido. Se estudian las matemáticas de los cifrados y las de los códigos que corrigen errores.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Two ways of looking after a message: making sure nobody else reads it and that it arrives intact despite noise. You study the mathematics of ciphers and of error-correcting codes.",
    "faltaEn": "Finite fields, error-correcting codes and attacks on ciphers.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
@@ -1619,6 +1716,7 @@
    "falta": null,
    "explicacion": "Hacer juegos que se abren en el navegador, sin instalar nada. Se programan los dibujos que se mueven, los sonidos, los choques y las partidas en red, y se publica el resultado.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Making games that open in the browser, with nothing to install. You program moving drawings, sounds, collisions and online play, and publish the result.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -1648,6 +1746,7 @@
    "falta": null,
    "explicacion": "Cómo cambia una empresa cuando se apoya en la tecnología. Se convierten los datos en paneles que ayudan a decidir y se estudia qué negocios nuevos hacen posibles las tecnologías recientes.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "How a company changes when it relies on technology. You turn data into dashboards that help with decisions and study which new businesses recent technologies make possible.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -1677,6 +1776,7 @@
    "falta": null,
    "explicacion": "Describir un circuito con un lenguaje y dejar que un programa lo construya. Se diseñan sistemas digitales, se cargan en un chip que se puede reconfigurar y se prueban en una placa de verdad.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Describing a circuit with a language and letting a program build it. You design digital systems, load them onto a reconfigurable chip and test them on a real board.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -1706,6 +1806,7 @@
    "falta": null,
    "explicacion": "Diseñar tecnología contando con la gente desde el primer día. Se estudia a los usuarios, se hacen prototipos, se prueban con ellos y se cuida que nadie quede excluido por su edad o sus capacidades.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Designing technology with people involved from day one. You study users, make prototypes, test them with those users and make sure nobody is excluded because of their age or abilities.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -1735,6 +1836,7 @@
    "falta": null,
    "explicacion": "Medir si un sistema informático rinde como debería. Se comparan equipos de forma justa, se busca qué parte frena al resto y se calcula cómo respondería con más trabajo.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Measuring whether a computer system performs as it should. You compare machines fairly, look for the part that is slowing down the rest and work out how it would cope with more work.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -1764,6 +1866,7 @@
    "falta": null,
    "explicacion": "Conseguir datos de la web y sacarles partido con el lenguaje Python. Se leen distintos formatos, se recogen datos de páginas y servicios, se guardan y se ofrecen en una aplicación propia.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Getting data from the web and making the most of it with the Python language. You read different formats, collect data from pages and services, store it and offer it in an application of your own.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -1793,6 +1896,7 @@
    "falta": null,
    "explicacion": "Estudiar los juegos de azar con ayuda del ordenador, sobre todo el póquer. Se programan herramientas que calculan probabilidades y simulan miles de partidas para comparar estrategias.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Studying games of chance with the help of the computer, poker above all. You program tools that calculate probabilities and simulate thousands of games to compare strategies.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -1822,6 +1926,7 @@
    "falta": null,
    "explicacion": "Crear escenas en tres dimensiones con el ordenador. Se colocan los objetos, la luz y la cámara, y se calcula cómo se vería todo desde cada punto para mostrarlo en la pantalla.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Creating three-dimensional scenes with the computer. You place the objects, the light and the camera, and calculate how everything would look from each point in order to show it on the screen.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based only on its name.",
    "faltaEn": null
@@ -1851,6 +1956,7 @@
    "falta": null,
    "explicacion": "Hacer música programando. Se ve cómo se guarda el sonido en números, se crean instrumentos y efectos, y se aprende lo básico para componer y mezclar una pieza propia.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Making music by programming. You see how sound is stored as numbers, create instruments and effects, and learn the basics needed to compose and mix a piece of your own.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -1882,6 +1988,7 @@
    "falta": "La aplicación a los videojuegos: el movimiento de los personajes y las máquinas de estados.",
    "explicacion": "Conseguir que los personajes de un videojuego parezcan listos. Se programa cómo encuentran el camino y toman decisiones, y se usan reglas y casos anteriores para que un programa dé consejos.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Making the characters in a video game seem clever. You program how they find their way and make decisions, and use rules and previous cases so that a program can give advice.",
    "faltaEn": "Its application to video games: character movement and state machines.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
@@ -1911,6 +2018,7 @@
    "falta": null,
    "explicacion": "Desarrollar en grupo una aplicación web de tamaño real con Java. Se organiza en partes separadas, se recuerda a cada usuario que entra y se protege de los ataques más comunes.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Developing a real-sized web application in Java as a group. You organise it into separate parts, remember each user who signs in and protect it from the most common attacks.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -1942,6 +2050,7 @@
    "falta": "La teoría del control y su aplicación a máquinas reales.",
    "explicacion": "Usar inteligencia artificial para manejar máquinas, como un termostato o un robot. Se combinan reglas de experto, redes neuronales y métodos inspirados en la evolución.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Using artificial intelligence to operate machines, such as a thermostat or a robot. You combine expert rules, neural networks and methods inspired by evolution.",
    "faltaEn": "Control theory and its application to real machines.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
@@ -1971,6 +2080,7 @@
    "falta": null,
    "explicacion": "Registros compartidos que nadie puede cambiar a escondidas, como los de las criptomonedas. Se ve cómo funcionan y se programan contratos que se cumplen solos, con cuidado de no dejar fallos.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Shared records that nobody can change in secret, like those of cryptocurrencies. You see how they work and program contracts that carry themselves out, taking care not to leave flaws.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -2000,6 +2110,7 @@
    "falta": null,
    "explicacion": "Encontrar la mejor decisión con matemáticas cuando hay límites de tiempo, dinero o material. Se escribe el problema con ecuaciones y se usan métodos y programas que dan con la solución óptima.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Finding the best decision with mathematics when time, money or materials are limited. You write the problem as equations and use methods and programs that arrive at the optimal solution.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -2029,6 +2140,7 @@
    "falta": null,
    "explicacion": "Juegos que sirven para algo más que divertirse, como enseñar o entrenar. Se analizan ejemplos, se diseña uno propio, se construye una primera versión y se mide si cumple su objetivo.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Games that are for more than having fun, such as teaching or training. You analyse examples, design one of your own, build a first version and measure whether it meets its goal.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -2058,6 +2170,7 @@
    "falta": null,
    "explicacion": "Descubrir lo que esconden cantidades enormes de datos. Se reúnen de sitios distintos en un almacén común, se preparan y se buscan patrones que ayuden a una empresa a decidir.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Discovering what enormous amounts of data are hiding. You bring data together from different places in a common store, prepare it and look for patterns that help a company decide.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -2087,6 +2200,7 @@
    "falta": null,
    "explicacion": "Dar sentidos a una máquina, sobre todo la vista. Se parte de lo que capta una cámara o un sensor y se busca que el programa reconozca objetos y entienda lo que tiene delante.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Giving a machine senses, above all sight. You start from what a camera or a sensor picks up and aim for the program to recognise objects and understand what is in front of it.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based only on its name.",
    "faltaEn": null
@@ -2116,6 +2230,7 @@
    "falta": null,
    "explicacion": "Lo que hay detrás de un traductor o de un asistente que conversa. Se estudia cómo entiende y escribe textos un programa, desde las reglas de la lengua hasta los grandes modelos actuales.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "What is behind a translator or an assistant that holds a conversation. You study how a program understands and writes text, from the rules of language to today's large models.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -2145,6 +2260,7 @@
    "falta": null,
    "explicacion": "Resolver problemas de programación contrarreloj, como en los concursos. Se aprende a reconocer de qué tipo es cada uno, a elegir la técnica adecuada y a escribir código rápido y sin fallos.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Solving programming problems against the clock, as in competitions. You learn to recognise what type each one is, choose the right technique and write fast code without mistakes.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -2174,6 +2290,7 @@
    "falta": null,
    "explicacion": "Decir qué condiciones debe cumplir la solución y dejar que el ordenador la busque. Sirve para hacer horarios, planificar entregas o resolver un sudoku, y se aprende a plantearlo para que no tarde demasiado.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Stating what conditions the solution must meet and letting the computer look for it. It is useful for timetables, planning deliveries or solving a sudoku, and you learn to set it out so that it does not take too long.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -2203,6 +2320,7 @@
    "falta": null,
    "explicacion": "Crear aplicaciones para el teléfono. Se programa para Android y también con tecnologías web, y se tienen en cuenta la pantalla pequeña, la batería y los sensores del aparato.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Creating applications for phones. You program for Android and also with web technologies, and take into account the small screen, the battery and the device's sensors.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -2232,6 +2350,7 @@
    "falta": null,
    "explicacion": "Resolver problemas imitando la evolución. Se parte de muchas soluciones al azar, se quedan las mejores, se mezclan entre ellas y se repite hasta conseguir una muy buena.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Solving problems by imitating evolution. You start with many random solutions, keep the best, mix them together and repeat until you get a very good one.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -2261,6 +2380,7 @@
    "falta": null,
    "explicacion": "Entender y programar robots. Se calcula cómo debe moverse un brazo industrial para llegar a un punto, y cómo un robot con ruedas se orienta y esquiva obstáculos sin ayuda.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Understanding and programming robots. You work out how an industrial arm must move to reach a point, and how a wheeled robot finds its bearings and avoids obstacles unaided.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -2292,6 +2412,7 @@
    "falta": "Casi todo: los grupos de agentes, cómo se comunican y las plataformas para programarlos. La nuestra sirve para las técnicas básicas y los tipos de agente.",
    "explicacion": "Programas que trabajan por su cuenta y colaboran entre ellos. Se diseña qué sabe y qué quiere cada uno, cómo se hablan y cómo consiguen juntos lo que uno solo no podría.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Programs that work on their own and collaborate with each other. You design what each one knows and wants, how they talk and how together they achieve what one alone could not.",
    "faltaEn": "Almost everything: groups of agents, how they communicate and the platforms for programming them. Ours is useful for the basic techniques and the types of agent.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
@@ -2321,6 +2442,7 @@
    "falta": null,
    "explicacion": "Buscar los fallos de un programa antes de que los encuentre el usuario. Se escriben pruebas que se repiten solas y se mide qué parte del código han comprobado de verdad.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "Looking for a program's faults before the user finds them. You write tests that repeat automatically and measure how much of the code they have really checked.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
    "faltaEn": null
@@ -2350,6 +2472,7 @@
    "falta": null,
    "explicacion": "Un tiempo de trabajo real en una empresa o institución. Se aplica lo aprendido en la carrera, se conoce el oficio desde dentro y se cuenta con una persona que guía al estudiante.",
    "fuente": null,
+   "paraQue": [],
    "explicacionEn": "A period of real work in a company or institution. You apply what you have learnt in the degree, get to know the profession from the inside and have someone to guide you.",
    "notaEn": "6 credits at most.",
    "faltaEn": null

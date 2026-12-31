@@ -48,6 +48,16 @@
    "falta": "Las funciones de varias variables, las integrales múltiples y las funciones complejas.",
    "explicacion": "Funciones, límites, derivadas e integrales, y sumas de infinitos números. Después da el salto a las funciones que dependen de varias variables a la vez y presenta los números complejos.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004101.pdf",
+   "paraQue": [
+    {
+     "es": "los límites, las derivadas, las integrales y las series",
+     "en": "limits, derivatives, integrals and series"
+    },
+    {
+     "es": "los números complejos, en los temas 2 y 3",
+     "en": "complex numbers, in topics 2 and 3"
+    }
+   ],
    "explicacionEn": "Functions, limits, derivatives and integrals, and sums of infinitely many numbers. It then moves on to functions that depend on several variables at once and introduces complex numbers.",
    "faltaEn": "Functions of several variables, multiple integrals and complex functions.",
    "notaEn": null
@@ -79,6 +89,7 @@
    "falta": "Los sistemas operativos, los lenguajes y las bases de datos del último tema.",
    "explicacion": "Una primera mirada a todo lo que hay en un ordenador: cómo guarda la información, sus circuitos, la memoria y el procesador. Termina con el software que lo pone en marcha.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004102.pdf",
+   "paraQue": [],
    "explicacionEn": "A first look at everything inside a computer: how it stores information, its circuits, the memory and the processor. It ends with the software that gets it running.",
    "faltaEn": "The operating systems, languages and databases of the last topic.",
    "notaEn": "The guides do not agree: its own says second semester, and that of Estructura de Computadores says first."
@@ -110,6 +121,7 @@
    "falta": "Los archivos y la introducción a los objetos.",
    "explicacion": "Aprender a pensar un problema por pasos y a escribirlo como programa. Trata decisiones, bucles, funciones, tablas y archivos, y se aprende sobre todo practicando.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004103.pdf",
+   "paraQue": [],
    "explicacionEn": "Learning to think through a problem step by step and to write it as a program. It covers decisions, loops, functions, arrays and files, and is learnt above all through practice.",
    "faltaEn": "Files and the introduction to objects.",
    "notaEn": null
@@ -139,6 +151,7 @@
    "falta": null,
    "explicacion": "Dilemas éticos de la profesión y maneras de organizarse, a solas y en equipo. Se practica cómo comunicarse, planificar y resolver conflictos con otras personas.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004104.pdf",
+   "paraQue": [],
    "explicacionEn": "Ethical dilemmas of the profession and ways of organising yourself, alone and in a team. You practise communicating, planning and resolving conflicts with other people.",
    "faltaEn": null,
    "notaEn": null
@@ -170,6 +183,7 @@
    "falta": "La capa física, la de enlace con detalle y la configuración de los equipos.",
    "explicacion": "Cómo se conectan los ordenadores, capa por capa, desde el cable hasta las aplicaciones. Se reparten direcciones IP y se hacen las primeras configuraciones de conmutadores y routers.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004105.pdf",
+   "paraQue": [],
    "explicacionEn": "How computers are connected, layer by layer, from the cable to the applications. You assign IP addresses and carry out the first configurations of switches and routers.",
    "faltaEn": "The physical layer, the link layer in detail and the configuration of devices.",
    "notaEn": null
@@ -201,6 +215,7 @@
    "falta": "La forma de Jordan, las formas cuadráticas, el espacio afín y las cónicas.",
    "explicacion": "Sistemas de ecuaciones, matrices y espacios vectoriales, con mucha atención a su significado geométrico. Acaba estudiando curvas como la elipse y la parábola con esas mismas herramientas.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004106.pdf",
+   "paraQue": [],
    "explicacionEn": "Systems of equations, matrices and vector spaces, with close attention to their geometric meaning. It ends by studying curves such as the ellipse and the parabola with those same tools.",
    "faltaEn": "The Jordan form, quadratic forms, affine space and conics.",
    "notaEn": null
@@ -233,6 +248,16 @@
    "falta": "Las interfaces gráficas.",
    "explicacion": "Construir programas con objetos: qué datos guarda cada uno, qué sabe hacer y qué hereda de otros. Incluye colecciones, algunos patrones de diseño y las primeras ventanas con botones.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004107.pdf",
+   "paraQue": [
+    {
+     "es": "los objetos en Java",
+     "en": "objects in Java"
+    },
+    {
+     "es": "los patrones de diseño",
+     "en": "design patterns"
+    }
+   ],
    "explicacionEn": "Building programs with objects: what data each one holds, what it can do and what it inherits from others. It includes collections, some design patterns and the first windows with buttons.",
    "faltaEn": "Graphical interfaces.",
    "notaEn": null
@@ -266,6 +291,7 @@
    "falta": "Los microcontroladores, el direccionamiento y la programación en ensamblador con detalle.",
    "explicacion": "Construir circuitos que recuerdan y cuentan, y después programar un microcontrolador en ensamblador. Se ve cómo la máquina mueve los datos entre los registros y la memoria.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004108.pdf",
+   "paraQue": [],
    "explicacionEn": "Building circuits that remember and count, and then programming a microcontroller in assembly. It shows how the machine moves data between registers and memory.",
    "faltaEn": "Microcontrollers, addressing and assembly programming in detail.",
    "notaEn": "Its guide says that it applies what is learnt in Bases de la Informática."
@@ -297,6 +323,7 @@
    "falta": "La mecánica y el calor: el movimiento, las fuerzas y las leyes de la termodinámica.",
    "explicacion": "Un recorrido por la física general: movimiento, electricidad, magnetismo, luz y calor. La parte más larga es la eléctrica, que es la que después se usa en los circuitos.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004109.pdf",
+   "paraQue": [],
    "explicacionEn": "A tour of general physics: motion, electricity, magnetism, light and heat. The longest part is the electrical one, which is the one later used in circuits.",
    "faltaEn": "Mechanics and heat: motion, forces and the laws of thermodynamics.",
    "notaEn": null
@@ -326,6 +353,7 @@
    "falta": null,
    "explicacion": "El primer proyecto en grupo de la carrera, de la idea a la presentación. Se aplica la programación con objetos y se aprende a repartir tareas, calcular tiempos y dejarlo todo documentado.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004110.pdf",
+   "paraQue": [],
    "explicacionEn": "The first group project of the degree, from the idea to the presentation. Object-oriented programming is applied, and you learn to share out tasks, estimate times and document everything.",
    "faltaEn": null,
    "notaEn": null
@@ -357,6 +385,7 @@
    "falta": "La optimización y las variables aleatorias de varias dimensiones.",
    "explicacion": "Ordenar datos, medir el azar y sacar conclusiones de una muestra. El último bloque presenta la optimización: buscar la mejor solución posible a un problema.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004201.pdf",
+   "paraQue": [],
    "explicacionEn": "Organising data, measuring chance and drawing conclusions from a sample. The last block introduces optimisation: looking for the best possible solution to a problem.",
    "faltaEn": "Optimisation and multidimensional random variables.",
    "notaEn": null
@@ -390,6 +419,7 @@
    "falta": "Las clases genéricas, los vectores dinámicos y la gestión de recursos con clases.",
    "explicacion": "Listas, pilas y colas hechas desde cero, cuidando la memoria que se pide y se devuelve. Se estudia también cuánto cuesta cada operación y cómo ayuda la recursividad a ordenar y buscar.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004202.pdf",
+   "paraQue": [],
    "explicacionEn": "Lists, stacks and queues built from scratch, taking care of the memory that is requested and returned. It also studies the cost of each operation and how recursion helps with sorting and searching.",
    "faltaEn": "Generic classes, dynamic vectors and resource management with classes.",
    "notaEn": "Its guide says that, together with Programación Concurrente y Distribuida, it continues Programación Orientada a Objetos and is the basis of Técnicas de Programación Avanzadas."
@@ -415,13 +445,13 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "ingenieria-software",
-    "diseno-software"
+    "ingenieria-software"
    ],
    "cobertura": "parte",
    "falta": "El desarrollo estructurado y las herramientas de trabajo.",
    "explicacion": "Hacer programas grandes con orden: averiguar qué hace falta, dibujarlo con UML y elegir una forma de trabajar. Compara los métodos clásicos con los ágiles.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004203.pdf",
+   "paraQue": [],
    "explicacionEn": "Making large programs in an orderly way: finding out what is needed, drawing it with UML and choosing a way of working. It compares classic methods with agile ones.",
    "faltaEn": "Structured development and working tools.",
    "notaEn": null
@@ -453,6 +483,7 @@
    "falta": "La comunicación oral y no verbal, la inteligencia emocional y la gestión del estrés. La nuestra trata la comunicación escrita.",
    "explicacion": "Comunicarse bien en el trabajo: hablar, escribir y entender lo que no se dice con palabras. Dedica una parte a las emociones, al estrés y a adaptarse a los cambios.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004204.pdf",
+   "paraQue": [],
    "explicacionEn": "Communicating well at work: speaking, writing and understanding what is not said in words. It devotes a part to emotions, stress and adapting to change.",
    "faltaEn": "Oral and non-verbal communication, emotional intelligence and stress management. Ours deals with written communication.",
    "notaEn": null
@@ -484,6 +515,7 @@
    "falta": "El transistor bipolar, los amplificadores operacionales y las familias lógicas que no son CMOS.",
    "explicacion": "Calcular corrientes, tensiones y potencias en circuitos, tanto de corriente continua como alterna. Después se estudian los diodos, los transistores y las piezas que trabajan con la luz.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004205.pdf",
+   "paraQue": [],
    "explicacionEn": "Calculating currents, voltages and power in circuits, both direct and alternating current. It then studies diodes, transistors and the components that work with light.",
    "faltaEn": "The bipolar transistor, operational amplifiers and logic families other than CMOS.",
    "notaEn": null
@@ -519,6 +551,16 @@
    "falta": "Los árboles de búsqueda y AVL, los montículos, las tablas de dispersión y la vuelta atrás.",
    "explicacion": "Resolver problemas difíciles sin que el programa tarde demasiado. Se usan árboles, grafos y tablas de dispersión, y métodos como dividir el problema o probar y volver atrás.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004206.pdf",
+   "paraQue": [
+    {
+     "es": "el coste de los algoritmos y los grafos",
+     "en": "the cost of algorithms, and graphs"
+    },
+    {
+     "es": "la recursividad, y dividir y vencer",
+     "en": "recursion, and divide and conquer"
+    }
+   ],
    "explicacionEn": "Solving hard problems without the program taking too long. It uses trees, graphs and hash tables, and methods such as dividing the problem or trying and going back.",
    "faltaEn": "Search trees and AVL trees, heaps, hash tables and backtracking.",
    "notaEn": null
@@ -548,6 +590,7 @@
    "falta": null,
    "explicacion": "La primera mitad de un proyecto que dura todo el curso. Se planifica, se reparten papeles con Scrum y se construye una aplicación de escritorio, guardando cada cambio con control de versiones.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004207.pdf",
+   "paraQue": [],
    "explicacionEn": "The first half of a project that lasts the whole year. It is planned, roles are assigned with Scrum and a desktop application is built, saving every change with version control.",
    "faltaEn": null,
    "notaEn": null
@@ -573,13 +616,23 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "bases-datos",
-    "diseno-bases-datos"
+    "diseno-bases-datos",
+    "bases-datos"
    ],
    "cobertura": "completa",
    "falta": null,
    "explicacion": "Guardar la información de una empresa de forma ordenada y sacarla con preguntas en SQL. Se diseña la base de datos desde el problema y se echa un vistazo a las que no usan tablas.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004208.pdf",
+   "paraQue": [
+    {
+     "es": "el diseño, del diagrama a las tablas",
+     "en": "design, from the diagram to the tables"
+    },
+    {
+     "es": "las consultas y la programación en SQL",
+     "en": "queries and programming in SQL"
+    }
+   ],
    "explicacionEn": "Storing a company's information in an orderly way and retrieving it with SQL queries. The database is designed from the problem, and there is a glance at those that do not use tables.",
    "faltaEn": null,
    "notaEn": null
@@ -613,6 +666,7 @@
    "falta": "Casi todo: los hilos, los cerrojos, los semáforos y los monitores. La nuestra sirve para los sockets, las llamadas remotas y la nube.",
    "explicacion": "Programas con varios hilos que avanzan a la vez y programas repartidos entre ordenadores. Se aprende a que se esperen cuando hace falta y a que se envíen mensajes por la red.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004209.pdf",
+   "paraQue": [],
    "explicacionEn": "Programs with several threads that move forward at once and programs spread across computers. You learn to make them wait for each other when necessary and to send messages over the network.",
    "faltaEn": "Almost everything: threads, locks, semaphores and monitors. Ours is useful for sockets, remote calls and the cloud.",
    "notaEn": null
@@ -644,6 +698,7 @@
    "falta": null,
    "explicacion": "La segunda mitad del proyecto del curso. Se le añade una base de datos, partes que se comunican por la red y un microcontrolador que lee sensores.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004210.pdf",
+   "paraQue": [],
    "explicacionEn": "The second half of the year's project. It adds a database, parts that communicate over the network and a microcontroller that reads sensors.",
    "notaEn": "Together with Proyecto de Informática I it forms a single project, spread over two semesters.",
    "faltaEn": null
@@ -676,6 +731,16 @@
    "falta": "Las redes locales virtuales, el protocolo de árbol de expansión, OSPF y la configuración de equipos.",
    "explicacion": "Montar y mantener una red de verdad con equipos profesionales. Se divide en redes virtuales, se configura el camino de los datos y se protege con conexiones cifradas.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004301.pdf",
+   "paraQue": [
+    {
+     "es": "el camino de los datos y las direcciones",
+     "en": "the path of the data, and addresses"
+    },
+    {
+     "es": "las conexiones cifradas entre redes, en el tema 15",
+     "en": "encrypted connections between networks, in topic 15"
+    }
+   ],
    "explicacionEn": "Setting up and maintaining a real network with professional equipment. It is divided into virtual networks, the path of the data is configured and it is protected with encrypted connections.",
    "faltaEn": "Virtual local area networks, the spanning tree protocol, OSPF and device configuration.",
    "notaEn": null
@@ -707,6 +772,7 @@
    "falta": "Los almacenes de datos, la minería de datos y la visión artificial.",
    "explicacion": "Una visión amplia de la inteligencia artificial: buscar soluciones, jugar, razonar con dudas y aprender de los datos. Reserva un bloque a sus efectos en las personas y a las normas éticas.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004302.pdf",
+   "paraQue": [],
    "explicacionEn": "A broad view of artificial intelligence: finding solutions, playing games, reasoning under uncertainty and learning from data. It sets aside a block for its effects on people and ethical rules.",
    "faltaEn": "Data warehouses, data mining and computer vision.",
    "notaEn": null
@@ -736,6 +802,7 @@
    "falta": null,
    "explicacion": "Lo que hacen Windows y Unix por debajo para que varios programas compartan el ordenador. Va de los procesos y la memoria a los archivos, y acaba con las máquinas virtuales y los contenedores.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004303.pdf",
+   "paraQue": [],
    "explicacionEn": "What Windows and Unix do underneath so that several programs can share the computer. It goes from processes and memory to files, and ends with virtual machines and containers.",
    "faltaEn": null,
    "notaEn": null
@@ -765,6 +832,7 @@
    "falta": null,
    "explicacion": "Un proyecto para descubrir algo útil en datos públicos. Se recogen, se preparan y se analizan con herramientas de minería de datos y de aprendizaje automático.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004304.pdf",
+   "paraQue": [],
    "explicacionEn": "A project to discover something useful in public data. The data is collected, prepared and analysed with data mining and machine learning tools.",
    "faltaEn": null,
    "notaEn": null
@@ -794,6 +862,7 @@
    "falta": null,
    "explicacion": "Pensar una pantalla desde quien la va a usar. Se hacen bocetos y prototipos, se prueban con personas y se comprueba que cualquiera pueda manejarla, también con una discapacidad.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004305.pdf",
+   "paraQue": [],
    "explicacionEn": "Designing a screen from the point of view of the person who will use it. You make sketches and prototypes, try them out with people and check that anyone can use it, including people with disabilities.",
    "faltaEn": null,
    "notaEn": null
@@ -825,6 +894,7 @@
    "falta": "Casi todo: los grupos de agentes, la inteligencia de negocio, los buscadores y el tratamiento de textos. La nuestra sirve para los tipos de agente.",
    "explicacion": "Programas que actúan por su cuenta, buscan información y recomiendan. Se estudian grupos de programas que cooperan, los buscadores y cómo sacar datos de páginas web y de textos.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004306.pdf",
+   "paraQue": [],
    "explicacionEn": "Programs that act on their own, look for information and make recommendations. It studies groups of programs that cooperate, search engines and how to extract data from web pages and texts.",
    "faltaEn": "Almost everything: groups of agents, business intelligence, search engines and text processing. Ours is useful for the types of agent.",
    "notaEn": null
@@ -854,6 +924,7 @@
    "falta": null,
    "explicacion": "Un proyecto de aplicación web completa, con su pantalla, su servidor y su base de datos. Se cuida que se vea bien en cualquier tamaño y se gestiona como un trabajo profesional.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004307.pdf",
+   "paraQue": [],
    "explicacionEn": "A complete web application project, with its screen, its server and its database. Care is taken so that it looks good at any size, and it is managed like a professional job.",
    "faltaEn": null,
    "notaEn": null
@@ -883,6 +954,7 @@
    "falta": null,
    "explicacion": "Hacer aplicaciones para el navegador, desde la primera página hasta un proyecto propio. Se programa tanto lo que ve la persona como lo que ocurre en el servidor, y se cuida la seguridad.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004308.pdf",
+   "paraQue": [],
    "explicacionEn": "Making applications for the browser, from the first page to a project of your own. You program both what the person sees and what happens on the server, and pay attention to security.",
    "faltaEn": null,
    "notaEn": null
@@ -908,13 +980,13 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "creacion-empresas",
-    "organizaciones"
+    "creacion-empresas"
    ],
    "cobertura": "parte",
    "falta": "La mitad de liderazgo: los estilos, la inteligencia emocional y los equipos a distancia.",
    "explicacion": "Dirigir a personas y convertir una idea en un negocio. Se trabaja la forma de liderar, de decidir y de formar equipos, también con gente de otros países y a distancia.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004309.pdf",
+   "paraQue": [],
    "explicacionEn": "Leading people and turning an idea into a business. It works on ways of leading, deciding and building teams, including with people from other countries and at a distance.",
    "faltaEn": "The leadership half: styles, emotional intelligence and remote teams.",
    "notaEn": null
@@ -944,6 +1016,7 @@
    "falta": null,
    "explicacion": "Qué hacer cuando los datos son tantos, o llegan tan deprisa, que un solo ordenador no puede con ellos. Se reparten entre varias máquinas y se dibujan para entenderlos de un vistazo.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004401.pdf",
+   "paraQue": [],
    "explicacionEn": "What to do when there is so much data, or it arrives so fast, that a single computer cannot cope. It is shared among several machines and drawn so that it can be understood at a glance.",
    "faltaEn": null,
    "notaEn": null
@@ -973,6 +1046,7 @@
    "falta": null,
    "explicacion": "El trabajo de quien cuida los ordenadores de una empresa, con Windows y con Unix. Se crean usuarios, se hacen copias de seguridad, se automatizan tareas y se manejan máquinas virtuales.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004402.pdf",
+   "paraQue": [],
    "explicacionEn": "The work of the person who looks after a company's computers, with Windows and with Unix. You create users, make backups, automate tasks and handle virtual machines.",
    "faltaEn": null,
    "notaEn": null
@@ -998,15 +1072,25 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "ingenieria-software",
-    "diseno-software"
+    "diseno-software",
+    "arquitectura-software"
    ],
    "cobertura": "parte",
-   "falta": "Las pruebas de integración y de sistema, el control de versiones y las herramientas de desarrollo.",
+   "falta": "El control de versiones y las herramientas de desarrollo.",
    "explicacion": "Diseñar por dentro un programa grande antes de escribirlo. Se decide su arquitectura, se aplican patrones y se preparan pruebas automáticas para cada pieza y para el conjunto.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004403.pdf",
+   "paraQue": [
+    {
+     "es": "la arquitectura en capas y los patrones",
+     "en": "layered architecture and patterns"
+    },
+    {
+     "es": "las pruebas, en los temas 22 y 23",
+     "en": "testing, in topics 22 and 23"
+    }
+   ],
    "explicacionEn": "Designing the inside of a large program before writing it. You decide on its architecture, apply patterns and prepare automatic tests for each part and for the whole.",
-   "faltaEn": "Integration and system testing, version control and development tools.",
+   "faltaEn": "Version control and development tools.",
    "notaEn": null
   },
   {
@@ -1034,6 +1118,7 @@
    "falta": null,
    "explicacion": "Cómo se construye el programa que traduce a otros programas. Empieza por la teoría de las gramáticas y los autómatas, y sigue cada etapa hasta generar el código.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004404.pdf",
+   "paraQue": [],
    "explicacionEn": "How the program that translates other programs is built. It starts with the theory of grammars and automata, and follows each stage until the code is generated.",
    "faltaEn": null,
    "notaEn": null
@@ -1066,6 +1151,16 @@
    "falta": "El derecho de las tecnologías y las normas ISO.",
    "explicacion": "Cómo se organiza una empresa y cómo se escribe su plan. La segunda parte trata las leyes que afectan a la informática, como la protección de datos, y las normas internacionales.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004405.pdf",
+   "paraQue": [
+    {
+     "es": "la empresa por dentro y sus áreas",
+     "en": "the inside of a company and its areas"
+    },
+    {
+     "es": "el modelo de negocio y el plan de empresa",
+     "en": "the business model and the business plan"
+    }
+   ],
    "explicacionEn": "How a company is organised and how its plan is written. The second part covers the laws that affect computing, such as data protection, and international standards.",
    "faltaEn": "Technology law and ISO standards.",
    "notaEn": null
@@ -1095,6 +1190,7 @@
    "falta": null,
    "explicacion": "Una estancia en una empresa para aplicar lo aprendido en un trabajo real. La universidad ofrece las plazas cada año.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004406.pdf",
+   "paraQue": [],
    "explicacionEn": "A period spent in a company to apply what has been learnt in a real job. The university offers the available places every year.",
    "faltaEn": null,
    "notaEn": null
@@ -1124,6 +1220,7 @@
    "falta": null,
    "explicacion": "Un proyecto propio e individual con la ayuda de un tutor. Se entrega una memoria y se defiende ante un tribunal para mostrar lo aprendido en la carrera.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004407.pdf",
+   "paraQue": [],
    "explicacionEn": "An individual project of your own with the help of a supervisor. A report is submitted and defended before a panel to show what has been learnt in the degree.",
    "faltaEn": null,
    "notaEn": null
@@ -1153,6 +1250,7 @@
    "falta": null,
    "explicacion": "Hacer aplicaciones para el móvil, tanto para Android como para iOS. Se compara programarlas por separado con usar herramientas que sirven para los dos a la vez.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004801.pdf",
+   "paraQue": [],
    "explicacionEn": "Making mobile applications, for both Android and iOS. It compares programming them separately with using tools that work for both at once.",
    "faltaEn": null,
    "notaEn": null
@@ -1182,6 +1280,7 @@
    "falta": null,
    "explicacion": "Construir un pequeño robot con ruedas y conseguir que se mueva solo. Se le añaden sensores, desde los más sencillos hasta cámaras, y se programa para que sepa dónde está y qué camino seguir.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004802.pdf",
+   "paraQue": [],
    "explicacionEn": "Building a small wheeled robot and getting it to move by itself. Sensors are added, from the simplest to cameras, and it is programmed to know where it is and which path to take.",
    "faltaEn": null,
    "notaEn": null
@@ -1211,6 +1310,7 @@
    "falta": null,
    "explicacion": "Más tiempo de prácticas en una empresa para quien quiera ampliar las obligatorias. El objetivo es el mismo: aprender en un entorno de trabajo real.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004803.pdf",
+   "paraQue": [],
    "explicacionEn": "More time on a company placement for those who want to extend the compulsory one. The aim is the same: learning in a real working environment.",
    "faltaEn": null,
    "notaEn": null
@@ -1240,6 +1340,7 @@
    "falta": null,
    "explicacion": "Créditos por participar en actividades de la universidad que elige cada estudiante. Pueden ser de cultura, deporte, voluntariado o representación de los compañeros.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004804.pdf",
+   "paraQue": [],
    "explicacionEn": "Credits for taking part in university activities chosen by each student. They can involve culture, sport, volunteering or representing fellow students.",
    "faltaEn": null,
    "notaEn": null
@@ -1271,6 +1372,7 @@
    "falta": "La normativa de protección de datos, las pruebas de intrusión y el análisis forense.",
    "explicacion": "Proteger la información de personas y empresas, con la ley y con la técnica. Se ven los cifrados, las redes seguras y las pruebas de ataque, y cómo buscar pistas después de un incidente.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004805.pdf",
+   "paraQue": [],
    "explicacionEn": "Protecting the information of people and companies, with the law and with technology. It covers encryption, secure networks and attack tests, and how to look for clues after an incident.",
    "faltaEn": "Data protection regulations, penetration testing and forensic analysis.",
    "notaEn": null
@@ -1300,6 +1402,7 @@
    "falta": null,
    "explicacion": "Cómo dirige una empresa su tecnología para que sirva de verdad al negocio. Se estudian los marcos y normas más usados y cómo preparar un plan de cambio con tecnologías nuevas.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004806.pdf",
+   "paraQue": [],
    "explicacionEn": "How a company directs its technology so that it really serves the business. It studies the most widely used frameworks and standards and how to prepare a plan for change with new technologies.",
    "faltaEn": null,
    "notaEn": null
