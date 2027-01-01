@@ -285,15 +285,25 @@
    "bloques": [],
    "nota": "Su guía dice que aplica lo aprendido en Bases de la Informática.",
    "nuestras": [
+    "estructura-computadores",
     "fundamentos-computadores"
    ],
    "cobertura": "parte",
-   "falta": "Los microcontroladores, el direccionamiento y la programación en ensamblador con detalle.",
+   "falta": "La programación de un microcontrolador y las arquitecturas más avanzadas.",
    "explicacion": "Construir circuitos que recuerdan y cuentan, y después programar un microcontrolador en ensamblador. Se ve cómo la máquina mueve los datos entre los registros y la memoria.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004108.pdf",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "el ensamblador, los registros y la memoria",
+     "en": "assembly, registers and memory"
+    },
+    {
+     "es": "los circuitos, en los temas 7 a 15",
+     "en": "circuits, in topics 7 to 15"
+    }
+   ],
    "explicacionEn": "Building circuits that remember and count, and then programming a microcontroller in assembly. It shows how the machine moves data between registers and memory.",
-   "faltaEn": "Microcontrollers, addressing and assembly programming in detail.",
+   "faltaEn": "Programming a microcontroller, and more advanced architectures.",
    "notaEn": "Its guide says that it applies what is learnt in Bases de la Informática."
   },
   {
@@ -660,15 +670,30 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
+    "sistemas-operativos",
+    "diseno-sistemas-operativos",
     "redes-computadores"
    ],
    "cobertura": "parte",
-   "falta": "Casi todo: los hilos, los cerrojos, los semáforos y los monitores. La nuestra sirve para los sockets, las llamadas remotas y la nube.",
+   "falta": "Los sistemas repartidos entre varios ordenadores con detalle.",
    "explicacion": "Programas con varios hilos que avanzan a la vez y programas repartidos entre ordenadores. Se aprende a que se esperen cuando hace falta y a que se envíen mensajes por la red.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004209.pdf",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "los hilos, la exclusión mutua, los semáforos y los interbloqueos",
+     "en": "threads, mutual exclusion, semaphores and deadlocks"
+    },
+    {
+     "es": "los monitores, en el tema 22",
+     "en": "monitors, in topic 22"
+    },
+    {
+     "es": "los sockets, las llamadas remotas y la nube",
+     "en": "sockets, remote calls and the cloud"
+    }
+   ],
    "explicacionEn": "Programs with several threads that move forward at once and programs spread across computers. You learn to make them wait for each other when necessary and to send messages over the network.",
-   "faltaEn": "Almost everything: threads, locks, semaphores and monitors. Ours is useful for sockets, remote calls and the cloud.",
+   "faltaEn": "Systems spread over several computers, in detail.",
    "notaEn": null
   },
   {
@@ -797,14 +822,26 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "sistemas-operativos",
+    "diseno-sistemas-operativos"
+   ],
+   "cobertura": "parte",
+   "falta": "La seguridad y los registros de actividad, y la virtualización y los contenedores con detalle.",
    "explicacion": "Lo que hacen Windows y Unix por debajo para que varios programas compartan el ordenador. Va de los procesos y la memoria a los archivos, y acaba con las máquinas virtuales y los contenedores.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004303.pdf",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "los procesos, la memoria, la entrada y salida y los archivos",
+     "en": "processes, memory, input and output, and files"
+    },
+    {
+     "es": "los planificadores y la detección de interbloqueos, en los temas 7, 8 y 23",
+     "en": "schedulers and deadlock detection, in topics 7, 8 and 23"
+    }
+   ],
    "explicacionEn": "What Windows and Unix do underneath so that several programs can share the computer. It goes from processes and memory to files, and ends with virtual machines and containers.",
-   "faltaEn": null,
+   "faltaEn": "Security and activity logs, and virtualisation and containers in detail.",
    "notaEn": null
   },
   {
@@ -857,14 +894,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "interaccion-persona-ordenador"
+   ],
+   "cobertura": "parte",
+   "falta": "Las herramientas para dibujar interfaces y los prototipos nativos.",
    "explicacion": "Pensar una pantalla desde quien la va a usar. Se hacen bocetos y prototipos, se prueban con personas y se comprueba que cualquiera pueda manejarla, también con una discapacidad.",
    "fuente": "https://universidadeuropea.es/myfiles/pr/9988004305.pdf",
    "paraQue": [],
    "explicacionEn": "Designing a screen from the point of view of the person who will use it. You make sketches and prototypes, try them out with people and check that anyone can use it, including people with disabilities.",
-   "faltaEn": null,
+   "faltaEn": "The tools for drawing interfaces, and native prototypes.",
    "notaEn": null
   },
   {

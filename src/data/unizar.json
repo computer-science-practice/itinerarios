@@ -315,15 +315,15 @@
    "bloques": [],
    "nota": "Su guía dice que es requisito de Arquitectura y organización de computadores 2; la guía de esa no lo repite.",
    "nuestras": [
-    "fundamentos-computadores"
+    "estructura-computadores"
    ],
    "cobertura": "parte",
-   "falta": "La programación en ensamblador con subrutinas, la entrada y salida y las excepciones.",
+   "falta": "El ensamblador de ARM con detalle y la conexión de aparatos a un microcontrolador.",
    "explicacion": "Programar un procesador ARM en ensamblador, el lenguaje más cercano a la máquina. Se aprende a usar funciones, a mezclarlo con código C++ y a comunicarse con aparatos externos.",
    "fuente": "https://sia.unizar.es/documentos/doa/guiadocente/2026/30205_es.pdf",
    "paraQue": [],
    "explicacionEn": "Programming an ARM processor in assembly, the language closest to the machine. You learn to use functions, to mix it with C++ code and to communicate with external devices.",
-   "faltaEn": "Assembly programming with subroutines, input and output, and exceptions.",
+   "faltaEn": "ARM assembly in detail, and connecting devices to a microcontroller.",
    "notaEn": "Its guide says that it is a requirement for Arquitectura y organización de computadores 2; the guide of that subject does not repeat it."
   },
   {
@@ -497,8 +497,10 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
+   "nuestras": [
+    "sistemas-operativos"
+   ],
+   "cobertura": "completa",
    "falta": null,
    "explicacion": "Una visión amplia del programa que gobierna el ordenador. Se practica con UNIX: se crean procesos, se leen archivos y hasta se construye un intérprete de órdenes propio.",
    "fuente": "https://sia.unizar.es/documentos/doa/guiadocente/2026/30210_es.pdf",
@@ -565,14 +567,26 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "sistemas-operativos",
+    "diseno-sistemas-operativos"
+   ],
+   "cobertura": "parte",
+   "falta": "La programación repartida entre ordenadores, los espacios de tuplas, y los sistemas de tiempo real y los que reaccionan a sucesos.",
    "explicacion": "Programas formados por varias partes que avanzan a la vez y tienen que coordinarse. Primero comparten la memoria de un ordenador y después se envían mensajes por la red.",
    "fuente": "https://sia.unizar.es/documentos/doa/guiadocente/2026/30212_es.pdf",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "los hilos, la exclusión mutua, los semáforos y los interbloqueos",
+     "en": "threads, mutual exclusion, semaphores and deadlocks"
+    },
+    {
+     "es": "los monitores, en el tema 22",
+     "en": "monitors, in topic 22"
+    }
+   ],
    "explicacionEn": "Programs made up of several parts that move forward at once and have to coordinate. First they share the memory of a computer and then they send messages over the network.",
-   "faltaEn": null,
+   "faltaEn": "Programming spread over several computers, tuple spaces, and real-time and event-driven systems.",
    "notaEn": null
   },
   {
@@ -678,14 +692,26 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "estructura-computadores",
+    "fundamentos-computadores"
+   ],
+   "cobertura": "parte",
+   "falta": "La organización de la memoria principal con detalle.",
    "explicacion": "Mirar dentro del procesador para saber por qué un programa va rápido o lento. Se diseña uno que solapa instrucciones y se estudia cómo le ayudan las memorias rápidas.",
    "fuente": "https://sia.unizar.es/documentos/doa/guiadocente/2026/30215_es.pdf",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "el rendimiento, el procesador, la memoria y la entrada y salida",
+     "en": "performance, the processor, memory, and input and output"
+    },
+    {
+     "es": "el diseño de un sistema digital, en los temas 16 y 17",
+     "en": "the design of a digital system, in topics 16 and 17"
+    }
+   ],
    "explicacionEn": "Looking inside the processor to find out why a program runs fast or slowly. You design one that overlaps instructions and study how fast memories help it.",
-   "faltaEn": null,
+   "faltaEn": "The organisation of main memory in detail.",
    "notaEn": null
   },
   {
@@ -741,8 +767,10 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
+   "nuestras": [
+    "interaccion-persona-ordenador"
+   ],
+   "cobertura": "completa",
    "falta": null,
    "explicacion": "Diseñar pantallas cómodas y accesibles siguiendo un método. Se estudia a las personas que las usarán, se hacen prototipos y se evalúa el resultado con las normas existentes.",
    "fuente": "https://sia.unizar.es/documentos/doa/guiadocente/2026/30217_es.pdf",
@@ -2058,14 +2086,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "interaccion-persona-ordenador"
+   ],
+   "cobertura": "parte",
+   "falta": "Los formatos y la edición de imagen, sonido y vídeo, el diseño de juegos y las interfaces que no usan pantalla.",
    "explicacion": "Diseñar pensando en la persona y añadiendo imagen, sonido y vídeo. Se estudia cómo preparar cada material y también formas nuevas de manejar un aparato, como los gestos.",
    "fuente": "https://sia.unizar.es/documentos/doa/guiadocente/2026/30258_es.pdf",
    "paraQue": [],
    "explicacionEn": "Designing with the person in mind and adding images, sound and video. It studies how to prepare each kind of material and also new ways of handling a device, such as gestures.",
-   "faltaEn": null,
+   "faltaEn": "The formats and editing of images, sound and video, game design, and interfaces that do not use a screen.",
    "notaEn": null
   },
   {

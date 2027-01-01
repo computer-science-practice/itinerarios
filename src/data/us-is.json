@@ -320,15 +320,25 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
+    "estructura-computadores",
     "fundamentos-computadores"
    ],
-   "cobertura": "parte",
-   "falta": "La programación en ensamblador de un procesador real, como RISC-V, el diseño de su microarquitectura, y la memoria y la entrada y salida con detalle.",
+   "cobertura": "completa",
+   "falta": null,
    "explicacion": "Diseñar un procesador sencillo y programarlo en su propio lenguaje, el ensamblador. Se ve cada instrucción por dentro y cómo se comunica el procesador con la memoria y el exterior.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-ingenieria-del-software/2050009",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "el ensamblador, el procesador, la memoria y la entrada y salida",
+     "en": "assembly, the processor, memory, and input and output"
+    },
+    {
+     "es": "el diseño de circuitos con controlador y camino de datos, en los temas 16 y 17",
+     "en": "designing circuits with a controller and a datapath, in topics 16 and 17"
+    }
+   ],
    "explicacionEn": "Designing a simple processor and programming it in its own language, assembly. It looks inside each instruction and at how the processor communicates with the memory and the outside.",
-   "faltaEn": "Assembly programming of a real processor, such as RISC-V, the design of its microarchitecture, and memory and input/output in detail.",
+   "faltaEn": null,
    "notaEn": null
   },
   {
@@ -499,14 +509,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "sistemas-operativos"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo el laboratorio: administrar Linux, crear máquinas virtuales y usar contenedores. La nuestra sirve para los fundamentos, la terminal y los archivos.",
    "explicacion": "El programa que gobierna el ordenador, aprendido sobre todo con Linux. Combina la teoría con el laboratorio: administrar el sistema, crear máquinas virtuales y usar contenedores.",
    "fuente": "https://www.us.es/estudiar/que-estudiar/oferta-de-grados/grado-en-ingenieria-informatica-ingenieria-del-software/2050014",
    "paraQue": [],
    "explicacionEn": "The program that governs the computer, learnt mainly with Linux. It combines theory with laboratory work: administering the system, creating virtual machines and using containers.",
-   "faltaEn": null,
+   "faltaEn": "Almost all the lab work: administering Linux, creating virtual machines and using containers. Ours is useful for the fundamentals, the terminal and files.",
    "notaEn": null
   },
   {

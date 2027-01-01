@@ -414,15 +414,25 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "fundamentos-computadores"
+    "fundamentos-computadores",
+    "estructura-computadores"
    ],
    "cobertura": "parte",
-   "falta": "La programación con detalle en el ensamblador de un procesador real, RISC-V.",
+   "falta": "La programación en RISC-V con detalle: nosotros programamos en x86-64 y explicamos las diferencias.",
    "explicacion": "Cómo ejecuta un procesador las instrucciones que recibe. Se programa en ensamblador, el lenguaje más cercano a la máquina, y se construye un procesador sencillo en un simulador.",
    "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55367.pdf",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "los circuitos y un procesador sencillo",
+     "en": "circuits and a simple processor"
+    },
+    {
+     "es": "el ensamblador de un procesador real, en los temas 3 a 11",
+     "en": "the assembly language of a real processor, in topics 3 to 11"
+    }
+   ],
    "explicacionEn": "How a processor executes the instructions it receives. You program in assembly, the language closest to the machine, and build a simple processor in a simulator.",
-   "faltaEn": "Detailed programming in the assembly language of a real processor, RISC-V.",
+   "faltaEn": "Programming in RISC-V in detail: we program in x86-64 and explain the differences.",
    "notaEn": null
   },
   {
@@ -537,14 +547,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "estructura-computadores"
+   ],
+   "cobertura": "parte",
+   "falta": "El entrelazamiento de la memoria y el paralelismo avanzado.",
    "explicacion": "Por qué un procesador hace varias cosas a la vez y qué problemas trae. Explica además cómo la memoria caché evita esperas y cómo se habla con discos y otros aparatos.",
    "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55153.pdf",
    "paraQue": [],
    "explicacionEn": "Why a processor does several things at once and what problems that brings. It also explains how cache memory avoids waiting and how the computer talks to disks and other devices.",
-   "faltaEn": null,
+   "faltaEn": "Memory interleaving and advanced parallelism.",
    "notaEn": null
   },
   {
@@ -756,12 +768,24 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
+   "nuestras": [
+    "sistemas-operativos",
+    "diseno-sistemas-operativos"
+   ],
+   "cobertura": "completa",
    "falta": null,
    "explicacion": "Cómo reparte el sistema operativo el procesador, la memoria y los archivos entre todos los programas. En las prácticas se usa Linux y se construye un pequeño intérprete de órdenes.",
    "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55154.pdf",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "los procesos, los hilos, la memoria, los archivos y la terminal",
+     "en": "processes, threads, memory, files and the terminal"
+    },
+    {
+     "es": "más formas de planificar y de guardar los archivos, en los temas 7, 8, 18 y 19",
+     "en": "more ways of scheduling and of storing files, in topics 7, 8, 18 and 19"
+    }
+   ],
    "explicacionEn": "How the operating system shares out the processor, memory and files among all the programs. In the practical work you use Linux and build a small command interpreter.",
    "faltaEn": null,
    "notaEn": null
@@ -2510,14 +2534,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "diseno-sistemas-operativos"
+   ],
+   "cobertura": "parte",
+   "falta": "La comunicación entre procesos de System V y la creación de un sistema de archivos con FUSE.",
    "explicacion": "Trabajar dentro de un sistema operativo, en lugar de usarlo desde fuera. Se aprende con proyectos, como escribir el programa que maneja un aparato o un sistema de archivos.",
    "fuente": "https://sara.uma.es/ht/2026/ProgramasAsignaturas_Titulacion_5389_AsigUMA_55625.pdf",
    "paraQue": [],
    "explicacionEn": "Working inside an operating system, instead of using it from the outside. You learn through projects, such as writing the program that operates a device or a file system.",
-   "faltaEn": null,
+   "faltaEn": "System V interprocess communication, and creating a file system with FUSE.",
    "notaEn": null
   },
   {

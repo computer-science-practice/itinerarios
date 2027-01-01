@@ -253,15 +253,25 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
+    "estructura-computadores",
     "fundamentos-computadores"
    ],
    "cobertura": "parte",
-   "falta": "Los modos de direccionamiento, la memoria caché, la memoria externa y la entrada y salida con detalle.",
+   "falta": "Las memorias que corrigen errores, las DRAM avanzadas y los procesadores de entrada y salida.",
    "explicacion": "Cómo es un ordenador por dentro. Se empieza por los números en binario y las puertas lógicas, y se llega al procesador, a los tipos de memoria y a la forma de conectar aparatos.",
    "fuente": "https://static.unir.net/guias_espana/central_files/pdfsgii08/proggii08.pdf",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "el procesador, la memoria, la entrada y salida y el ensamblador",
+     "en": "the processor, memory, input and output, and assembly"
+    },
+    {
+     "es": "la representación de los números y los circuitos, en los temas 2 a 15",
+     "en": "number representation and circuits, in topics 2 to 15"
+    }
+   ],
    "explicacionEn": "What a computer is like on the inside. You start with binary numbers and logic gates, and get to the processor, the types of memory and the way devices are connected.",
-   "faltaEn": "Addressing modes, cache memory, external memory and input and output in detail.",
+   "faltaEn": "Error-correcting memories, advanced DRAM and input/output processors.",
    "notaEn": null
   },
   {
@@ -358,14 +368,26 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "sistemas-operativos",
+    "diseno-sistemas-operativos"
+   ],
+   "cobertura": "parte",
+   "falta": "La autenticación y el cifrado.",
    "explicacion": "El programa que pone orden en el ordenador. Reparte el procesador entre los demás, evita que se bloqueen unos a otros, administra la memoria y guarda los archivos protegidos.",
    "fuente": "https://static.unir.net/guias_espana/gii10_sistemas_operativos.htm",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "los procesos, la concurrencia, la memoria y los archivos",
+     "en": "processes, concurrency, memory and files"
+    },
+    {
+     "es": "la planificación y los interbloqueos a fondo, en los temas 7, 8 y 23",
+     "en": "scheduling and deadlocks in depth, in topics 7, 8 and 23"
+    }
+   ],
    "explicacionEn": "The program that keeps order in the computer. It shares the processor out among the others, stops them blocking each other, manages memory and keeps files protected.",
-   "faltaEn": null,
+   "faltaEn": "Authentication and encryption.",
    "notaEn": null
   },
   {
@@ -420,14 +442,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "estructura-computadores"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi la mitad: los procesadores superescalares, los VLIW y los vectoriales, y los computadores paralelos.",
    "explicacion": "Qué hace más rápido a un ordenador. Se aprende a medir su rendimiento y se estudian las memorias intermedias, los procesadores que solapan órdenes y las máquinas con varios procesadores.",
    "fuente": "https://static.unir.net/guias_espana/central_files/pdfsgii11/proggii11.pdf",
    "paraQue": [],
    "explicacionEn": "What makes a computer faster. You learn to measure its performance and study intermediate memories, processors that overlap instructions and machines with several processors.",
-   "faltaEn": null,
+   "faltaEn": "Almost half: superscalar, VLIW and vector processors, and parallel computers.",
    "notaEn": null
   },
   {
@@ -492,14 +516,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "sistemas-operativos"
+   ],
+   "cobertura": "parte",
+   "falta": "La parte de Windows, que es un tercio: PowerShell y la programación con sus propias llamadas al sistema.",
    "explicacion": "Sacar todo el partido a Linux y a Windows. Se comparan por dentro, se automatizan tareas con órdenes escritas y se crean programas que piden servicios directamente al sistema.",
    "fuente": "https://static.unir.net/guias_espana/gii16_sistemas_operativos_avanzados.htm",
    "paraQue": [],
    "explicacionEn": "Getting the most out of Linux and Windows. You compare them on the inside, automate tasks with written commands and create programs that request services directly from the system.",
-   "faltaEn": null,
+   "faltaEn": "The Windows part, which is a third: PowerShell and programming with its own system calls.",
    "notaEn": null
   },
   {
@@ -670,14 +696,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "interaccion-persona-ordenador"
+   ],
+   "cobertura": "parte",
+   "falta": "La realidad virtual y otras interfaces nuevas, como las que leen la actividad del cerebro.",
    "explicacion": "Diseñar programas que se adapten a las personas, y no al revés. Se estudia cómo vemos, atendemos y recordamos, se hacen prototipos y se comprueba que cualquiera pueda usarlos.",
    "fuente": "https://static.unir.net/guias_espana/central_files/pdfsgii19/proggii19.pdf",
    "paraQue": [],
    "explicacionEn": "Designing programs that adapt to people, and not the other way round. You study how we see, pay attention and remember, make prototypes and check that anyone can use them.",
-   "faltaEn": null,
+   "faltaEn": "Virtual reality and other new interfaces, such as those that read brain activity.",
    "notaEn": null
   },
   {

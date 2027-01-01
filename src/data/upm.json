@@ -382,8 +382,10 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
+   "nuestras": [
+    "interaccion-persona-ordenador"
+   ],
+   "cobertura": "completa",
    "falta": null,
    "explicacion": "Hacer programas que la gente entienda a la primera. Se observa a quienes los van a usar, se dibujan pantallas de prueba y se comprueba si resultan cómodas y accesibles, todo dentro de un proyecto.",
    "fuente": "https://www.upm.es/comun_gauss/publico/guias/2025-26/2S/GA_10II_105000159_2S_2025-26.pdf",
@@ -479,15 +481,25 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "fundamentos-programacion"
+    "fundamentos-programacion",
+    "sistemas-operativos"
    ],
-   "cobertura": "parte",
-   "falta": "La terminal de Unix y los scripts en Bash.",
+   "cobertura": "completa",
+   "falta": null,
    "explicacion": "Escribir programas en C, un lenguaje que está muy cerca de la máquina. Se aprende también a manejar la terminal de Unix y a juntar órdenes en pequeños archivos que hacen el trabajo solos.",
    "fuente": "https://www.upm.es/comun_gauss/publico/guias/2025-26/1S/GA_10II_105000016_1S_2025-26.pdf",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "la programación en C",
+     "en": "programming in C"
+    },
+    {
+     "es": "la terminal y los guiones, en los temas 3 a 5",
+     "en": "the terminal and scripts, in topics 3 to 5"
+    }
+   ],
    "explicacionEn": "Writing programs in C, a language that is very close to the machine. You also learn to use the Unix terminal and to put commands together in small files that do the work by themselves.",
-   "faltaEn": "The Unix terminal and Bash scripts.",
+   "faltaEn": null,
    "notaEn": null
   },
   {
@@ -561,15 +573,25 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
+    "estructura-computadores",
     "fundamentos-computadores"
    ],
    "cobertura": "parte",
-   "falta": "Los modos de direccionamiento, las subrutinas, la unidad de control microprogramada y los periféricos.",
+   "falta": "El ensamblador del procesador MC88110, los monitores y las conexiones por línea serie y Ethernet.",
    "explicacion": "Cómo ejecuta un ordenador cada instrucción, paso a paso. Se escriben programas en ensamblador, se diseña la parte que da las órdenes y se conocen los discos, las pantallas y otros aparatos.",
    "fuente": "https://www.upm.es/comun_gauss/publico/guias/2025-26/1S/GA_10II_105000026_1S_2025-26.pdf",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "el ensamblador, el procesador y la aritmética",
+     "en": "assembly, the processor and arithmetic"
+    },
+    {
+     "es": "cómo se representan los números y los textos, en los temas 2 a 6",
+     "en": "how numbers and text are represented, in topics 2 to 6"
+    }
+   ],
    "explicacionEn": "How a computer carries out each instruction, step by step. You write programs in assembly, design the part that gives the orders and get to know disks, screens and other devices.",
-   "faltaEn": "Addressing modes, subroutines, the microprogrammed control unit and peripherals.",
+   "faltaEn": "The assembly language of the MC88110 processor, monitors, and serial and Ethernet connections.",
    "notaEn": null
   },
   {
@@ -681,14 +703,26 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "sistemas-operativos",
+    "diseno-sistemas-operativos"
+   ],
+   "cobertura": "parte",
+   "falta": "La descripción formal de lo que se comparte y la programación en Java, también con paso de mensajes.",
    "explicacion": "Evitar que dos partes de un programa se estorben cuando trabajan a la vez. Primero se describe con precisión qué comparten y después se programa en Java de varias maneras.",
    "fuente": "https://www.upm.es/comun_gauss/publico/guias/2025-26/2S/GA_10II_105000018_2S_2025-26.pdf",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "los hilos, la exclusión mutua, los semáforos y los interbloqueos",
+     "en": "threads, mutual exclusion, semaphores and deadlocks"
+    },
+    {
+     "es": "los monitores, en el tema 22",
+     "en": "monitors, in topic 22"
+    }
+   ],
    "explicacionEn": "Preventing two parts of a program from getting in each other's way when they work at the same time. First you describe precisely what they share and then program it in Java in several ways.",
-   "faltaEn": null,
+   "faltaEn": "The formal description of what is shared, and programming in Java, also with message passing.",
    "notaEn": null
   },
   {
@@ -996,8 +1030,10 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "Pide programar en C y manejarse con la terminal de Unix.",
-   "nuestras": [],
-   "cobertura": "ninguna",
+   "nuestras": [
+    "sistemas-operativos"
+   ],
+   "cobertura": "completa",
    "falta": null,
    "explicacion": "Qué servicios ofrece el sistema operativo a los programas y cómo se piden. Se practica con archivos, procesos y memoria, y con las trampas que aparecen cuando varios procesos se esperan entre sí.",
    "fuente": "https://www.upm.es/comun_gauss/publico/guias/2025-26/1S/GA_10II_105000156_1S_2025-26.pdf",

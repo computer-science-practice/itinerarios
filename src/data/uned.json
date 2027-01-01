@@ -323,15 +323,25 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
+    "estructura-computadores",
     "fundamentos-computadores"
    ],
-   "cobertura": "parte",
-   "falta": "El detalle de la memoria caché, de la entrada y salida y de los buses, y la microprogramación. La nuestra sirve para los circuitos, la aritmética y un procesador sencillo.",
+   "cobertura": "completa",
+   "falta": null,
    "explicacion": "Las piezas de un ordenador y cómo se conectan: memoria, entrada y salida, unidad de cálculo y procesador. Se aprende a diseñar los circuitos que ejecutan cada instrucción.",
    "fuente": "https://www.uned.es/universidad/inicio/estudios/grados/grado-en-ingenieria-informatica/asignaturas.html?codTitulacion=7101&codAsignatura=71901066",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "los buses, la memoria, la entrada y salida, la aritmética y el control",
+     "en": "buses, memory, input and output, arithmetic and control"
+    },
+    {
+     "es": "los circuitos y los diagramas ASM, en los temas 10 a 17",
+     "en": "circuits and ASM charts, in topics 10 to 17"
+    }
+   ],
    "explicacionEn": "The parts of a computer and how they are connected: memory, input and output, arithmetic unit and processor. You learn to design the circuits that execute each instruction.",
-   "faltaEn": "The details of cache memory, input and output and buses, and microprogramming. Ours is useful for circuits, arithmetic and a simple processor.",
+   "faltaEn": null,
    "notaEn": null
   },
   {
@@ -571,14 +581,26 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "sistemas-operativos",
+    "diseno-sistemas-operativos"
+   ],
+   "cobertura": "parte",
+   "falta": "La autenticación, los programas maliciosos y los sistemas confiables.",
    "explicacion": "El programa que manda sobre todos los demás: reparte el procesador, la memoria y los discos. Explica qué pasa cuando varios programas se esperan unos a otros y cómo evitar que se queden bloqueados.",
    "fuente": "https://www.uned.es/universidad/inicio/estudios/grados/grado-en-ingenieria-informatica/asignaturas.html?codTitulacion=7101&codAsignatura=71902048",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "los procesos, la memoria, la entrada y salida y los archivos",
+     "en": "processes, memory, input and output, and files"
+    },
+    {
+     "es": "la planificación, el reparto de la memoria y los interbloqueos, en los temas 7 a 12 y 23",
+     "en": "scheduling, memory allocation and deadlocks, in topics 7 to 12 and 23"
+    }
+   ],
    "explicacionEn": "The program that is in charge of all the others: it shares out the processor, the memory and the disks. It explains what happens when several programs wait for each other and how to stop them getting stuck.",
-   "faltaEn": null,
+   "faltaEn": "Authentication, malicious software and trusted systems.",
    "notaEn": null
   },
   {
@@ -803,14 +825,26 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "diseno-sistemas-operativos",
+    "sistemas-operativos"
+   ],
+   "cobertura": "parte",
+   "falta": "La gestión de usuarios, los planificadores de otros UNIX y la comunicación entre procesos de System V.",
    "explicacion": "UNIX por dentro y por fuera: cómo están hechos sus procesos, su memoria y sus archivos, y cómo se administra. Se practica con órdenes del sistema y con programas en C.",
    "fuente": "https://www.uned.es/universidad/inicio/estudios/grados/grado-en-ingenieria-informatica/asignaturas.html?codTitulacion=7101&codAsignatura=71013012",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "cómo está hecho el sistema por dentro",
+     "en": "how the system is built inside"
+    },
+    {
+     "es": "las órdenes, los guiones, las señales y crear procesos, en los temas 3 a 7 y 10",
+     "en": "commands, scripts, signals and creating processes, in topics 3 to 7 and 10"
+    }
+   ],
    "explicacionEn": "UNIX inside and out: how its processes, memory and files are built, and how it is administered. You practise with system commands and with programs in C.",
-   "faltaEn": null,
+   "faltaEn": "User management, the schedulers of other UNIX systems, and System V interprocess communication.",
    "notaEn": null
   },
   {
@@ -1309,15 +1343,17 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "Ayuda conocer HTML.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "interaccion-persona-ordenador"
+   ],
+   "cobertura": "parte",
+   "falta": "Los programas que se adaptan solos a cada persona y la evaluación de aplicaciones para móviles.",
    "explicacion": "Hacer páginas y aplicaciones que cualquiera pueda usar, también las personas con discapacidad. Se aprenden las recomendaciones internacionales y a comprobar con herramientas si una web las cumple.",
    "fuente": "https://www.uned.es/universidad/inicio/estudios/grados/grado-en-ingenieria-informatica/asignaturas.html?codTitulacion=7101&codAsignatura=71023105",
    "paraQue": [],
    "explicacionEn": "Making pages and applications that anyone can use, including people with disabilities. You learn the international recommendations and how to use tools to check whether a website meets them.",
-   "notaEn": "Knowing HTML helps.",
-   "faltaEn": null
+   "faltaEn": "Programs that adapt to each person by themselves, and the evaluation of mobile apps.",
+   "notaEn": "Knowing HTML helps."
   },
   {
    "id": "71023111",

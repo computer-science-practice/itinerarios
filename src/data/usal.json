@@ -363,15 +363,15 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "fundamentos-computadores"
+    "estructura-computadores"
    ],
    "cobertura": "parte",
-   "falta": "Los buses, las interrupciones, la entrada y salida y el ensamblador de un procesador real.",
+   "falta": "El ensamblador del procesador 6809 y los buses con detalle.",
    "explicacion": "Qué pasa dentro del procesador cuando ejecuta una instrucción y cómo se comunica con la memoria y con los demás aparatos. Se programa en ensamblador, el lenguaje más cercano a la máquina.",
    "fuente": "https://guias.usal.es/node/255104",
    "paraQue": [],
    "explicacionEn": "What happens inside the processor when it executes an instruction and how it communicates with the memory and other devices. You program in assembly, the language closest to the machine.",
-   "faltaEn": "Buses, interrupts, input and output, and the assembly language of a real processor.",
+   "faltaEn": "The assembly language of the 6809 processor, and buses in detail.",
    "notaEn": null
   },
   {
@@ -555,14 +555,26 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "sistemas-operativos",
+    "diseno-sistemas-operativos"
+   ],
+   "cobertura": "parte",
+   "falta": "La virtualización con detalle y el trabajo con la terminal de otro ordenador.",
    "explicacion": "Cómo reparte el sistema operativo el procesador y la memoria entre muchos programas a la vez. Se ve qué es un proceso, en qué orden se atienden y cómo un programa puede usar más memoria de la que hay.",
    "fuente": "https://guias.usal.es/node/255489",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "los procesos, la memoria, la terminal y las llamadas al sistema",
+     "en": "processes, memory, the terminal and system calls"
+    },
+    {
+     "es": "todas las formas de planificar, en los temas 7 a 9",
+     "en": "all the ways of scheduling, in topics 7 to 9"
+    }
+   ],
    "explicacionEn": "How the operating system shares the processor and memory among many programs at once. It covers what a process is, in what order processes are served and how a program can use more memory than there is.",
-   "faltaEn": null,
+   "faltaEn": "Virtualisation in detail, and working with the terminal of another computer.",
    "notaEn": null
   },
   {
@@ -741,14 +753,26 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "sistemas-operativos",
+    "diseno-sistemas-operativos"
+   ],
+   "cobertura": "parte",
+   "falta": "La programación en Windows con sus propias llamadas al sistema.",
    "explicacion": "Qué problemas aparecen cuando varios programas trabajan a la vez y comparten datos, y cómo coordinarlos sin que se queden bloqueados. Incluye también cómo maneja el sistema los discos y otros aparatos.",
    "fuente": "https://guias.usal.es/node/255513",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "la exclusión mutua, los semáforos y la comunicación entre procesos",
+     "en": "mutual exclusion, semaphores and communication between processes"
+    },
+    {
+     "es": "los discos, los sistemas de archivos y los interbloqueos a fondo, en los temas 14 a 23",
+     "en": "disks, file systems and deadlocks in depth, in topics 14 to 23"
+    }
+   ],
    "explicacionEn": "The problems that appear when several programs work at once and share data, and how to coordinate them without them getting stuck. It also includes how the system handles disks and other devices.",
-   "faltaEn": null,
+   "faltaEn": "Programming in Windows with its own system calls.",
    "notaEn": null
   },
   {
@@ -924,14 +948,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "interaccion-persona-ordenador"
+   ],
+   "cobertura": "parte",
+   "falta": "Los programas para trabajar en grupo, la adaptación a otros idiomas y la programación de interfaces.",
    "explicacion": "Diseñar programas que la gente entienda y use sin esfuerzo. Parte de cómo percibimos y recordamos, sigue con prototipos y accesibilidad, y termina probando el diseño con personas reales.",
    "fuente": "https://guias.usal.es/node/255570",
    "paraQue": [],
    "explicacionEn": "Designing programs that people understand and use without effort. It starts with how we perceive and remember, continues with prototypes and accessibility, and ends by testing the design with real people.",
-   "faltaEn": null,
+   "faltaEn": "Programs for working in groups, adapting to other languages, and programming interfaces.",
    "notaEn": null
   },
   {
@@ -1162,15 +1188,25 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "seguridad-redes"
+    "seguridad-redes",
+    "sistemas-operativos"
    ],
    "cobertura": "parte",
-   "falta": "Los usuarios y permisos del sistema operativo, las normas de gestión de la seguridad y la programación segura.",
+   "falta": "Las normas de gestión de la seguridad y la programación segura.",
    "explicacion": "Proteger ordenadores, redes y datos: cifrado, firmas, control de acceso, cortafuegos y programas maliciosos. Se aprende tanto a poner las defensas como a reconocer los puntos débiles.",
    "fuente": "https://guias.usal.es/node/255761",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "el cifrado, las firmas y la defensa de la red",
+     "en": "encryption, signatures and network defence"
+    },
+    {
+     "es": "los usuarios y los permisos, en los temas 3 y 16",
+     "en": "users and permissions, in topics 3 and 16"
+    }
+   ],
    "explicacionEn": "Protecting computers, networks and data: encryption, signatures, access control, firewalls and malicious software. You learn both to set up the defences and to recognise the weak points.",
-   "faltaEn": "Operating system users and permissions, security management standards and secure programming.",
+   "faltaEn": "Security management standards and secure programming.",
    "notaEn": null
   },
   {

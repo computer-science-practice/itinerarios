@@ -190,15 +190,25 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "fundamentos-computadores"
+    "fundamentos-computadores",
+    "estructura-computadores"
    ],
-   "cobertura": "parte",
-   "falta": "Los modos de direccionamiento y la codificación de las instrucciones con detalle.",
+   "cobertura": "completa",
+   "falta": null,
    "explicacion": "Cómo se escriben los números y las letras con ceros y unos, y qué circuitos los manejan. Se termina viendo cómo sigue el procesador las órdenes de un programa en ensamblador.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11542&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "los números, los circuitos y un procesador sencillo",
+     "en": "numbers, circuits and a simple processor"
+    },
+    {
+     "es": "los modos de direccionamiento y la codificación de instrucciones, en los temas 4 y 11",
+     "en": "addressing modes and instruction encoding, in topics 4 and 11"
+    }
+   ],
    "explicacionEn": "How numbers and letters are written with zeros and ones, and which circuits handle them. It ends by looking at how the processor follows the orders of an assembly program.",
-   "faltaEn": "Addressing modes and instruction encoding in detail.",
+   "faltaEn": null,
    "notaEn": null
   },
   {
@@ -547,15 +557,15 @@
    "bloques": [],
    "nota": "Anual.",
    "nuestras": [
-    "fundamentos-computadores"
+    "estructura-computadores"
    ],
    "cobertura": "parte",
-   "falta": "La segmentación con detalle, la aritmética de coma flotante por dentro, los periféricos y las interconexiones.",
+   "falta": "Los periféricos con detalle.",
    "explicacion": "Desmontar un ordenador, pieza a pieza, a lo largo de todo un curso. Se estudian el procesador, los circuitos que calculan, las memorias y la conexión con los aparatos externos.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11552&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
    "paraQue": [],
    "explicacionEn": "Taking a computer apart, piece by piece, over a whole year. It studies the processor, the circuits that calculate, memories and the connection with external devices.",
-   "faltaEn": "Pipelining in detail, the inner workings of floating-point arithmetic, peripherals and interconnections.",
+   "faltaEn": "Peripherals in detail.",
    "notaEn": "It lasts the whole year."
   },
   {
@@ -661,14 +671,26 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "sistemas-operativos",
+    "diseno-sistemas-operativos"
+   ],
+   "cobertura": "parte",
+   "falta": "El sistema de archivos de Minix.",
    "explicacion": "Lo que hace el sistema operativo mientras usas el ordenador. Se programa en C y en Bash para crear procesos, coordinar hilos y manejar archivos, y se estudia el reparto de la memoria.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11561&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "los procesos, los hilos, la memoria y los archivos, con sus prácticas en C",
+     "en": "processes, threads, memory and files, with practicals in C"
+    },
+    {
+     "es": "la planificación y cuántos marcos dar a cada proceso, en los temas 7, 8 y 12",
+     "en": "scheduling and how many frames to give each process, in topics 7, 8 and 12"
+    }
+   ],
    "explicacionEn": "What the operating system does while you use the computer. You program in C and Bash to create processes, coordinate threads and handle files, and study how memory is shared out.",
-   "faltaEn": null,
+   "faltaEn": "The Minix file system.",
    "notaEn": null
   },
   {
@@ -803,8 +825,10 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
+   "nuestras": [
+    "interaccion-persona-ordenador"
+   ],
+   "cobertura": "completa",
    "falta": null,
    "explicacion": "Por qué algunos aparatos desesperan y otros se usan sin pensar. Se estudia a las personas y sus tareas, se diseña la pantalla en papel y en el ordenador y se evalúa con usuarios.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11556&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
@@ -840,14 +864,26 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "sistemas-operativos",
+    "diseno-sistemas-operativos"
+   ],
+   "cobertura": "parte",
+   "falta": "La programación en Java y los sistemas repartidos entre varios ordenadores.",
    "explicacion": "Coordinar tareas que ocurren al mismo tiempo, primero en Java y después entre ordenadores. Se evita que se bloqueen o que estropeen los datos comunes, y se atiende a los plazos.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11562&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "los hilos, la exclusión mutua, los semáforos y los interbloqueos",
+     "en": "threads, mutual exclusion, semaphores and deadlocks"
+    },
+    {
+     "es": "los monitores y las tareas con plazo, en los temas 8, 9 y 22",
+     "en": "monitors and tasks with deadlines, in topics 8, 9 and 22"
+    }
+   ],
    "explicacionEn": "Coordinating tasks that happen at the same time, first in Java and then between computers. You prevent them from blocking each other or spoiling shared data, and pay attention to deadlines.",
-   "faltaEn": null,
+   "faltaEn": "Programming in Java, and systems spread over several computers.",
    "notaEn": null
   },
   {
@@ -993,10 +1029,11 @@
    "nota": null,
    "nuestras": [
     "ingenieria-software",
-    "diseno-software"
+    "diseno-software",
+    "interaccion-persona-ordenador"
    ],
    "cobertura": "parte",
-   "falta": "El diseño de la interfaz y los tipos de pruebas con detalle.",
+   "falta": "Los tipos de pruebas con detalle.",
    "explicacion": "Los métodos para crear programas de calidad entre varias personas. Se dibujan diagramas en UML, se separa la aplicación en tres capas y se diseña cada una, con sus pruebas.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11555&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",
    "paraQue": [
@@ -1007,10 +1044,14 @@
     {
      "es": "la arquitectura en tres capas y el diseño",
      "en": "three-layer architecture and design"
+    },
+    {
+     "es": "el diseño de la interfaz, en los temas 8 a 12",
+     "en": "interface design, in topics 8 to 12"
     }
    ],
    "explicacionEn": "The methods for creating quality programs among several people. You draw UML diagrams, separate the application into three layers and design each one, with its tests.",
-   "faltaEn": "Interface design and types of testing in detail.",
+   "faltaEn": "The types of tests in detail.",
    "notaEn": null
   },
   {
@@ -2930,8 +2971,10 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
+   "nuestras": [
+    "interaccion-persona-ordenador"
+   ],
+   "cobertura": "completa",
    "falta": null,
    "explicacion": "Poner a la persona en el centro desde el primer día de un proyecto. Se investiga quién usará la aplicación, se crean personajes y escenarios, y se diseña y se evalúa con ellos en mente.",
    "fuente": "https://www.upv.es/pls/oalu/sic_gdoc.get_content?P_ASI=11613&P_IDIOMA=c&P_VISTA=MSE&P_TIT=156&P_CACA=2026&P_CONTENT=conocimientos",

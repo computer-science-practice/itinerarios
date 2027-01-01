@@ -228,15 +228,25 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "fundamentos-computadores"
+    "fundamentos-computadores",
+    "estructura-computadores"
    ],
-   "cobertura": "parte",
-   "falta": "Los modos de direccionamiento.",
+   "cobertura": "completa",
+   "falta": null,
    "explicacion": "Cómo se representa la información con ceros y unos y cómo se construyen los circuitos que la manejan. Al final aparecen las primeras instrucciones en ensamblador, el lenguaje más cercano a la máquina.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/05GIIN%20Guia%20Didactica_Fundamentos%20de%20Computadores.pdf",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "la representación de la información y los circuitos",
+     "en": "the representation of information and circuits"
+    },
+    {
+     "es": "los modos de direccionamiento, en el tema 4",
+     "en": "addressing modes, in topic 4"
+    }
+   ],
    "explicacionEn": "How information is represented with zeros and ones and how the circuits that handle it are built. At the end come the first instructions in assembly, the language closest to the machine.",
-   "faltaEn": "Addressing modes.",
+   "faltaEn": null,
    "notaEn": null
   },
   {
@@ -474,8 +484,10 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "La guía enlazada es la del grado en Bioinformática, que la sitúa en primero; aquí va en segundo, por el orden del plan.",
-   "nuestras": [],
-   "cobertura": "ninguna",
+   "nuestras": [
+    "sistemas-operativos"
+   ],
+   "cobertura": "completa",
    "falta": null,
    "explicacion": "El programa que reparte los recursos del ordenador entre todos los demás. Se ve cómo se turnan los procesos, cómo se aprovecha la memoria y cómo se organizan los archivos.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/09GBIF_Sistemas%20Operativos.pdf",
@@ -509,15 +521,15 @@
    ],
    "nota": null,
    "nuestras": [
-    "fundamentos-computadores"
+    "estructura-computadores"
    ],
    "cobertura": "parte",
-   "falta": "Casi todo: los procedimientos en ensamblador, la memoria caché y la virtual, los discos, las interrupciones, los buses y la segmentación. La nuestra sirve para el procesador y para empezar con el ensamblador.",
+   "falta": "Los discos ópticos y el detalle de buses concretos, como SCSI, FireWire y SATA.",
    "explicacion": "El ordenador visto desde sus instrucciones: cuáles entiende, cómo se programa en ensamblador y qué ocurre dentro al ejecutarlas. También la memoria, los buses y la conexión con el exterior.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/12GIIN%20Guia%20Didactica_Estructura%20de%20Computadores.pdf",
    "paraQue": [],
    "explicacionEn": "The computer seen from its instructions: which ones it understands, how to program it in assembly and what happens inside when they run. It also covers memory, buses and the connection with the outside.",
-   "faltaEn": "Almost everything: procedures in assembly, cache and virtual memory, disks, interrupts, buses and pipelining. Ours is useful for the processor and for getting started with assembly.",
+   "faltaEn": "Optical disks, and the details of specific buses such as SCSI, FireWire and SATA.",
    "notaEn": null
   },
   {
@@ -578,14 +590,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "interaccion-persona-ordenador"
+   ],
+   "cobertura": "parte",
+   "falta": "La programación de interfaces, la visualización de datos y la adaptación a otros idiomas.",
    "explicacion": "Diseñar pantallas que las personas entiendan a la primera. Se estudia cómo percibe y se equivoca quien las usa, cómo se programan y cómo se evalúa si son cómodas y accesibles.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/14GIIN%20Guia%20Didactica_Interfaces%20Usuario-Computador.pdf",
    "paraQue": [],
    "explicacionEn": "Designing screens that people understand straight away. It studies how users perceive and make mistakes, how screens are programmed and how to assess whether they are comfortable and accessible.",
-   "faltaEn": null,
+   "faltaEn": "Programming interfaces, data visualisation and adapting to other languages.",
    "notaEn": null
   },
   {
@@ -786,15 +800,30 @@
    ],
    "nota": null,
    "nuestras": [
+    "sistemas-operativos",
+    "diseno-sistemas-operativos",
     "redes-computadores"
    ],
    "cobertura": "parte",
-   "falta": "Casi todo: los procesos, los hilos, los semáforos, los monitores y las tuberías. La nuestra sirve para los sockets y la invocación remota.",
+   "falta": "La programación de los hilos en Java.",
    "explicacion": "Programas que hacen varias cosas a la vez, en un mismo ordenador o repartidas entre varios. Lo difícil es que no se estorben al compartir datos, y se practica con C, Java y Unix.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/19GIIN%20Guia%20Didactica_Sistemas%20Concurrentes%20y%20Distribuidos.pdf",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "los hilos, la exclusión mutua, los semáforos y los interbloqueos",
+     "en": "threads, mutual exclusion, semaphores and deadlocks"
+    },
+    {
+     "es": "los monitores, en el tema 22",
+     "en": "monitors, in topic 22"
+    },
+    {
+     "es": "los sockets y la invocación remota",
+     "en": "sockets and remote invocation"
+    }
+   ],
    "explicacionEn": "Programs that do several things at once, on a single computer or spread across several. The hard part is keeping them from getting in each other's way when sharing data; it is practised with C, Java and Unix.",
-   "faltaEn": "Almost everything: processes, threads, semaphores, monitors and pipes. Ours is useful for sockets and remote invocation.",
+   "faltaEn": "Programming threads in Java.",
    "notaEn": null
   },
   {
@@ -853,10 +882,11 @@
    "nota": null,
    "nuestras": [
     "programacion-orientada-objetos",
-    "diseno-software"
+    "diseno-software",
+    "interaccion-persona-ordenador"
    ],
    "cobertura": "parte",
-   "falta": "La depuración, la documentación del código y los conceptos básicos del diseño de interfaces.",
+   "falta": "La depuración y la documentación del código.",
    "explicacion": "Hacer una aplicación completa en Java, del dibujo de las clases al código. Se separa la pantalla, la lógica y los datos en capas, y se aprende a encontrar fallos y a documentar lo hecho.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/21GIIN%20Guia%20Didactica_Proyectos%20de%20Programacion.pdf",
    "paraQue": [
@@ -867,10 +897,14 @@
     {
      "es": "las capas y los patrones",
      "en": "layers and patterns"
+    },
+    {
+     "es": "las bases del diseño de interfaces, en los temas 8 a 12",
+     "en": "the basics of interface design, in topics 8 to 12"
     }
    ],
    "explicacionEn": "Building a complete application in Java, from the class diagram to the code. Screen, logic and data are separated into layers, and you learn to find faults and to document your work.",
-   "faltaEn": "Debugging, code documentation and the basic concepts of interface design.",
+   "faltaEn": "Debugging and documenting the code.",
    "notaEn": null
   },
   {
@@ -893,14 +927,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "estructura-computadores"
+   ],
+   "cobertura": "parte",
+   "falta": "Las macros en ensamblador y los computadores paralelos.",
    "explicacion": "Qué hace que un ordenador sea más rápido que otro y cómo se mide. Repasa el ensamblador, las memorias y las instrucciones, y explica cómo se empieza una antes de acabar la anterior.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/22GIIN_Arquitectura_de_Computadores.pdf",
    "paraQue": [],
    "explicacionEn": "What makes one computer faster than another and how it is measured. It reviews assembly, memory and instructions, and explains how one instruction is started before the previous one has finished.",
-   "faltaEn": null,
+   "faltaEn": "Assembly macros and parallel computers.",
    "notaEn": null
   },
   {
@@ -1279,14 +1315,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "interaccion-persona-ordenador"
+   ],
+   "cobertura": "parte",
+   "falta": "La arquitectura de un sistema interactivo y las herramientas para crear interfaces.",
    "explicacion": "Pensar cómo se relacionan las personas con un programa antes de dibujar sus pantallas. Trata estilos, guías de diseño y herramientas, y distingue entre que algo sea fácil de usar y que sea accesible.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/46GIIN%20Guia%20Didactica_Diseno%20de%20Interfaces%20para%20Software.pdf",
    "paraQue": [],
    "explicacionEn": "Thinking about how people interact with a program before drawing its screens. It covers styles, design guidelines and tools, and distinguishes between something being easy to use and being accessible.",
-   "faltaEn": null,
+   "faltaEn": "The architecture of an interactive system, and the tools for creating interfaces.",
    "notaEn": null
   },
   {
@@ -1559,14 +1597,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "interaccion-persona-ordenador"
+   ],
+   "cobertura": "parte",
+   "falta": "Las herramientas para programar interfaces.",
    "explicacion": "Construir programas contando con las personas desde el principio. Se averigua qué necesitan, se hacen prototipos rápidos para probar ideas y se mide si el resultado es cómodo de usar.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/62GIIN%20Guia%20Didactica_%20Desarrollo%20de%20Sistemas%20Interactivos.pdf",
    "paraQue": [],
    "explicacionEn": "Building programs with people involved from the start. You find out what they need, make quick prototypes to test ideas and measure whether the result is comfortable to use.",
-   "faltaEn": null,
+   "faltaEn": "The tools for programming interfaces.",
    "notaEn": null
   },
   {
@@ -1627,12 +1667,24 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
+   "nuestras": [
+    "diseno-sistemas-operativos",
+    "sistemas-operativos"
+   ],
+   "cobertura": "completa",
    "falta": null,
    "explicacion": "El sistema operativo por dentro, desde que se enciende el ordenador. Se mira cómo entran los programas en el núcleo, cómo reparte la memoria y cómo se le añaden funciones nuevas.",
    "fuente": "https://www.universidadviu.com/sites/universidadviu.com/files/media_files/30GIIN%20Guia%20Didactica_Sistemas%20Operativos%20Avanzados.pdf",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "el núcleo por dentro, del arranque a los archivos",
+     "en": "the kernel inside, from booting to files"
+    },
+    {
+     "es": "la memoria compartida, en el tema 23",
+     "en": "shared memory, in topic 23"
+    }
+   ],
    "explicacionEn": "The operating system from the inside, starting when the computer is switched on. It looks at how programs enter the kernel, how it shares out memory and how new functions are added to it.",
    "faltaEn": null,
    "notaEn": null

@@ -525,8 +525,10 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
+   "nuestras": [
+    "interaccion-persona-ordenador"
+   ],
+   "cobertura": "completa",
    "falta": null,
    "explicacion": "Cómo diseñar una web o una aplicación que la gente entienda a la primera. Se investiga quién la va a usar, se hace un prototipo sencillo y se prueba con personas, cuidando también la accesibilidad.",
    "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.590&Context=3&Locale=es",
@@ -776,15 +778,15 @@
    "bloques": [],
    "nota": "Un apartado exige haber cursado programación y otro solo lo recomienda; no dice cuál de las asignaturas.",
    "nuestras": [
-    "fundamentos-computadores"
+    "estructura-computadores"
    ],
    "cobertura": "parte",
-   "falta": "El detalle de las instrucciones, de la memoria caché y de la entrada y salida, la unidad de control y el ensamblador de un procesador real. La nuestra sirve de punto de partida.",
+   "falta": "El procesador teórico con el que se hace una parte de los ejercicios: los nuestros usan procesadores reales.",
    "explicacion": "Cómo ejecuta un procesador cada instrucción, cómo se organiza la memoria para que no lo frene y cómo se comunica con los demás aparatos. Se practica mezclando C y ensamblador.",
    "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.573&Context=3&Locale=es",
    "paraQue": [],
    "explicacionEn": "How a processor executes each instruction, how memory is organised so that it does not slow it down and how it communicates with other devices. You practise by mixing C and assembly.",
-   "faltaEn": "The details of instructions, cache memory and input and output, the control unit and the assembly language of a real processor. Ours serves as a starting point.",
+   "faltaEn": "The theoretical processor used in some of the exercises: ours use real processors.",
    "notaEn": "One section requires having taken programming and another only recommends it; it does not say which of the subjects."
   },
   {
@@ -891,8 +893,10 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
+   "nuestras": [
+    "sistemas-operativos"
+   ],
+   "cobertura": "completa",
    "falta": null,
    "explicacion": "Qué hace el sistema operativo por los programas: repartir el procesador y la memoria, ordenar los archivos y coordinar lo que ocurre a la vez. Se combina la teoría con prácticas en un sistema de la familia UNIX.",
    "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.566&Context=3&Locale=es",
@@ -1500,8 +1504,10 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
+   "nuestras": [
+    "diseno-sistemas-operativos"
+   ],
+   "cobertura": "completa",
    "falta": null,
    "explicacion": "El sistema operativo por dentro: cómo está organizado su núcleo y con qué criterios reparte el procesador, la memoria y los discos. En las prácticas se modifica el propio código de Linux.",
    "fuente": "https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=75.577&Context=3&Locale=es",

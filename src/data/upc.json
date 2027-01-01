@@ -325,15 +325,25 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
+    "estructura-computadores",
     "fundamentos-computadores"
    ],
    "cobertura": "parte",
-   "falta": "La programación en ensamblador de MIPS, la memoria caché, la memoria virtual y las excepciones.",
+   "falta": "El ensamblador de MIPS: nosotros programamos en x86-64 y explicamos RISC-V, que se le parece mucho.",
    "explicacion": "Qué hace la máquina cuando ejecuta un programa. Se traducen bucles y funciones a las instrucciones del procesador, y se estudia cómo se guardan los datos y por qué la memoria se organiza en niveles.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/EC",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "el ensamblador, la memoria y las excepciones",
+     "en": "assembly, memory and exceptions"
+    },
+    {
+     "es": "cómo se representan los números y los textos, en los temas 2 a 6",
+     "en": "how numbers and text are represented, in topics 2 to 6"
+    }
+   ],
    "explicacionEn": "What the machine does when it runs a program. You translate loops and functions into processor instructions, and study how data is stored and why memory is organised in levels.",
-   "faltaEn": "Programming in MIPS assembly language, cache memory, virtual memory and exceptions.",
+   "faltaEn": "MIPS assembly: we program in x86-64 and explain RISC-V, which is very similar.",
    "notaEn": null
   },
   {
@@ -620,8 +630,10 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
+   "nuestras": [
+    "sistemas-operativos"
+   ],
+   "cobertura": "completa",
    "falta": null,
    "explicacion": "El programa que reparte el ordenador entre todos los demás. Se ve cómo decide a quién le toca usar el procesador, cómo reparte la memoria y cómo guarda los ficheros en el disco.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/SO",
@@ -723,15 +735,17 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "Su guía pide lo aprendido en Matemáticas II, pero el álgebra lineal que necesita se da en Matemáticas I.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "interaccion-persona-ordenador"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: los modelos de color, la programación con Qt, los gráficos en dos y tres dimensiones, y las tarjetas gráficas. La nuestra sirve para diseñar interfaces y evaluarlas.",
    "explicacion": "Diseñar pantallas que la gente entienda a la primera y comprobar que funcionan con usuarios reales. También se programan ventanas y se dibujan objetos en tres dimensiones.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/IDI",
    "paraQue": [],
    "explicacionEn": "Designing screens that people understand first time and checking that they work with real users. You also program windows and draw objects in three dimensions.",
-   "notaEn": "Its guide asks for what is learnt in Matemáticas II, but the linear algebra it needs is taught in Matemáticas I.",
-   "faltaEn": null
+   "faltaEn": "Almost everything: colour models, programming with Qt, two- and three-dimensional graphics, and graphics cards. Ours is useful for designing and evaluating interfaces.",
+   "notaEn": "Its guide asks for what is learnt in Matemáticas II, but the linear algebra it needs is taught in Matemáticas I."
   },
   {
    "id": "IES",
@@ -1357,14 +1371,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "diseno-sistemas-operativos"
+   ],
+   "cobertura": "parte",
+   "falta": "Los sockets, los modelos de concurrencia en servidores y los sistemas de archivos de los contenedores.",
    "explicacion": "Mirar dentro del núcleo del sistema operativo y modificar su código. Se ve cómo protege la máquina, cómo reparte la memoria y cómo salta de un programa a otro sin que se note.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/SOA",
    "paraQue": [],
    "explicacionEn": "Looking inside the core of the operating system and modifying its code. You see how it protects the machine, how it shares out memory and how it jumps from one program to another without anyone noticing.",
-   "faltaEn": null,
+   "faltaEn": "Sockets, concurrency models in servers, and container file systems.",
    "notaEn": null
   },
   {
@@ -2050,14 +2066,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "diseno-sistemas-operativos"
+   ],
+   "cobertura": "parte",
+   "falta": "Programar por dentro las piezas de un sistema operativo y medir su rendimiento.",
    "explicacion": "Escribir partes de un sistema operativo propio. Se programa cómo arranca la máquina, cómo atiende las peticiones de los programas y cómo reparte la memoria, y se mide lo bien que funciona.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/SO2",
    "paraQue": [],
    "explicacionEn": "Writing parts of your own operating system. You program how the machine starts up, how it deals with requests from programs and how it shares out memory, and measure how well it works.",
-   "faltaEn": null,
+   "faltaEn": "Programming the internal parts of an operating system and measuring its performance.",
    "notaEn": null
   },
   {
@@ -2125,15 +2143,17 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "Basta con una de las dos: Sistemas operativos II o Sistemas operativos avanzados.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "diseno-sistemas-operativos"
+   ],
+   "cobertura": "parte",
+   "falta": "La virtualización, los móviles, el gasto de energía y la gestión de una instalación.",
    "explicacion": "Ideas avanzadas para quien ya conoce un sistema operativo por dentro. Se comparan distintas formas de construirlo y de coordinar programas que se ejecutan a la vez, y se mide su calidad.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/CASO",
    "paraQue": [],
    "explicacionEn": "Advanced ideas for those who already know an operating system from the inside. You compare different ways of building one and of coordinating programs that run at the same time, and measure their quality.",
-   "notaEn": "One of the two is enough: Sistemas operativos II or Sistemas operativos avanzados.",
-   "faltaEn": null
+   "faltaEn": "Virtualisation, mobile devices, energy use and managing an installation.",
+   "notaEn": "One of the two is enough: Sistemas operativos II or Sistemas operativos avanzados."
   },
   {
    "id": "CPD",
@@ -2810,14 +2830,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "diseno-sistemas-operativos"
+   ],
+   "cobertura": "parte",
+   "falta": "Los programas que reparten el trabajo entre servidores, los datos copiados en varias máquinas y los programas maliciosos.",
    "explicacion": "Por qué una aplicación que atiende a mucha gente va lenta, y qué tiene que ver el sistema operativo. Se estudia cómo reparte el procesador, la memoria y los discos, y cómo aprovecharlo.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/SOAD",
    "paraQue": [],
    "explicacionEn": "Why an application that serves many people is slow, and what the operating system has to do with it. You study how it shares out the processor, memory and disks, and how to take advantage of it.",
-   "faltaEn": null,
+   "faltaEn": "Programs that share work among servers, data copied on several machines, and malicious software.",
    "notaEn": null
   },
   {
@@ -3366,14 +3388,16 @@
    "incompatibles": [],
    "bloques": [],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "estructura-computadores"
+   ],
+   "cobertura": "parte",
+   "falta": "Casi todo: los procesadores de cada época, las placas base, las tarjetas gráficas y los programas que miden el rendimiento. La nuestra sirve para las memorias, los discos y los buses.",
    "explicacion": "Las piezas de un ordenador de sobremesa, una a una: procesador, memoria, placa, tarjeta gráfica y discos. Se compara lo que ofrecen y se piensa en su efecto sobre el medio ambiente.",
    "fuente": "https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios/asignaturas/APC",
    "paraQue": [],
    "explicacionEn": "The parts of a desktop computer, one by one: processor, memory, motherboard, graphics card and disks. You compare what they offer and think about their effect on the environment.",
-   "faltaEn": null,
+   "faltaEn": "Almost everything: the processors of each era, motherboards, graphics cards and the programs that measure performance. Ours is useful for memories, disks and buses.",
    "notaEn": null
   },
   {

@@ -223,15 +223,25 @@
    "bloques": [],
    "nota": null,
    "nuestras": [
-    "fundamentos-computadores"
+    "fundamentos-computadores",
+    "estructura-computadores"
    ],
    "cobertura": "parte",
-   "falta": "El ensamblador de RISC-V, el procesador segmentado, las excepciones y la línea de comandos.",
+   "falta": "La programación en RISC-V con detalle y la línea de comandos.",
    "explicacion": "De los circuitos al procesador completo. Se escribe en el lenguaje de la propia máquina, se diseña un procesador sencillo y se ve cómo acelerarlo para que empiece una orden antes de acabar la anterior.",
    "fuente": "https://fichas.fdi.ucm.es/fichas/6?cod=081W&asignatura=45",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "los circuitos y un procesador sencillo",
+     "en": "circuits and a simple processor"
+    },
+    {
+     "es": "el ensamblador, la segmentación y las excepciones, en los temas 3 a 16 y 22",
+     "en": "assembly, pipelining and exceptions, in topics 3 to 16 and 22"
+    }
+   ],
    "explicacionEn": "From circuits to a complete processor. You write in the machine's own language, design a simple processor and see how to speed it up so that it starts one instruction before finishing the last.",
-   "faltaEn": "RISC-V assembly language, the pipelined processor, exceptions and the command line.",
+   "faltaEn": "Programming in RISC-V in detail, and the command line.",
    "notaEn": null
   },
   {
@@ -366,8 +376,10 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "El plan nuevo aún no publica su guía: la explicación se basa en la de una asignatura igual o parecida del plan anterior.",
-   "nuestras": [],
-   "cobertura": "ninguna",
+   "nuestras": [
+    "estructura-computadores"
+   ],
+   "cobertura": "completa",
    "falta": null,
    "explicacion": "Lo que rodea al procesador y decide si un ordenador va rápido. Se ve cómo se comunica con los aparatos, cómo la memoria guarda cerca lo que más se usa y cómo se ejecutan varias órdenes a la vez.",
    "fuente": null,
@@ -440,8 +452,10 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "El plan nuevo aún no publica su guía: la explicación se basa en la de una asignatura igual o parecida del plan anterior.",
-   "nuestras": [],
-   "cobertura": "ninguna",
+   "nuestras": [
+    "interaccion-persona-ordenador"
+   ],
+   "cobertura": "completa",
    "falta": null,
    "explicacion": "Por qué unas aplicaciones se usan sin pensar y otras desesperan. Se estudian los principios de un buen diseño, para que cualquiera pueda usarlo, también las personas con discapacidad.",
    "fuente": null,
@@ -630,8 +644,10 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "El grafo aconseja cursarla a la vez que Programación concurrente, y al revés. El plan nuevo aún no publica su guía: la explicación se basa en la de una asignatura igual o parecida del plan anterior.",
-   "nuestras": [],
-   "cobertura": "ninguna",
+   "nuestras": [
+    "sistemas-operativos"
+   ],
+   "cobertura": "completa",
    "falta": null,
    "explicacion": "Lo que hay entre los programas y la máquina, como Linux o Windows. Se ve cómo reparte el procesador y la memoria, cómo organiza los ficheros y cómo darle órdenes escritas.",
    "fuente": null,
@@ -702,15 +718,17 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "El plan nuevo aún no publica su guía: la explicación se basa en la de una asignatura igual o parecida del plan anterior.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "sistemas-operativos"
+   ],
+   "cobertura": "parte",
+   "falta": "La programación concurrente en Java y los monitores con detalle.",
    "explicacion": "Programas que hacen varias cosas a la vez y tienen que ponerse de acuerdo. Se aprende a evitar que dos partes cambien el mismo dato o que se queden esperándose para siempre.",
    "fuente": null,
    "paraQue": [],
    "explicacionEn": "Programs that do several things at once and have to reach agreement. You learn to stop two parts changing the same piece of data or waiting for each other for ever.",
-   "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
-   "faltaEn": null
+   "faltaEn": "Concurrent programming in Java, and monitors in detail.",
+   "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
   },
   {
    "id": "MAE",
@@ -1132,15 +1150,25 @@
    "bloques": [],
    "nota": "El plan nuevo aún no publica su guía: la explicación se basa en la de una asignatura igual o parecida del plan anterior.",
    "nuestras": [
-    "redes-computadores"
+    "redes-computadores",
+    "sistemas-operativos"
    ],
    "cobertura": "parte",
-   "falta": "Los protocolos OSPF y BGP y la programación con los servicios del sistema operativo.",
+   "falta": "Los protocolos OSPF y BGP, y los ajustes de red de las máquinas.",
    "explicacion": "Un paso más en sistemas operativos y redes. Se ajusta la conexión de varias máquinas, se estudia cómo encuentra su camino un mensaje por Internet y se escriben programas que piden servicios al sistema.",
    "fuente": null,
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "las direcciones y el camino de los mensajes",
+     "en": "addresses and the path of messages"
+    },
+    {
+     "es": "los programas que piden servicios al sistema, en los temas 7, 10, 15 y 18",
+     "en": "programs that request services from the system, in topics 7, 10, 15 and 18"
+    }
+   ],
    "explicacionEn": "A step further in operating systems and networks. You configure the connection between several machines, study how a message finds its way across the Internet and write programs that ask the system for services.",
-   "faltaEn": "The OSPF and BGP protocols and programming with operating system services.",
+   "faltaEn": "The OSPF and BGP protocols, and the network settings of the machines.",
    "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
   },
   {
@@ -1401,15 +1429,17 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "El plan nuevo aún no publica su guía: la explicación se basa en la de una asignatura igual o parecida del plan anterior.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "diseno-sistemas-operativos"
+   ],
+   "cobertura": "parte",
+   "falta": "Cómo está hecho Android por dentro.",
    "explicacion": "Abrir Linux y Android para ver cómo están hechos. Se modifica el núcleo del sistema, se escriben programas que controlan aparatos conectados y se estudia cómo se organiza un teléfono por dentro.",
    "fuente": null,
    "paraQue": [],
    "explicacionEn": "Opening up Linux and Android to see how they are made. You modify the core of the system, write programs that control connected devices and study how a phone is organised on the inside.",
-   "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan.",
-   "faltaEn": null
+   "faltaEn": "How Android is built inside.",
+   "notaEn": "The new degree plan has no guide for it yet: the explanation is based on that of an identical or similar subject in the previous plan."
   },
   {
    "id": "X5",
@@ -1801,8 +1831,10 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "El plan nuevo aún no publica su guía: la explicación se basa en la de una asignatura igual o parecida del plan anterior.",
-   "nuestras": [],
-   "cobertura": "ninguna",
+   "nuestras": [
+    "interaccion-persona-ordenador"
+   ],
+   "cobertura": "completa",
    "falta": null,
    "explicacion": "Diseñar tecnología contando con la gente desde el primer día. Se estudia a los usuarios, se hacen prototipos, se prueban con ellos y se cuida que nadie quede excluido por su edad o sus capacidades.",
    "fuente": null,

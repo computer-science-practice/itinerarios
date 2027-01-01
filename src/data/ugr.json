@@ -238,15 +238,17 @@
    "incompatibles": [],
    "bloques": [],
    "nota": "En los dobles grados aconseja haber cursado antes Tecnología y Organización de Computadores y Fundamentos de Programación.",
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "sistemas-operativos"
+   ],
+   "cobertura": "parte",
+   "falta": "La compilación y el enlazado con detalle, los entornos de desarrollo y la introducción a las bases de datos.",
    "explicacion": "Una primera visita a lo que rodea a un programa. Se aprende a usar la terminal, a convertir el código en algo ejecutable, a buscar errores y a saber qué hace el sistema operativo.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/fundamentos-software/guia-docente",
    "paraQue": [],
    "explicacionEn": "A first visit to what surrounds a program. You learn to use the terminal, to turn code into something that can be run, to look for errors and to know what the operating system does.",
-   "notaEn": "In the double degrees it advises having already taken Tecnología y Organización de Computadores and Fundamentos de Programación.",
-   "faltaEn": null
+   "faltaEn": "Compiling and linking in detail, development environments and the introduction to databases.",
+   "notaEn": "In the double degrees it advises having already taken Tecnología y Organización de Computadores and Fundamentos de Programación."
   },
   {
    "id": "111",
@@ -519,15 +521,15 @@
    ],
    "nota": null,
    "nuestras": [
-    "fundamentos-computadores"
+    "estructura-computadores"
    ],
    "cobertura": "parte",
-   "falta": "La unidad de control microprogramada, los riesgos de la segmentación, las subrutinas, y la memoria caché y la entrada y salida con detalle.",
+   "falta": "La programación de un microcontrolador.",
    "explicacion": "Qué hace el procesador con un programa ya traducido a su idioma. Se lee y se escribe ensamblador, y se estudian la memoria, los aparatos conectados y las instrucciones que se solapan.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/estructuras-computadores/guia-docente",
    "paraQue": [],
    "explicacionEn": "What the processor does with a program already translated into its language. You read and write assembly, and study memory, connected devices and overlapping instructions.",
-   "faltaEn": "The microprogrammed control unit, pipelining hazards, subroutines, and cache memory and input/output in detail.",
+   "faltaEn": "Programming a microcontroller.",
    "notaEn": null
   },
   {
@@ -636,14 +638,26 @@
     "basica"
    ],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "sistemas-operativos",
+    "diseno-sistemas-operativos"
+   ],
+   "cobertura": "parte",
+   "falta": "El paso de mensajes entre ordenadores con sus bibliotecas y las llamadas remotas.",
    "explicacion": "Programas que hacen varias cosas a la vez, en un ordenador o en muchos. Se aprende a que se esperen, se turnen y se envíen mensajes, y a cumplir plazos en tiempo real.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/sistemas-concurrentes-distribuidos/guia-docente",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "los hilos, la exclusión mutua, los semáforos y los interbloqueos",
+     "en": "threads, mutual exclusion, semaphores and deadlocks"
+    },
+    {
+     "es": "los monitores y las tareas con plazo, en los temas 9 y 22",
+     "en": "monitors and tasks with deadlines, in topics 9 and 22"
+    }
+   ],
    "explicacionEn": "Programs that do several things at once, on one computer or on many. You learn to make them wait, take turns and send messages to each other, and to meet deadlines in real time.",
-   "faltaEn": null,
+   "faltaEn": "Message passing between computers with its libraries, and remote calls.",
    "notaEn": null
   },
   {
@@ -673,14 +687,26 @@
     "basica"
    ],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "diseno-sistemas-operativos",
+    "sistemas-operativos"
+   ],
+   "cobertura": "parte",
+   "falta": "La administración del sistema, la autenticación y los sistemas para usos específicos.",
    "explicacion": "Cómo está hecho por dentro un sistema operativo. Se estudia de qué forma reparte el procesador y la memoria, organiza los discos y protege unas cosas de otras.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/sistemas-operativos/guia-docente",
-   "paraQue": [],
+   "paraQue": [
+    {
+     "es": "cómo está hecho el sistema por dentro",
+     "en": "how the system is built inside"
+    },
+    {
+     "es": "los programas que usan sus servicios y la protección de los archivos",
+     "en": "programs that use its services, and file protection"
+    }
+   ],
    "explicacionEn": "How an operating system is made inside. It studies the way it shares out the processor and memory, organises the disks and protects some things from others.",
-   "faltaEn": null,
+   "faltaEn": "System administration, authentication and special-purpose systems.",
    "notaEn": null
   },
   {
@@ -1197,14 +1223,16 @@
     "basica"
    ],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "diseno-sistemas-operativos"
+   ],
+   "cobertura": "parte",
+   "falta": "Programar la pantalla y el teclado sin ayuda del sistema, construir una biblioteca de hilos y el paso de mensajes.",
    "explicacion": "Escribir las partes de un sistema operativo que hablan con la máquina. Se programa el teclado y la pantalla sin ayuda, y se construye el mecanismo que alterna entre tareas.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/arquitectura-sistemas-einga-computadores/guia-docente",
    "paraQue": [],
    "explicacionEn": "Writing the parts of an operating system that talk to the machine. You program the keyboard and the screen without help, and build the mechanism that switches between tasks.",
-   "faltaEn": null,
+   "faltaEn": "Programming the screen and the keyboard without help from the system, building a thread library, and message passing.",
    "notaEn": null
   },
   {
@@ -1430,14 +1458,16 @@
     "obligatoria"
    ],
    "nota": null,
-   "nuestras": [],
-   "cobertura": "ninguna",
-   "falta": null,
+   "nuestras": [
+    "interaccion-persona-ordenador"
+   ],
+   "cobertura": "parte",
+   "falta": "La arquitectura de un sistema interactivo y las bibliotecas de componentes.",
    "explicacion": "Diseñar pantallas que se entiendan sin manual. Se estudia cómo percibe y recuerda la gente, se dibujan prototipos y se prueba con usuarios si funcionan para todo el mundo.",
    "fuente": "https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/diseno-interfaces-usuario-ing-software/guia-docente",
    "paraQue": [],
    "explicacionEn": "Designing screens that are understood without a manual. It studies how people perceive and remember, draws prototypes and tests with users whether they work for everyone.",
-   "faltaEn": null,
+   "faltaEn": "The architecture of an interactive system, and component libraries.",
    "notaEn": null
   },
   {
